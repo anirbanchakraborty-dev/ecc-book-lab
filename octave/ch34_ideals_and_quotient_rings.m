@@ -174,6 +174,19 @@ function out = euclid_remainders (a, b)
   end
 end
 
+function out = euclid_quotients (a, b)
+  out = [];
+  while (b > 0)
+    out(end+1) = div2 (a, b);
+    t = mod2 (a, b);
+    a = b;
+    b = t;
+    if (b == 1)
+      break;
+    end
+  end
+end
+
 
 % Finite rings as tables -------------------------------------------------------
 
@@ -553,6 +566,7 @@ function check_ideals ()
   section ('Ideals');
   [add, mul, one] = ring_zn (12);
   masks = ideal_masks (add, mul);
+  sn ('nonempty subsets of Z_12', 2 ^ rows (add) - 1, 4095);
   sn ('ideals of Z_12 among its 4095 nonempty subsets', numel (masks), 6);
   same ('their generators', jn (generators_zn (masks, 12)), '0 1 2 3 4 6');
   same ('their sizes', jn (sizes_of (masks)), '1 2 3 4 6 12');
@@ -605,6 +619,7 @@ function check_principal ()
   g = 5;
   same ('gcd(x^3 + 1, x^2 + 1)', bits (gcd2 (f, g), 2), '11');
   same ('Euclid''s remainders', words (euclid_remainders (f, g), 2), '11');
+  same ('Euclid''s quotients', words (euclid_quotients (f, g), 2), '10 11');
   same ('1 (x^3 + 1) + x (x^2 + 1)', bits (bitxor (clmul (1, f), clmul (2, g)), 2), '11');
   combos = [];
   for u = 0:7
@@ -649,6 +664,8 @@ function check_quotients ()
     end
     same (sprintf ('the coset %s + I among degree below 4', bits (r, 2)), words (col, 4), stated{r+1});
   end
+  same ('remainders of 1000 and 0100', [bits(mod2 (8, p), 2) ' ' bits(mod2 (4, p), 2)], '01 11');
+  same ('1000 + 0100 and its remainder', [dec2bin(bitxor (8, 4), 4) ' ' bits(mod2 (bitxor (8, 4), p), 2)], '1100 10');
   same ('x^3 * x^2 reduced mod x^2 + x + 1', bits (mulmod (8, 4, p), 2), '11');
   same ('1 * (x + 1) reduced mod x^2 + x + 1', bits (mulmod (1, 3, p), 2), '11');
   [add, mul, one] = ring_zn (12);
@@ -853,7 +870,9 @@ function check_maximal ()
   by3 = arrayfun (@(h) mod2 (h, 3) == 0, 0:7);
   by7 = arrayfun (@(h) mod2 (h, 7) == 0, 0:7);
   same ('words divisible by x + 1, by x^2 + x + 1, by both', jn ([sum(by3), sum(by7), sum(by3 & by7)]), '4 2 1');
-  sn ('8 - 4 - 2 + 1', 8 - 4 - 2 + 1, 3);
+  sn ('8 - 4 - 2 + 1', 8 - sum (by3) - sum (by7) + sum (by3 & by7), 3);
+  require ('that count is the number of units modulo x^3 + 1', ...
+           8 - sum (by3) - sum (by7) + sum (by3 & by7) == numel (unit_list (mul_q, 1)));
   counts = unit_counts (6);
   same ('moduli of each degree 1 to 6', jn (cellfun (@numel, counts)), '2 4 8 16 32 64');
   reach = arrayfun (@(m) sum (counts{m} == 2^m - 1), 1:6);
@@ -924,16 +943,29 @@ end
 
 function check_hardware ()
   section ('Hardware');
-  sn ('XOR gates to add two 3-bit words', 3, 3);
-  sn ('AND gates in the 3-bit product', 3 * 3, 9);
+  ok = true;
+  for a = 0:7
+    for b = 0:7
+      s = 0;
+      for j = 0:2
+        s = s + mod (bitget (a, j+1) + bitget (b, j+1), 2) * 2 ^ j;
+      end
+      ok = ok && (s == bitxor (a, b));
+    end
+  end
+  require ('the coefficient-wise sum mod 2 is the bitwise XOR, all 64 pairs', ok);
+  sn ('XOR gates to add two 3-bit words', deg2 (11), 3);
   columns = zeros (1, 5);
   for i = 0:2
     for j = 0:2
       columns(i+j+1) = columns(i+j+1) + 1;
     end
   end
+  sn ('AND gates in the 3-bit product', sum (columns), 9);
   same ('partial products in columns 0 to 4', jn (columns), '1 2 3 2 1');
-  sn ('XOR gates to sum the columns', sum (columns - 1), 4);
+  tree = sum (columns - 1);
+  sn ('XOR gates to sum the columns', tree, 4);
+  reduction = zeros (1, 2);
   moduli = [11 9];
   names = {'x^3 + x + 1', 'x^3 + 1'};
   stated = {{'011 110', 'c0 c3|c1 c3 c4|c2 c4', 4}, {'001 010', 'c0 c3|c1 c4|c2', 2}};
@@ -946,7 +978,8 @@ function check_hardware ()
     parts = cellfun (@(t) strjoin (arrayfun (@(k) sprintf ('c%d', k), t, 'UniformOutput', false), ' '), ...
                      taps, 'UniformOutput', false);
     same (sprintf ('taps of r0|r1|r2 modulo %s', nm), strjoin (parts, '|'), st{2});
-    sn (sprintf ('XOR gates in the reduction modulo %s', nm), sum (cellfun (@numel, taps) - 1), st{3});
+    reduction(i) = sum (cellfun (@numel, taps) - 1);
+    sn (sprintf ('XOR gates in the reduction modulo %s', nm), reduction(i), st{3});
     ok = true;
     for c = 0:31
       ok = ok && (run_network (c, taps) == mod2 (c, p));
@@ -960,8 +993,8 @@ function check_hardware ()
     end
     require (sprintf ('AND array, XOR trees and network on all 64 pairs, %s', nm), ok);
   end
-  sn ('XOR gates in the whole multiplier, x^3 + x + 1', 4 + 4, 8);
-  sn ('XOR gates in the whole multiplier, x^3 + 1', 4 + 2, 6);
+  sn ('XOR gates in the whole multiplier, x^3 + x + 1', tree + reduction(1), 8);
+  sn ('XOR gates in the whole multiplier, x^3 + 1', tree + reduction(2), 6);
 end
 
 function check_worked ()
@@ -976,6 +1009,7 @@ function check_worked ()
   same ('Z_8/(4): size and field', [num(rows (qadd)) ' ' yes(ok && is_field (qmul, 1))], '4 no');
   p = 19;
   same ('Euclid''s remainders for x^4 + x + 1 and x^2 + 1', binlist (euclid_remainders (p, 5)), '10 1');
+  same ('Euclid''s quotients for x^4 + x + 1 and x^2 + 1', binlist (euclid_quotients (p, 5)), '101 10');
   same ('quotients at the two steps', binlist ([div2(p, 5), div2(5, 2)]), '101 10');
   sn ('(x^2 + 1)(x^3 + x + 1) + x (x^4 + x + 1)', bitxor (clmul (5, 11), clmul (2, p)), 1);
   [ap, mp, op] = ring_mod2 (p);

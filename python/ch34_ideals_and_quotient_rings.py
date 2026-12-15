@@ -133,6 +133,17 @@ def euclid_remainders(a: int, b: int) -> list[int]:
     return out
 
 
+def euclid_quotients(a: int, b: int) -> list[int]:
+    """The quotient of each division, stopping at a remainder of 0 or of the constant 1."""
+    out = []
+    while b:
+        out.append(div2(a, b))
+        a, b = b, mod2(a, b)
+        if b == 1:
+            break
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Finite rings as tables on 0, 1, ..., n - 1.
 
@@ -402,6 +413,7 @@ def check_ideals() -> None:
     section("Ideals")
     z12 = ring_zn(12)
     masks = ideal_masks(z12[0], z12[1])
+    same("nonempty subsets of Z_12", (1 << len(z12[0])) - 1, 4095)
     same("ideals of Z_12 among its 4095 nonempty subsets", len(masks), 6)
     same("their generators", joined(sorted(generator_zn(m, 12) for m in masks)), "0 1 2 3 4 6")
     same("their sizes", joined(sorted(len(members_of(m)) for m in masks)), "1 2 3 4 6 12")
@@ -435,6 +447,7 @@ def check_principal() -> None:
     f, g = 0b1001, 0b101
     same("gcd(x^3 + 1, x^2 + 1)", bits(gcd2(f, g), 2), "11")
     same("Euclid's remainders", joined(bits(r, 2) for r in euclid_remainders(f, g)), "11")
+    same("Euclid's quotients", joined(bits(q, 2) for q in euclid_quotients(f, g)), "10 11")
     same("1 (x^3 + 1) + x (x^2 + 1)", bits(clmul(1, f) ^ clmul(0b10, g), 2), "11")
     combos = {clmul(u, f) ^ clmul(v, g) for u in range(8) for v in range(16)}
     same("distinct u f + v g, deg u < 3, deg v < 4", len(combos), 32)
@@ -454,6 +467,9 @@ def check_quotients() -> None:
              words([f2 for f2 in range(16) if mod2(f2, p) == r], 4),
              ["0000 0111 1001 1110", "0001 0110 1000 1111", "0010 0101 1011 1100",
               "0011 0100 1010 1101"][r])
+    same("remainders of 1000 and 0100", joined([bits(mod2(0b1000, p), 2), bits(mod2(0b100, p), 2)]), "01 11")
+    same("1000 + 0100 and its remainder",
+         joined([format(0b1000 ^ 0b100, "04b"), bits(mod2(0b1000 ^ 0b100, p), 2)]), "1100 10")
     same("x^3 * x^2 reduced mod x^2 + x + 1", bits(mulmod(0b1000, 0b100, p), 2), "11")
     same("1 * (x + 1) reduced mod x^2 + x + 1", bits(mulmod(1, 0b11, p), 2), "11")
     z12 = ring_zn(12)
@@ -606,10 +622,12 @@ def check_maximal() -> None:
     _, mul_q, _ = ring_mod2(0b1001)
     same("units and zero divisors modulo x^3 + 1",
          joined([len(unit_list(mul_q, 1)), len(zero_divisor_list(mul_q))]), "3 4")
-    same("words divisible by x + 1, by x^2 + x + 1, by both",
-         joined([sum(1 for f in range(8) if mod2(f, 3) == 0), sum(1 for f in range(8) if mod2(f, 7) == 0),
-                 sum(1 for f in range(8) if mod2(f, 3) == 0 and mod2(f, 7) == 0)]), "4 2 1")
-    same("8 - 4 - 2 + 1", 8 - 4 - 2 + 1, 3)
+    n3 = sum(1 for f in range(8) if mod2(f, 3) == 0)
+    n7 = sum(1 for f in range(8) if mod2(f, 7) == 0)
+    nb = sum(1 for f in range(8) if mod2(f, 3) == 0 and mod2(f, 7) == 0)
+    same("words divisible by x + 1, by x^2 + x + 1, by both", joined([n3, n7, nb]), "4 2 1")
+    same("8 - 4 - 2 + 1", 8 - n3 - n7 + nb, 3)
+    require("that count is the number of units modulo x^3 + 1", 8 - n3 - n7 + nb == len(unit_list(mul_q, 1)))
     counts = unit_counts(6)
     same("moduli of each degree 1 to 6", joined(len(c) for c in counts), "2 4 8 16 32 64")
     same("moduli reaching 2^m - 1 units, each degree",
@@ -665,24 +683,30 @@ def run_network(c: int, taps) -> int:
 
 def check_hardware() -> None:
     section("Hardware")
-    same("XOR gates to add two 3-bit words", 3, 3)
-    same("AND gates in the 3-bit product", 3 * 3, 9)
+    require("the coefficient-wise sum mod 2 is the bitwise XOR, all 64 pairs",
+            all(sum((((a >> j) & 1) + ((b >> j) & 1)) % 2 << j for j in range(3)) == a ^ b
+                for a in range(8) for b in range(8)))
+    same("XOR gates to add two 3-bit words", deg2(0b1011), 3)
     columns = [sum(1 for i in range(3) for j in range(3) if i + j == k) for k in range(5)]
+    same("AND gates in the 3-bit product", sum(columns), 9)
     same("partial products in columns 0 to 4", joined(columns), "1 2 3 2 1")
-    same("XOR gates to sum the columns", sum(c - 1 for c in columns), 4)
+    tree = sum(c - 1 for c in columns)
+    same("XOR gates to sum the columns", tree, 4)
+    reduction = {}
     stated = {0b1011: ("011 110", "c0 c3|c1 c3 c4|c2 c4", 4), 0b1001: ("001 010", "c0 c3|c1 c4|c2", 2)}
     for p, name in ((0b1011, "x^3 + x + 1"), (0b1001, "x^3 + 1")):
         images, taps = network(p)
         img, tp, gates = stated[p]
         same(f"x^3 and x^4 modulo {name}", words(images[3:], 3), img)
         same(f"taps of r0|r1|r2 modulo {name}", "|".join(" ".join(f"c{k}" for k in t) for t in taps), tp)
-        same(f"XOR gates in the reduction modulo {name}", sum(len(t) - 1 for t in taps), gates)
+        reduction[p] = sum(len(t) - 1 for t in taps)
+        same(f"XOR gates in the reduction modulo {name}", reduction[p], gates)
         require(f"the network matches reduction on all 32 products, {name}",
                 all(run_network(c, taps) == mod2(c, p) for c in range(32)))
         require(f"AND array, XOR trees and network on all 64 pairs, {name}",
                 all(run_network(clmul(a, b), taps) == mulmod(a, b, p) for a in range(8) for b in range(8)))
-    same("XOR gates in the whole multiplier, x^3 + x + 1", 4 + 4, 8)
-    same("XOR gates in the whole multiplier, x^3 + 1", 4 + 2, 6)
+    same("XOR gates in the whole multiplier, x^3 + x + 1", tree + reduction[0b1011], 8)
+    same("XOR gates in the whole multiplier, x^3 + 1", tree + reduction[0b1001], 6)
 
 
 def check_worked() -> None:
@@ -698,6 +722,8 @@ def check_worked() -> None:
     p = 0b10011
     same("Euclid's remainders for x^4 + x + 1 and x^2 + 1",
          joined(format(r, "b") for r in euclid_remainders(p, 0b101)), "10 1")
+    same("Euclid's quotients for x^4 + x + 1 and x^2 + 1",
+         joined(format(q, "b") for q in euclid_quotients(p, 0b101)), "101 10")
     same("quotients at the two steps", joined([format(div2(p, 0b101), "b"), format(div2(0b101, 0b10), "b")]),
          "101 10")
     same("(x^2 + 1)(x^3 + x + 1) + x (x^4 + x + 1)", clmul(0b101, 0b1011) ^ clmul(0b10, p), 1)

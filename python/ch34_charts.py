@@ -179,7 +179,7 @@ def four_quotients() -> str:
                 v = mul[i][j]
                 hit = v == 0 and i != 0 and j != 0
                 if hit:
-                    body.append(rect(cx - 17, ry + 3, 34, rh - 6, fill="none", stroke=RED, width=1.2, dash="3 2"))
+                    body.append(rect(cx - 17, ry + 3, 34, rh - 6, fill="none", stroke=RED, width=1.2, dash="3 3"))
                 body.append(text(cx, ry + 15, names[v], "middle", mono=True, size=12, fill=RED if hit else ""))
         body.append(rect(x0, ty, hw + 4 * cw, 5 * rh, fill="none", stroke=TEXT3, width=1))
         body.append(line(x0 + hw, ty, x0 + hw, ty + 5 * rh, stroke=TEXT3))
@@ -191,7 +191,7 @@ def four_quotients() -> str:
     ly = 70 + 2 * 214 + 6
     body += [triangle(46, ly - 4), text(56, ly, "zero divisor", size=12),
              diamond(160, ly - 4, half=4), text(170, ly, "nilpotent zero divisor (a power is 00)", size=12),
-             rect(424, ly - 13, 30, 16, fill="none", stroke=RED, width=1.2, dash="3 2"),
+             rect(424, ly - 13, 30, 16, fill="none", stroke=RED, width=1.2, dash="3 3"),
              text(460, ly, "00 from nonzero words", size=12)]
     return svg("The multiplication tables of the four quotients of GF(2)[x] by x^2 + x + 1, x^2 + x, x^2 + 1 and x^2,"
                " with zero divisors and nilpotent elements marked", ly + 20, body)
@@ -220,7 +220,7 @@ def unit_count_chart() -> str:
         body.append(line(cx, py0, cx, py0 + 4))
         body.append(text(cx, py0 + 18, str(m), "middle", fill=TEXT3, mono=True, size=11))
         full = (1 << m) - 1
-        body.append(line(cx - colw / 2 + 6, py(full), cx + colw / 2 - 6, py(full), stroke=GREEN, width=1, dash="4 3"))
+        body.append(line(cx - colw / 2 + 6, py(full), cx + colw / 2 - 6, py(full), stroke=GREEN, width=1, dash="3 3"))
         rows: dict[int, list[bool]] = {}
         for p, u in zip(range(1 << m, 1 << (m + 1)), counts[m - 1]):
             rows.setdefault(u, []).append(is_irreducible2(p))
@@ -243,7 +243,7 @@ def unit_count_chart() -> str:
     ly = 26
     body += [diamond(110, ly - 4, fill=GREEN, half=3.4), text(120, ly, "irreducible modulus", size=12),
              circle(262, ly - 4, 2.4, fill=BG2, stroke=CYAN, width=1.2), text(272, ly, "reducible modulus", size=12),
-             line(404, ly - 4, 428, ly - 4, stroke=GREEN, width=1, dash="4 3"),
+             line(404, ly - 4, 428, ly - 4, stroke=GREEN, width=1, dash="3 3"),
              text(436, ly, rich([("2", False), ("m", True), (" - 1, every nonzero element", False)]), size=12)]
     return svg("The number of units in GF(2)[x]/(p(x)) for every modulus p of degree 1 to 6, with the irreducible"
                " moduli reaching 2^m - 1", py0 + 56, body)
