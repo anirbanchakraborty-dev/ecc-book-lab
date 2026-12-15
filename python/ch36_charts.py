@@ -290,7 +290,7 @@ def gf16_orbits() -> str:
     body.append(text(W / 2, 506, "Over each orbit, the product of (x - a) has coefficients 0 and 1 only.", "middle",
                      fill=TEXT3, size=12))
     return svg("The sixteen elements of GF(16) under squaring: the fifteen nonzero ones fall into orbits of sizes"
-               " 4, 4, 4, 2 and 1 and zero is fixed, each orbit labelled with its order and the product of x minus"
+               " 4, 4, 4, 2 and 1 and zero is fixed, each orbit labeled with its order and the product of x minus"
                " its members", 524, body)
 
 
