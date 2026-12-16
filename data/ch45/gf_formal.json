@@ -1,0 +1,148 @@
+{
+  "yosys": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+  "engine_prove": "abc pdr",
+  "engine_cover": "smtbmc z3",
+  "limit_seconds": 300.0,
+  "tasks": {
+    "all_gf16": {
+      "status": "PASS",
+      "seconds": 0.39,
+      "expected": "PASS"
+    },
+    "all_gf32": {
+      "status": "PASS",
+      "seconds": 0.37,
+      "expected": "PASS"
+    },
+    "all_aes": {
+      "status": "PASS",
+      "seconds": 46.9,
+      "expected": "PASS"
+    },
+    "all_raid6": {
+      "status": "PASS",
+      "seconds": 44.0,
+      "expected": "PASS"
+    },
+    "equiv_gf16": {
+      "status": "PASS",
+      "seconds": 0.6,
+      "expected": "PASS"
+    },
+    "equiv_aes": {
+      "status": "PASS",
+      "seconds": 13.29,
+      "expected": "PASS"
+    },
+    "comm_gf16": {
+      "status": "PASS",
+      "seconds": 0.41,
+      "expected": "PASS"
+    },
+    "comm_aes": {
+      "status": "PASS",
+      "seconds": 12.88,
+      "expected": "PASS"
+    },
+    "inv_gf16": {
+      "status": "PASS",
+      "seconds": 0.49,
+      "expected": "PASS"
+    },
+    "inv_aes": {
+      "status": "PASS",
+      "seconds": 0.42,
+      "expected": "PASS"
+    },
+    "sqr_gf16": {
+      "status": "PASS",
+      "seconds": 0.38,
+      "expected": "PASS"
+    },
+    "sqr_aes": {
+      "status": "PASS",
+      "seconds": 0.38,
+      "expected": "PASS"
+    },
+    "cmul_gf16": {
+      "status": "PASS",
+      "seconds": 0.37,
+      "expected": "PASS"
+    },
+    "cmul_aes": {
+      "status": "PASS",
+      "seconds": 0.41,
+      "expected": "PASS"
+    },
+    "equiv_wide16": {
+      "status": "TIMEOUT",
+      "seconds": 300.0,
+      "expected": "PASS|TIMEOUT"
+    },
+    "equiv_wide32": {
+      "status": "TIMEOUT",
+      "seconds": 300.01,
+      "expected": "PASS|TIMEOUT"
+    },
+    "comm_wide16": {
+      "status": "TIMEOUT",
+      "seconds": 300.01,
+      "expected": "PASS|TIMEOUT"
+    },
+    "comm_wide32": {
+      "status": "TIMEOUT",
+      "seconds": 300.01,
+      "expected": "PASS|TIMEOUT"
+    },
+    "inv_wide16": {
+      "status": "PASS",
+      "seconds": 102.4,
+      "expected": "PASS|TIMEOUT"
+    },
+    "inv_wide32": {
+      "status": "TIMEOUT",
+      "seconds": 300.01,
+      "expected": "PASS|TIMEOUT"
+    },
+    "sqr_wide16": {
+      "status": "PASS",
+      "seconds": 19.61,
+      "expected": "PASS|TIMEOUT"
+    },
+    "sqr_wide32": {
+      "status": "TIMEOUT",
+      "seconds": 300.01,
+      "expected": "PASS|TIMEOUT"
+    },
+    "cmul_wide16": {
+      "status": "PASS",
+      "seconds": 0.51,
+      "expected": "PASS|TIMEOUT"
+    },
+    "cmul_wide32": {
+      "status": "PASS",
+      "seconds": 0.91,
+      "expected": "PASS|TIMEOUT"
+    },
+    "cover_aes": {
+      "status": "PASS",
+      "seconds": 0.47,
+      "expected": "PASS"
+    },
+    "vacuous_prove_aes": {
+      "status": "PASS",
+      "seconds": 0.4,
+      "expected": "PASS"
+    },
+    "vacuous_cover_aes": {
+      "status": "FAIL",
+      "seconds": 0.47,
+      "expected": "FAIL"
+    },
+    "bug_aes": {
+      "status": "FAIL",
+      "seconds": 0.55,
+      "expected": "FAIL"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+# gf.sby
+#
+# SymbiYosys tasks for the GF(2^m) library of "Project: GF Arithmetic Library"
+# in Error Correction Coding. Each task reads hdl/gf/gf_formal.sv with one
+# field and one choice of guarantee:
+#
+#     <check>_<field>        prove one guarantee in one field, where check is
+#                            equiv (matrix against schoolbook multiplier), comm
+#                            (commutativity), inv (a times inv(a) is 1, and
+#                            inv(0) is 0), sqr (squarer against the multiplier)
+#                            or cmul (constant multiplier against the general
+#                            one), and field is gf16, gf32, aes, raid6, wide16 or wide32
+#     all_<field>            all five guarantees at once
+#     cover_aes              show a pair of nonzero inputs and an element whose
+#                            inverse is not itself
+#     vacuous_prove_aes      an assumption that forces a to 0: the proof passes,
+#                            which is the danger
+#     vacuous_cover_aes      the same assumption: the covers cannot be reached,
+#                            which exposes the mistake the passing proof hides
+#     bug_aes                the planted fault of gf_mul_school.sv: the
+#                            equivalence check must fail with a counterexample
+#
+# The design is combinational, so one time step holds every behavior and a depth
+# of 1 covers it. The proofs run on ABC's pdr engine and the covers on
+# yosys-smtbmc with z3. Run the tasks through the runner beside this file:
+#
+#     python3 formal/gf/run_formal_gf.py
+#
+# or one task by hand from this folder:
+#
+#     sby -f gf.sby equiv_aes
+#
+# Needs SymbiYosys, Yosys with its yosys-abc, yosys-smtbmc and the z3 solver.
+
+[tasks]
+all_gf16 prove gf16 all
+all_gf32 prove gf32 all
+all_aes prove aes all
+all_raid6 prove raid6 all
+equiv_gf16 prove gf16 equiv
+equiv_aes prove aes equiv
+equiv_wide16 prove wide16 equiv
+equiv_wide32 prove wide32 equiv
+comm_gf16 prove gf16 comm
+comm_aes prove aes comm
+comm_wide16 prove wide16 comm
+comm_wide32 prove wide32 comm
+inv_gf16 prove gf16 inv
+inv_aes prove aes inv
+inv_wide16 prove wide16 inv
+inv_wide32 prove wide32 inv
+sqr_gf16 prove gf16 sqr
+sqr_aes prove aes sqr
+sqr_wide16 prove wide16 sqr
+sqr_wide32 prove wide32 sqr
+cmul_gf16 prove gf16 cmul
+cmul_aes prove aes cmul
+cmul_wide16 prove wide16 cmul
+cmul_wide32 prove wide32 cmul
+cover_aes cover aes all
+vacuous_prove_aes prove aes all vacuous
+vacuous_cover_aes cover aes all vacuous
+bug_aes prove aes equiv bug
+
+[options]
+prove: mode prove
+cover: mode cover
+depth 1
+
+[engines]
+prove: abc pdr
+cover: smtbmc z3
+
+[script]
+read -formal gf_pkg.sv gf_mul.sv gf_mul_school.sv gf_sqr.sv gf_cmul.sv gf_inv.sv gf_formal.sv
+gf16: chparam -set FIELD 0 gf_formal
+gf32: chparam -set FIELD 1 gf_formal
+aes: chparam -set FIELD 2 gf_formal
+raid6: chparam -set FIELD 3 gf_formal
+wide16: chparam -set FIELD 4 gf_formal
+wide32: chparam -set FIELD 5 gf_formal
+all: chparam -set CHECK 0 gf_formal
+equiv: chparam -set CHECK 1 gf_formal
+comm: chparam -set CHECK 2 gf_formal
+inv: chparam -set CHECK 3 gf_formal
+sqr: chparam -set CHECK 4 gf_formal
+cmul: chparam -set CHECK 5 gf_formal
+vacuous: chparam -set VACUOUS 1 gf_formal
+bug: chparam -set BUG 1 gf_formal
+prep -top gf_formal
+
+[files]
+../../hdl/gf/gf_pkg.sv
+../../hdl/gf/gf_mul.sv
+../../hdl/gf/gf_mul_school.sv
+../../hdl/gf/gf_sqr.sv
+../../hdl/gf/gf_cmul.sv
+../../hdl/gf/gf_inv.sv
+../../hdl/gf/gf_formal.sv

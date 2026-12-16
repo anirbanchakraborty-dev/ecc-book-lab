@@ -1,0 +1,136 @@
+{
+  "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+  "python": "3.15.3",
+  "machine": "arm64",
+  "system": "Darwin",
+  "runs": {
+    "gf16": {
+      "m": 4,
+      "poly": 19,
+      "checked_against": 19,
+      "bug": 0,
+      "counts": {
+        "pairs": 256,
+        "elems": 16,
+        "mul_matrix_bad": 0,
+        "mul_school_bad": 0,
+        "sqr_bad": 0,
+        "cmul_bad": 0,
+        "inv_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.058
+    },
+    "gf32": {
+      "m": 5,
+      "poly": 37,
+      "checked_against": 37,
+      "bug": 0,
+      "counts": {
+        "pairs": 1024,
+        "elems": 32,
+        "mul_matrix_bad": 0,
+        "mul_school_bad": 0,
+        "sqr_bad": 0,
+        "cmul_bad": 0,
+        "inv_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.035
+    },
+    "aes": {
+      "m": 8,
+      "poly": 283,
+      "checked_against": 283,
+      "bug": 0,
+      "counts": {
+        "pairs": 65536,
+        "elems": 256,
+        "mul_matrix_bad": 0,
+        "mul_school_bad": 0,
+        "sqr_bad": 0,
+        "cmul_bad": 0,
+        "inv_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.054
+    },
+    "raid6": {
+      "m": 8,
+      "poly": 285,
+      "checked_against": 285,
+      "bug": 0,
+      "counts": {
+        "pairs": 65536,
+        "elems": 256,
+        "mul_matrix_bad": 0,
+        "mul_school_bad": 0,
+        "sqr_bad": 0,
+        "cmul_bad": 0,
+        "inv_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.055
+    },
+    "aes_bug": {
+      "m": 8,
+      "poly": 283,
+      "checked_against": 283,
+      "bug": 1,
+      "counts": {
+        "pairs": 65536,
+        "elems": 256,
+        "mul_matrix_bad": 0,
+        "mul_school_bad": 16384,
+        "sqr_bad": 0,
+        "cmul_bad": 0,
+        "inv_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.052
+    },
+    "wrong_poly": {
+      "m": 8,
+      "poly": 283,
+      "checked_against": 285,
+      "bug": 0,
+      "counts": {
+        "pairs": 65536,
+        "elems": 256,
+        "mul_matrix_bad": 63232,
+        "mul_school_bad": 63232,
+        "sqr_bad": 240,
+        "cmul_bad": 128,
+        "inv_bad": 254,
+        "inv_check_bad": 0
+      },
+      "seconds": 0.049
+    },
+    "wide16": {
+      "m": 16,
+      "poly": 69643,
+      "slice_a": 256,
+      "span_b": 65536,
+      "counts": {
+        "pairs": 16777216,
+        "elems": 256,
+        "mul_school_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 4.249
+    },
+    "wide32": {
+      "m": 32,
+      "poly": 4294967437,
+      "slice_a": 256,
+      "span_b": 65536,
+      "counts": {
+        "pairs": 16777216,
+        "elems": 256,
+        "mul_school_bad": 0,
+        "inv_check_bad": 0
+      },
+      "seconds": 15.448
+    }
+  }
+}
