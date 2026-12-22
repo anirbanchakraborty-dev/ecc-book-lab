@@ -1,0 +1,7845 @@
+{
+ "chapter": "Lab: Area and Delay of GF Multipliers",
+ "yosys": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+ "machine": "arm64",
+ "system": "Darwin",
+ "flows": {
+  "written": "",
+  "area": "abc -g AND,XOR;",
+  "delay": "abc -g AND,XOR -script +strash;balance,-x;map;",
+  "price": "abc -g AND,NAND,OR,NOR,XOR,XNOR,MUX;"
+ },
+ "prices": {
+  "AND": 6,
+  "NAND": 4,
+  "OR": 6,
+  "NOR": 4,
+  "XOR": 12,
+  "XNOR": 12,
+  "NOT": 2,
+  "MUX": 12,
+  "DFF_P": 16
+ },
+ "abc_area": {
+  "NOT": 2,
+  "AND": 4,
+  "XOR": 5
+ },
+ "runs": [
+  {
+   "design": "gf_mul",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 12,
+    "XOR": 20
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 256",
+   "transistors": 312
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 12,
+    "XOR": 19
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 300
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 12,
+    "NOT": 3,
+    "XOR": 21
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 330
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "XOR": 2
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 16",
+   "transistors": 24
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "XOR": 2
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 16",
+   "transistors": 24
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "XOR": 2
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 16",
+   "transistors": 24
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "AND": 25,
+    "XOR": 25
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 1024",
+   "transistors": 450
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "AND": 25,
+    "NOT": 6,
+    "XOR": 25
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 462
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 32",
+   "transistors": 36
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 32",
+   "transistors": 36
+  },
+  {
+   "design": "gf_sqr",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 32",
+   "transistors": 36
+  },
+  {
+   "design": "gf_mul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 6,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1320
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 78
+   },
+   "front": [
+    [
+     1,
+     12
+    ]
+   ],
+   "levels": 13,
+   "checked": "all 65536",
+   "transistors": 1320
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 76
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1296
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 3,
+    "XOR": 79
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 65536",
+   "transistors": 1338
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 48,
+    "XOR": 81
+   },
+   "front": [
+    [
+     1,
+     11
+    ]
+   ],
+   "levels": 12,
+   "checked": "all 65536",
+   "transistors": 1260
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 48,
+    "XOR": 73
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1164
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 48,
+    "NOT": 3,
+    "XOR": 82
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1278
+  },
+  {
+   "design": "gf_sqr",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "XOR": 13
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 256",
+   "transistors": 156
+  },
+  {
+   "design": "gf_sqr",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "XOR": 10
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 120
+  },
+  {
+   "design": "gf_sqr",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 132
+  },
+  {
+   "design": "gf_mul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 14,
+    "XOR": 78
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1348
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     10
+    ]
+   ],
+   "levels": 11,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 72
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1248
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 4,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 65536",
+   "transistors": 1316
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "cells": {
+    "AND": 48,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "all 65536",
+   "transistors": 1248
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "cells": {
+    "AND": 48,
+    "XOR": 73
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1164
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "cells": {
+    "AND": 48,
+    "NOT": 4,
+    "XOR": 78
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1232
+  },
+  {
+   "design": "gf_sqr",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "cells": {
+    "XOR": 12
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 256",
+   "transistors": 144
+  },
+  {
+   "design": "gf_sqr",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "cells": {
+    "XOR": 10
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 120
+  },
+  {
+   "design": "gf_sqr",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "cells": {
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 132
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 285
+   },
+   "front": [
+    [
+     1,
+     16
+    ]
+   ],
+   "levels": 17,
+   "checked": "random 2048",
+   "transistors": 4956
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "area",
+   "cells": {
+    "AND": 259,
+    "NOT": 5,
+    "XOR": 285
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 4984
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 28,
+    "XOR": 287
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 5036
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 340
+   },
+   "front": [
+    [
+     1,
+     26
+    ]
+   ],
+   "levels": 27,
+   "checked": "random 2048",
+   "transistors": 5616
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "area",
+   "cells": {
+    "AND": 260,
+    "NOT": 15,
+    "XOR": 321
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 5442
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 12,
+    "XOR": 348
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 5736
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "written",
+   "cells": {
+    "AND": 192,
+    "XOR": 315
+   },
+   "front": [
+    [
+     1,
+     21
+    ]
+   ],
+   "levels": 22,
+   "checked": "random 2048",
+   "transistors": 4932
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "area",
+   "cells": {
+    "AND": 192,
+    "NOT": 9,
+    "XOR": 286
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "random 2048",
+   "transistors": 4602
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "delay",
+   "cells": {
+    "AND": 192,
+    "NOT": 12,
+    "XOR": 304
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 4824
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "written",
+   "cells": {
+    "XOR": 55
+   },
+   "front": [
+    [
+     0,
+     7
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 660
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "area",
+   "cells": {
+    "XOR": 30
+   },
+   "front": [
+    [
+     0,
+     5
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 65536",
+   "transistors": 360
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide16",
+   "m": 16,
+   "poly": "0x1100B",
+   "flow": "delay",
+   "cells": {
+    "NOT": 2,
+    "XOR": 43
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 65536",
+   "transistors": 520
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     32
+    ]
+   ],
+   "levels": 33,
+   "checked": "random 2048",
+   "transistors": 19164
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     10
+    ]
+   ],
+   "levels": 11,
+   "checked": "random 2048",
+   "transistors": 19164
+  },
+  {
+   "design": "gf_mul",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "AND": 1024,
+    "NOT": 52,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 19268
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1104
+   },
+   "front": [
+    [
+     1,
+     37
+    ]
+   ],
+   "levels": 38,
+   "checked": "random 2048",
+   "transistors": 19392
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "AND": 1028,
+    "NOT": 19,
+    "XOR": 1102
+   },
+   "front": [
+    [
+     1,
+     9
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "levels": 10,
+   "checked": "random 2048",
+   "transistors": 19430
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "AND": 1024,
+    "NOT": 28,
+    "XOR": 1117
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 19604
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "AND": 768,
+    "XOR": 927
+   },
+   "front": [
+    [
+     1,
+     24
+    ]
+   ],
+   "levels": 25,
+   "checked": "random 2048",
+   "transistors": 15732
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "AND": 772,
+    "NOT": 35,
+    "XOR": 922
+   },
+   "front": [
+    [
+     1,
+     10
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "levels": 11,
+   "checked": "random 2048",
+   "transistors": 15766
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "AND": 768,
+    "NOT": 26,
+    "XOR": 936
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "random 2048",
+   "transistors": 15892
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "XOR": 57
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "random 2048",
+   "transistors": 684
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "XOR": 55
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "random 2048",
+   "transistors": 660
+  },
+  {
+   "design": "gf_sqr",
+   "field": "wide32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "XOR": 54
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "random 2048",
+   "transistors": 648
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 31,
+    "XOR": 36
+   },
+   "front": [
+    [
+     2,
+     10
+    ]
+   ],
+   "levels": 12,
+   "checked": "all 16",
+   "transistors": 618
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 20,
+    "NOT": 17,
+    "XOR": 3
+   },
+   "front": [
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 16",
+   "transistors": 190
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 31,
+    "NOT": 11,
+    "XOR": 38
+   },
+   "front": [
+    [
+     2,
+     9
+    ]
+   ],
+   "levels": 11,
+   "checked": "all 16",
+   "transistors": 664
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "AND": 49,
+    "XOR": 60
+   },
+   "front": [
+    [
+     2,
+     12
+    ]
+   ],
+   "levels": 14,
+   "checked": "all 32",
+   "transistors": 1014
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "AND": 70,
+    "NOT": 55,
+    "XOR": 37
+   },
+   "front": [
+    [
+     2,
+     9
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "levels": 12,
+   "checked": "all 32",
+   "transistors": 974
+  },
+  {
+   "design": "gf_inv",
+   "field": "gf32",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "AND": 49,
+    "NOT": 13,
+    "XOR": 67
+   },
+   "front": [
+    [
+     2,
+     10
+    ]
+   ],
+   "levels": 12,
+   "checked": "all 32",
+   "transistors": 1124
+  },
+  {
+   "design": "gf_inv",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 399
+   },
+   "front": [
+    [
+     4,
+     51
+    ]
+   ],
+   "levels": 55,
+   "checked": "all 256",
+   "transistors": 6324
+  },
+  {
+   "design": "gf_inv",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 279,
+    "NOT": 55,
+    "XOR": 365
+   },
+   "front": [
+    [
+     4,
+     33
+    ],
+    [
+     6,
+     32
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     8,
+     29
+    ],
+    [
+     9,
+     26
+    ],
+    [
+     10,
+     24
+    ]
+   ],
+   "levels": 38,
+   "checked": "all 256",
+   "transistors": 6164
+  },
+  {
+   "design": "gf_inv",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 54,
+    "XOR": 437
+   },
+   "front": [
+    [
+     4,
+     35
+    ]
+   ],
+   "levels": 39,
+   "checked": "all 256",
+   "transistors": 6888
+  },
+  {
+   "design": "gf_inv",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 392
+   },
+   "front": [
+    [
+     4,
+     53
+    ]
+   ],
+   "levels": 57,
+   "checked": "all 256",
+   "transistors": 6240
+  },
+  {
+   "design": "gf_inv",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "cells": {
+    "AND": 280,
+    "NOT": 68,
+    "XOR": 349
+   },
+   "front": [
+    [
+     4,
+     34
+    ],
+    [
+     6,
+     33
+    ],
+    [
+     8,
+     32
+    ],
+    [
+     9,
+     30
+    ],
+    [
+     10,
+     29
+    ],
+    [
+     11,
+     26
+    ],
+    [
+     12,
+     21
+    ]
+   ],
+   "levels": 40,
+   "checked": "all 256",
+   "transistors": 6004
+  },
+  {
+   "design": "gf_inv",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 56,
+    "XOR": 420
+   },
+   "front": [
+    [
+     4,
+     36
+    ]
+   ],
+   "levels": 40,
+   "checked": "all 256",
+   "transistors": 6688
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "g": "0x03",
+   "cells": {
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 132
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "g": "0x03",
+   "cells": {
+    "XOR": 9
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 108
+  },
+  {
+   "design": "gf_cmul",
+   "field": "aes",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "g": "0x03",
+   "cells": {
+    "XOR": 10
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 120
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "g": "0x02",
+   "cells": {
+    "XOR": 3
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 256",
+   "transistors": 36
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "g": "0x03",
+   "cells": {
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 132
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "g": "0x03",
+   "cells": {
+    "XOR": 10
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 120
+  },
+  {
+   "design": "gf_cmul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "g": "0x03",
+   "cells": {
+    "XOR": 10
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 256",
+   "transistors": 120
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x1B0",
+   "cells": {
+    "XOR": 32
+   },
+   "front": [
+    [
+     0,
+     5
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 384
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x1B0",
+   "cells": {
+    "XOR": 24
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 288
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x1B0",
+   "cells": {
+    "NOT": 3,
+    "XOR": 29
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 354
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x122",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x122",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x122",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x3B1",
+   "cells": {
+    "XOR": 35
+   },
+   "front": [
+    [
+     0,
+     7
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 1024",
+   "transistors": 420
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x3B1",
+   "cells": {
+    "XOR": 26
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 312
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x3B1",
+   "cells": {
+    "XOR": 32
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 384
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x109",
+   "cells": {
+    "XOR": 29
+   },
+   "front": [
+    [
+     0,
+     5
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 348
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x109",
+   "cells": {
+    "XOR": 22
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 264
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x109",
+   "cells": {
+    "NOT": 6,
+    "XOR": 28
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 348
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x250",
+   "cells": {
+    "XOR": 27
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 324
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x250",
+   "cells": {
+    "XOR": 23
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 276
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x250",
+   "cells": {
+    "NOT": 3,
+    "XOR": 25
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 306
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x187",
+   "cells": {
+    "XOR": 25
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 300
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x187",
+   "cells": {
+    "XOR": 23
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 276
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x187",
+   "cells": {
+    "NOT": 4,
+    "XOR": 24
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 296
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x266",
+   "cells": {
+    "XOR": 30
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 360
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x266",
+   "cells": {
+    "XOR": 25
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 300
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x266",
+   "cells": {
+    "XOR": 27
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 324
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x384",
+   "cells": {
+    "XOR": 34
+   },
+   "front": [
+    [
+     0,
+     5
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 408
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x384",
+   "cells": {
+    "XOR": 22
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 264
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x384",
+   "cells": {
+    "NOT": 6,
+    "XOR": 30
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 372
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x39D",
+   "cells": {
+    "XOR": 44
+   },
+   "front": [
+    [
+     0,
+     6
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1024",
+   "transistors": 528
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x39D",
+   "cells": {
+    "XOR": 34
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 408
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x39D",
+   "cells": {
+    "XOR": 38
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 456
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x290",
+   "cells": {
+    "XOR": 30
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 360
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x290",
+   "cells": {
+    "XOR": 24
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 288
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x290",
+   "cells": {
+    "NOT": 4,
+    "XOR": 26
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 320
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x20",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x20",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x20",
+   "cells": {
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     1
+    ]
+   ],
+   "levels": 1,
+   "checked": "all 1024",
+   "transistors": 60
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x2BD",
+   "cells": {
+    "XOR": 42
+   },
+   "front": [
+    [
+     0,
+     6
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1024",
+   "transistors": 504
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x2BD",
+   "cells": {
+    "XOR": 33
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 396
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x2BD",
+   "cells": {
+    "XOR": 37
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 444
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x6",
+   "cells": {
+    "XOR": 13
+   },
+   "front": [
+    [
+     0,
+     3
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 156
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x6",
+   "cells": {
+    "XOR": 12
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 1024",
+   "transistors": 144
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x6",
+   "cells": {
+    "XOR": 12
+   },
+   "front": [
+    [
+     0,
+     2
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 1024",
+   "transistors": 144
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "g": "0x388",
+   "cells": {
+    "XOR": 51
+   },
+   "front": [
+    [
+     0,
+     9
+    ]
+   ],
+   "levels": 9,
+   "checked": "all 1024",
+   "transistors": 612
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "g": "0x388",
+   "cells": {
+    "XOR": 26
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 312
+  },
+  {
+   "design": "gf_cmul",
+   "field": "rs528",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "g": "0x388",
+   "cells": {
+    "NOT": 2,
+    "XOR": 38
+   },
+   "front": [
+    [
+     0,
+     4
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 1024",
+   "transistors": 460
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "d": 1,
+   "cells": {
+    "AND": 4,
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 512",
+   "transistors": 84
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "d": 1,
+   "cells": {
+    "AND": 4,
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 512",
+   "transistors": 84
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "d": 1,
+   "cells": {
+    "AND": 4,
+    "XOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 512",
+   "transistors": 84
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 1,
+   "cells": {
+    "AND": 1,
+    "NAND": 3,
+    "XNOR": 5
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 512",
+   "transistors": 78
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 1,
+   "cells": {
+    "AND": 7,
+    "DFF_P": 15,
+    "MUX": 4,
+    "NAND": 32,
+    "NOR": 2,
+    "NOT": 2,
+    "OR": 1,
+    "XNOR": 6
+   },
+   "front": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "levels": 6,
+   "front_c": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "checked": "all 256",
+   "transistors": 548
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "d": 2,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "d": 2,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "d": 2,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 2,
+   "cells": {
+    "AND": 7,
+    "NAND": 1,
+    "XNOR": 9,
+    "XOR": 2
+   },
+   "front": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 1024",
+   "transistors": 178
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 2,
+   "cells": {
+    "AND": 8,
+    "DFF_P": 14,
+    "MUX": 8,
+    "NAND": 15,
+    "NOR": 12,
+    "NOT": 1,
+    "OR": 2,
+    "XNOR": 9,
+    "XOR": 2
+   },
+   "front": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "levels": 5,
+   "front_c": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "checked": "all 256",
+   "transistors": 622
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "d": 4,
+   "cells": {
+    "AND": 16,
+    "XOR": 23
+   },
+   "front": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 4096",
+   "transistors": 372
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "d": 4,
+   "cells": {
+    "AND": 16,
+    "XOR": 23
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 372
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "d": 4,
+   "cells": {
+    "AND": 16,
+    "XOR": 23
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 372
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 4,
+   "cells": {
+    "AND": 13,
+    "NAND": 3,
+    "XNOR": 20,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 366
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "d": 4,
+   "cells": {
+    "AND": 15,
+    "DFF_P": 13,
+    "MUX": 4,
+    "NAND": 21,
+    "NOR": 9,
+    "NOT": 1,
+    "XNOR": 20,
+    "XOR": 3
+   },
+   "front": [
+    [
+     3,
+     4
+    ]
+   ],
+   "levels": 7,
+   "front_c": [
+    [
+     3,
+     4
+    ]
+   ],
+   "checked": "all 256",
+   "transistors": 744
+  },
+  {
+   "design": "gf_mul",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "cells": {
+    "AND": 12,
+    "NAND": 4,
+    "XNOR": 12,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 268
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "cells": {
+    "AND": 14,
+    "NAND": 2,
+    "XNOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 272
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "gf16",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "price",
+   "cells": {
+    "AND": 8,
+    "NAND": 4,
+    "XNOR": 14,
+    "XOR": 5
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 292
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "d": 1,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 131072",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "d": 1,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 131072",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "d": 1,
+   "cells": {
+    "AND": 8,
+    "XOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 131072",
+   "transistors": 180
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 1,
+   "cells": {
+    "AND": 3,
+    "NAND": 5,
+    "XNOR": 11
+   },
+   "front": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "levels": 2,
+   "checked": "all 131072",
+   "transistors": 170
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 1,
+   "cells": {
+    "AND": 14,
+    "DFF_P": 28,
+    "MUX": 8,
+    "NAND": 62,
+    "NOR": 2,
+    "NOT": 2,
+    "OR": 2,
+    "XNOR": 13
+   },
+   "front": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "levels": 7,
+   "front_c": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "checked": "all 65536",
+   "transistors": 1056
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "d": 2,
+   "cells": {
+    "AND": 16,
+    "XOR": 25
+   },
+   "front": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 262144",
+   "transistors": 396
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "d": 2,
+   "cells": {
+    "AND": 19,
+    "NOT": 4,
+    "XOR": 23
+   },
+   "front": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 262144",
+   "transistors": 398
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "d": 2,
+   "cells": {
+    "AND": 16,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 262144",
+   "transistors": 384
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 2,
+   "cells": {
+    "AND": 14,
+    "NAND": 4,
+    "OR": 1,
+    "XNOR": 20,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 262144",
+   "transistors": 382
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 2,
+   "cells": {
+    "AND": 22,
+    "DFF_P": 27,
+    "MUX": 8,
+    "NAND": 61,
+    "NOR": 2,
+    "NOT": 2,
+    "OR": 2,
+    "XNOR": 22,
+    "XOR": 2
+   },
+   "front": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "levels": 6,
+   "front_c": [
+    [
+     3,
+     3
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "checked": "all 65536",
+   "transistors": 1216
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "d": 4,
+   "cells": {
+    "AND": 32,
+    "XOR": 53
+   },
+   "front": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 1048576",
+   "transistors": 828
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "d": 4,
+   "cells": {
+    "AND": 32,
+    "XOR": 51
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 804
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "d": 4,
+   "cells": {
+    "AND": 32,
+    "NOT": 5,
+    "XOR": 52
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 826
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 4,
+   "cells": {
+    "AND": 24,
+    "NAND": 8,
+    "XNOR": 41,
+    "XOR": 10
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 788
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 4,
+   "cells": {
+    "AND": 26,
+    "DFF_P": 26,
+    "MUX": 16,
+    "NAND": 32,
+    "NOR": 22,
+    "NOT": 3,
+    "OR": 3,
+    "XNOR": 47,
+    "XOR": 5
+   },
+   "front": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "levels": 8,
+   "front_c": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "checked": "all 65536",
+   "transistors": 1628
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "written",
+   "d": 8,
+   "cells": {
+    "AND": 64,
+    "XOR": 109
+   },
+   "front": [
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 13,
+   "checked": "random 2048",
+   "transistors": 1692
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "area",
+   "d": 8,
+   "cells": {
+    "AND": 64,
+    "XOR": 105
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 1644
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "delay",
+   "d": 8,
+   "cells": {
+    "AND": 64,
+    "NOT": 10,
+    "XOR": 111
+   },
+   "front": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 1736
+  },
+  {
+   "design": "gf_mul_digit_step",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 8,
+   "cells": {
+    "AND": 38,
+    "NAND": 21,
+    "NOR": 2,
+    "NOT": 4,
+    "OR": 3,
+    "XNOR": 92,
+    "XOR": 13
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 1606
+  },
+  {
+   "design": "gf_mul_digit",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "d": 8,
+   "cells": {
+    "AND": 48,
+    "DFF_P": 25,
+    "MUX": 8,
+    "NAND": 52,
+    "NOR": 23,
+    "NOT": 7,
+    "OR": 1,
+    "XNOR": 88,
+    "XOR": 16
+   },
+   "front": [
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "levels": 10,
+   "front_c": [
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "checked": "all 65536",
+   "transistors": 2352
+  },
+  {
+   "design": "gf_mul",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "cells": {
+    "AND": 44,
+    "NAND": 16,
+    "NOR": 4,
+    "NOT": 3,
+    "XNOR": 64,
+    "XOR": 13
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1274
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "cells": {
+    "AND": 53,
+    "NAND": 11,
+    "XNOR": 70,
+    "XOR": 2
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1226
+  },
+  {
+   "design": "gf_mul_kara",
+   "field": "raid6",
+   "m": 8,
+   "poly": "0x11D",
+   "flow": "price",
+   "cells": {
+    "AND": 40,
+    "NAND": 8,
+    "XNOR": 62,
+    "XOR": 12
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1160
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "written",
+   "cells": {
+    "AND": 4,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 16",
+   "transistors": 60
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "area",
+   "cells": {
+    "AND": 9,
+    "NOT": 10,
+    "XOR": 1
+   },
+   "front": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 16",
+   "transistors": 86
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "delay",
+   "cells": {
+    "AND": 4,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 16",
+   "transistors": 60
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "written",
+   "cells": {
+    "AND": 4,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 16",
+   "transistors": 60
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "area",
+   "cells": {
+    "AND": 9,
+    "NOT": 10,
+    "XOR": 1
+   },
+   "front": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 16",
+   "transistors": 86
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep2",
+   "m": 2,
+   "poly": "0x7",
+   "flow": "delay",
+   "cells": {
+    "AND": 4,
+    "XOR": 3
+   },
+   "front": [
+    [
+     1,
+     2
+    ]
+   ],
+   "levels": 3,
+   "checked": "all 16",
+   "transistors": 60
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "written",
+   "cells": {
+    "AND": 9,
+    "XOR": 8
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 150
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "area",
+   "cells": {
+    "AND": 12,
+    "NOT": 4,
+    "XOR": 7
+   },
+   "front": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 164
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "delay",
+   "cells": {
+    "AND": 9,
+    "XOR": 8
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 150
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "written",
+   "cells": {
+    "AND": 9,
+    "XOR": 8
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 150
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "area",
+   "cells": {
+    "AND": 9,
+    "XOR": 8
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 150
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep3",
+   "m": 3,
+   "poly": "0xB",
+   "flow": "delay",
+   "cells": {
+    "AND": 9,
+    "NOT": 3,
+    "XOR": 8
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 64",
+   "transistors": 156
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "written",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "area",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep4",
+   "m": 4,
+   "poly": "0x13",
+   "flow": "delay",
+   "cells": {
+    "AND": 16,
+    "XOR": 15
+   },
+   "front": [
+    [
+     1,
+     3
+    ]
+   ],
+   "levels": 4,
+   "checked": "all 256",
+   "transistors": 276
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "written",
+   "cells": {
+    "AND": 25,
+    "XOR": 25
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 1024",
+   "transistors": 450
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "area",
+   "cells": {
+    "AND": 25,
+    "XOR": 24
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 438
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep5",
+   "m": 5,
+   "poly": "0x25",
+   "flow": "delay",
+   "cells": {
+    "AND": 25,
+    "NOT": 6,
+    "XOR": 25
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 1024",
+   "transistors": 462
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "written",
+   "cells": {
+    "AND": 36,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 4096",
+   "transistors": 636
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "area",
+   "cells": {
+    "AND": 36,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 636
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "delay",
+   "cells": {
+    "AND": 36,
+    "NOT": 2,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 640
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "written",
+   "cells": {
+    "AND": 36,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 4096",
+   "transistors": 636
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "area",
+   "cells": {
+    "AND": 36,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 636
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep6",
+   "m": 6,
+   "poly": "0x43",
+   "flow": "delay",
+   "cells": {
+    "AND": 36,
+    "NOT": 3,
+    "XOR": 35
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 4096",
+   "transistors": 642
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "written",
+   "cells": {
+    "AND": 49,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "all 16384",
+   "transistors": 870
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "area",
+   "cells": {
+    "AND": 49,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 16384",
+   "transistors": 870
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "delay",
+   "cells": {
+    "AND": 49,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     4
+    ]
+   ],
+   "levels": 5,
+   "checked": "all 16384",
+   "transistors": 870
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "written",
+   "cells": {
+    "AND": 49,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "all 16384",
+   "transistors": 870
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "area",
+   "cells": {
+    "AND": 49,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 16384",
+   "transistors": 870
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep7",
+   "m": 7,
+   "poly": "0x83",
+   "flow": "delay",
+   "cells": {
+    "AND": 49,
+    "NOT": 9,
+    "XOR": 48
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 16384",
+   "transistors": 888
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1308
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 6,
+    "XOR": 77
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1320
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "written",
+   "cells": {
+    "AND": 64,
+    "XOR": 78
+   },
+   "front": [
+    [
+     1,
+     12
+    ]
+   ],
+   "levels": 13,
+   "checked": "all 65536",
+   "transistors": 1320
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "area",
+   "cells": {
+    "AND": 64,
+    "XOR": 76
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 65536",
+   "transistors": 1296
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep8",
+   "m": 8,
+   "poly": "0x11B",
+   "flow": "delay",
+   "cells": {
+    "AND": 64,
+    "NOT": 3,
+    "XOR": 79
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 65536",
+   "transistors": 1338
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "written",
+   "cells": {
+    "AND": 81,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "all 262144",
+   "transistors": 1446
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "area",
+   "cells": {
+    "AND": 81,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 262144",
+   "transistors": 1446
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "delay",
+   "cells": {
+    "AND": 81,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 262144",
+   "transistors": 1446
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "written",
+   "cells": {
+    "AND": 81,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "all 262144",
+   "transistors": 1446
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "area",
+   "cells": {
+    "AND": 81,
+    "NOT": 4,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "all 262144",
+   "transistors": 1454
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep9",
+   "m": 9,
+   "poly": "0x203",
+   "flow": "delay",
+   "cells": {
+    "AND": 81,
+    "NOT": 3,
+    "XOR": 80
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 262144",
+   "transistors": 1452
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "cells": {
+    "AND": 100,
+    "XOR": 99
+   },
+   "front": [
+    [
+     1,
+     10
+    ]
+   ],
+   "levels": 11,
+   "checked": "all 1048576",
+   "transistors": 1788
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "cells": {
+    "AND": 100,
+    "XOR": 99
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 1788
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "cells": {
+    "AND": 100,
+    "NOT": 2,
+    "XOR": 99
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 1792
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "written",
+   "cells": {
+    "AND": 100,
+    "XOR": 101
+   },
+   "front": [
+    [
+     1,
+     11
+    ]
+   ],
+   "levels": 12,
+   "checked": "all 1048576",
+   "transistors": 1812
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "area",
+   "cells": {
+    "AND": 100,
+    "NOT": 3,
+    "XOR": 101
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 1818
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep10",
+   "m": 10,
+   "poly": "0x409",
+   "flow": "delay",
+   "cells": {
+    "AND": 100,
+    "NOT": 11,
+    "XOR": 101
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "all 1048576",
+   "transistors": 1834
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "written",
+   "cells": {
+    "AND": 121,
+    "XOR": 120
+   },
+   "front": [
+    [
+     1,
+     11
+    ]
+   ],
+   "levels": 12,
+   "checked": "random 2048",
+   "transistors": 2166
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "area",
+   "cells": {
+    "AND": 121,
+    "XOR": 120
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 2166
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "delay",
+   "cells": {
+    "AND": 121,
+    "NOT": 4,
+    "XOR": 120
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "random 2048",
+   "transistors": 2174
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "written",
+   "cells": {
+    "AND": 121,
+    "XOR": 121
+   },
+   "front": [
+    [
+     1,
+     12
+    ]
+   ],
+   "levels": 13,
+   "checked": "random 2048",
+   "transistors": 2178
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "area",
+   "cells": {
+    "AND": 121,
+    "NOT": 4,
+    "XOR": 121
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 2186
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep11",
+   "m": 11,
+   "poly": "0x805",
+   "flow": "delay",
+   "cells": {
+    "AND": 121,
+    "NOT": 11,
+    "XOR": 121
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "random 2048",
+   "transistors": 2200
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "written",
+   "cells": {
+    "AND": 144,
+    "XOR": 143
+   },
+   "front": [
+    [
+     1,
+     12
+    ]
+   ],
+   "levels": 13,
+   "checked": "random 2048",
+   "transistors": 2580
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "area",
+   "cells": {
+    "AND": 144,
+    "XOR": 143
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 2580
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "delay",
+   "cells": {
+    "AND": 144,
+    "NOT": 2,
+    "XOR": 143
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "random 2048",
+   "transistors": 2584
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "written",
+   "cells": {
+    "AND": 144,
+    "XOR": 145
+   },
+   "front": [
+    [
+     1,
+     13
+    ]
+   ],
+   "levels": 14,
+   "checked": "random 2048",
+   "transistors": 2604
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "area",
+   "cells": {
+    "AND": 144,
+    "XOR": 145
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 2604
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep12",
+   "m": 12,
+   "poly": "0x1009",
+   "flow": "delay",
+   "cells": {
+    "AND": 144,
+    "NOT": 8,
+    "XOR": 146
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "random 2048",
+   "transistors": 2632
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "written",
+   "cells": {
+    "AND": 169,
+    "XOR": 192
+   },
+   "front": [
+    [
+     1,
+     13
+    ]
+   ],
+   "levels": 14,
+   "checked": "random 2048",
+   "transistors": 3318
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "area",
+   "cells": {
+    "AND": 169,
+    "XOR": 192
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 3318
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "delay",
+   "cells": {
+    "AND": 169,
+    "NOT": 18,
+    "XOR": 192
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 3354
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "written",
+   "cells": {
+    "AND": 169,
+    "XOR": 199
+   },
+   "front": [
+    [
+     1,
+     17
+    ]
+   ],
+   "levels": 18,
+   "checked": "random 2048",
+   "transistors": 3402
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "area",
+   "cells": {
+    "AND": 173,
+    "NOT": 13,
+    "XOR": 191
+   },
+   "front": [
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 3356
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep13",
+   "m": 13,
+   "poly": "0x201B",
+   "flow": "delay",
+   "cells": {
+    "AND": 169,
+    "NOT": 12,
+    "XOR": 201
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 3450
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "written",
+   "cells": {
+    "AND": 196,
+    "XOR": 195
+   },
+   "front": [
+    [
+     1,
+     14
+    ]
+   ],
+   "levels": 15,
+   "checked": "random 2048",
+   "transistors": 3516
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "area",
+   "cells": {
+    "AND": 196,
+    "XOR": 195
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 3516
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "delay",
+   "cells": {
+    "AND": 196,
+    "NOT": 4,
+    "XOR": 195
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 3524
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "written",
+   "cells": {
+    "AND": 196,
+    "XOR": 199
+   },
+   "front": [
+    [
+     1,
+     15
+    ]
+   ],
+   "levels": 16,
+   "checked": "random 2048",
+   "transistors": 3564
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "area",
+   "cells": {
+    "AND": 196,
+    "XOR": 198
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 3552
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep14",
+   "m": 14,
+   "poly": "0x4021",
+   "flow": "delay",
+   "cells": {
+    "AND": 196,
+    "NOT": 14,
+    "XOR": 199
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 3592
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "written",
+   "cells": {
+    "AND": 225,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     15
+    ]
+   ],
+   "levels": 16,
+   "checked": "random 2048",
+   "transistors": 4038
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "area",
+   "cells": {
+    "AND": 225,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 4038
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "delay",
+   "cells": {
+    "AND": 225,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     5
+    ]
+   ],
+   "levels": 6,
+   "checked": "random 2048",
+   "transistors": 4038
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "written",
+   "cells": {
+    "AND": 225,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     15
+    ]
+   ],
+   "levels": 16,
+   "checked": "random 2048",
+   "transistors": 4038
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "area",
+   "cells": {
+    "AND": 225,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 4038
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep15",
+   "m": 15,
+   "poly": "0x8003",
+   "flow": "delay",
+   "cells": {
+    "AND": 225,
+    "NOT": 9,
+    "XOR": 224
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 4056
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 285
+   },
+   "front": [
+    [
+     1,
+     16
+    ]
+   ],
+   "levels": 17,
+   "checked": "random 2048",
+   "transistors": 4956
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "area",
+   "cells": {
+    "AND": 256,
+    "XOR": 285
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 4956
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 20,
+    "XOR": 285
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 4996
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "written",
+   "cells": {
+    "AND": 256,
+    "XOR": 295
+   },
+   "front": [
+    [
+     1,
+     20
+    ]
+   ],
+   "levels": 21,
+   "checked": "random 2048",
+   "transistors": 5076
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "area",
+   "cells": {
+    "AND": 260,
+    "NOT": 13,
+    "XOR": 290
+   },
+   "front": [
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 5066
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep16",
+   "m": 16,
+   "poly": "0x1002B",
+   "flow": "delay",
+   "cells": {
+    "AND": 256,
+    "NOT": 11,
+    "XOR": 297
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 5122
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "written",
+   "cells": {
+    "AND": 289,
+    "XOR": 288
+   },
+   "front": [
+    [
+     1,
+     17
+    ]
+   ],
+   "levels": 18,
+   "checked": "random 2048",
+   "transistors": 5190
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "area",
+   "cells": {
+    "AND": 289,
+    "XOR": 288
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 5190
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "delay",
+   "cells": {
+    "AND": 289,
+    "NOT": 2,
+    "XOR": 288
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5194
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "written",
+   "cells": {
+    "AND": 289,
+    "XOR": 290
+   },
+   "front": [
+    [
+     1,
+     18
+    ]
+   ],
+   "levels": 19,
+   "checked": "random 2048",
+   "transistors": 5214
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "area",
+   "cells": {
+    "AND": 289,
+    "NOT": 8,
+    "XOR": 290
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5230
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep17",
+   "m": 17,
+   "poly": "0x20009",
+   "flow": "delay",
+   "cells": {
+    "AND": 289,
+    "NOT": 18,
+    "XOR": 290
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5250
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "written",
+   "cells": {
+    "AND": 324,
+    "XOR": 323
+   },
+   "front": [
+    [
+     1,
+     18
+    ]
+   ],
+   "levels": 19,
+   "checked": "random 2048",
+   "transistors": 5820
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "area",
+   "cells": {
+    "AND": 324,
+    "XOR": 323
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5820
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "delay",
+   "cells": {
+    "AND": 324,
+    "NOT": 4,
+    "XOR": 323
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5828
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "written",
+   "cells": {
+    "AND": 324,
+    "XOR": 325
+   },
+   "front": [
+    [
+     1,
+     19
+    ]
+   ],
+   "levels": 20,
+   "checked": "random 2048",
+   "transistors": 5844
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "area",
+   "cells": {
+    "AND": 324,
+    "NOT": 4,
+    "XOR": 325
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5852
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep18",
+   "m": 18,
+   "poly": "0x40009",
+   "flow": "delay",
+   "cells": {
+    "AND": 324,
+    "NOT": 18,
+    "XOR": 325
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 5880
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "written",
+   "cells": {
+    "AND": 361,
+    "XOR": 396
+   },
+   "front": [
+    [
+     1,
+     19
+    ]
+   ],
+   "levels": 20,
+   "checked": "random 2048",
+   "transistors": 6918
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "area",
+   "cells": {
+    "AND": 361,
+    "XOR": 396
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 6918
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "delay",
+   "cells": {
+    "AND": 361,
+    "NOT": 22,
+    "XOR": 396
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 6962
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "written",
+   "cells": {
+    "AND": 361,
+    "XOR": 409
+   },
+   "front": [
+    [
+     1,
+     24
+    ]
+   ],
+   "levels": 25,
+   "checked": "random 2048",
+   "transistors": 7074
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "area",
+   "cells": {
+    "AND": 361,
+    "NOT": 14,
+    "XOR": 396
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 6946
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep19",
+   "m": 19,
+   "poly": "0x80027",
+   "flow": "delay",
+   "cells": {
+    "AND": 361,
+    "NOT": 17,
+    "XOR": 414
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 7168
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "written",
+   "cells": {
+    "AND": 400,
+    "XOR": 399
+   },
+   "front": [
+    [
+     1,
+     20
+    ]
+   ],
+   "levels": 21,
+   "checked": "random 2048",
+   "transistors": 7188
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "area",
+   "cells": {
+    "AND": 400,
+    "XOR": 399
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 7188
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "delay",
+   "cells": {
+    "AND": 400,
+    "NOT": 4,
+    "XOR": 399
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 7196
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "written",
+   "cells": {
+    "AND": 400,
+    "XOR": 401
+   },
+   "front": [
+    [
+     1,
+     21
+    ]
+   ],
+   "levels": 22,
+   "checked": "random 2048",
+   "transistors": 7212
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "area",
+   "cells": {
+    "AND": 400,
+    "NOT": 4,
+    "XOR": 400
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 7208
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep20",
+   "m": 20,
+   "poly": "0x100009",
+   "flow": "delay",
+   "cells": {
+    "AND": 400,
+    "NOT": 20,
+    "XOR": 401
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 7252
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "written",
+   "cells": {
+    "AND": 441,
+    "XOR": 440
+   },
+   "front": [
+    [
+     1,
+     21
+    ]
+   ],
+   "levels": 22,
+   "checked": "random 2048",
+   "transistors": 7926
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "area",
+   "cells": {
+    "AND": 441,
+    "XOR": 440
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 7926
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "delay",
+   "cells": {
+    "AND": 441,
+    "XOR": 440
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 7926
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "written",
+   "cells": {
+    "AND": 441,
+    "XOR": 441
+   },
+   "front": [
+    [
+     1,
+     22
+    ]
+   ],
+   "levels": 23,
+   "checked": "random 2048",
+   "transistors": 7938
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "area",
+   "cells": {
+    "AND": 441,
+    "NOT": 10,
+    "XOR": 440
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 7946
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep21",
+   "m": 21,
+   "poly": "0x200005",
+   "flow": "delay",
+   "cells": {
+    "AND": 441,
+    "NOT": 17,
+    "XOR": 441
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 7972
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "written",
+   "cells": {
+    "AND": 484,
+    "XOR": 483
+   },
+   "front": [
+    [
+     1,
+     22
+    ]
+   ],
+   "levels": 23,
+   "checked": "random 2048",
+   "transistors": 8700
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "area",
+   "cells": {
+    "AND": 484,
+    "XOR": 483
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 8700
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "delay",
+   "cells": {
+    "AND": 484,
+    "NOT": 6,
+    "XOR": 483
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 8712
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "written",
+   "cells": {
+    "AND": 484,
+    "XOR": 483
+   },
+   "front": [
+    [
+     1,
+     22
+    ]
+   ],
+   "levels": 23,
+   "checked": "random 2048",
+   "transistors": 8700
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "area",
+   "cells": {
+    "AND": 488,
+    "NOT": 21,
+    "XOR": 482
+   },
+   "front": [
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 8754
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep22",
+   "m": 22,
+   "poly": "0x400003",
+   "flow": "delay",
+   "cells": {
+    "AND": 484,
+    "NOT": 17,
+    "XOR": 483
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 8734
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "written",
+   "cells": {
+    "AND": 529,
+    "XOR": 528
+   },
+   "front": [
+    [
+     1,
+     23
+    ]
+   ],
+   "levels": 24,
+   "checked": "random 2048",
+   "transistors": 9510
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "area",
+   "cells": {
+    "AND": 529,
+    "XOR": 528
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 9510
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "delay",
+   "cells": {
+    "AND": 529,
+    "NOT": 6,
+    "XOR": 528
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 9522
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "written",
+   "cells": {
+    "AND": 529,
+    "XOR": 532
+   },
+   "front": [
+    [
+     1,
+     24
+    ]
+   ],
+   "levels": 25,
+   "checked": "random 2048",
+   "transistors": 9558
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "area",
+   "cells": {
+    "AND": 529,
+    "NOT": 3,
+    "XOR": 531
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 9552
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep23",
+   "m": 23,
+   "poly": "0x800021",
+   "flow": "delay",
+   "cells": {
+    "AND": 529,
+    "NOT": 26,
+    "XOR": 532
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 9610
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "written",
+   "cells": {
+    "AND": 576,
+    "XOR": 621
+   },
+   "front": [
+    [
+     1,
+     24
+    ]
+   ],
+   "levels": 25,
+   "checked": "random 2048",
+   "transistors": 10908
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "area",
+   "cells": {
+    "AND": 582,
+    "NOT": 8,
+    "XOR": 619
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 10936
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "delay",
+   "cells": {
+    "AND": 576,
+    "NOT": 34,
+    "XOR": 621
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 10976
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "written",
+   "cells": {
+    "AND": 576,
+    "XOR": 628
+   },
+   "front": [
+    [
+     1,
+     28
+    ]
+   ],
+   "levels": 29,
+   "checked": "random 2048",
+   "transistors": 10992
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "area",
+   "cells": {
+    "AND": 580,
+    "NOT": 18,
+    "XOR": 618
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 10932
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep24",
+   "m": 24,
+   "poly": "0x100001B",
+   "flow": "delay",
+   "cells": {
+    "AND": 576,
+    "NOT": 18,
+    "XOR": 634
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 11100
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "written",
+   "cells": {
+    "AND": 625,
+    "XOR": 624
+   },
+   "front": [
+    [
+     1,
+     25
+    ]
+   ],
+   "levels": 26,
+   "checked": "random 2048",
+   "transistors": 11238
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "area",
+   "cells": {
+    "AND": 625,
+    "XOR": 624
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 11238
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "delay",
+   "cells": {
+    "AND": 625,
+    "NOT": 6,
+    "XOR": 624
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 11250
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "written",
+   "cells": {
+    "AND": 625,
+    "XOR": 626
+   },
+   "front": [
+    [
+     1,
+     26
+    ]
+   ],
+   "levels": 27,
+   "checked": "random 2048",
+   "transistors": 11262
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "area",
+   "cells": {
+    "AND": 625,
+    "NOT": 9,
+    "XOR": 626
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 11280
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep25",
+   "m": 25,
+   "poly": "0x2000009",
+   "flow": "delay",
+   "cells": {
+    "AND": 625,
+    "NOT": 30,
+    "XOR": 626
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 11322
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "written",
+   "cells": {
+    "AND": 676,
+    "XOR": 725
+   },
+   "front": [
+    [
+     1,
+     26
+    ]
+   ],
+   "levels": 27,
+   "checked": "random 2048",
+   "transistors": 12756
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "area",
+   "cells": {
+    "AND": 679,
+    "NOT": 4,
+    "XOR": 724
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 12770
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "delay",
+   "cells": {
+    "AND": 676,
+    "NOT": 32,
+    "XOR": 725
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 12820
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "written",
+   "cells": {
+    "AND": 676,
+    "XOR": 732
+   },
+   "front": [
+    [
+     1,
+     30
+    ]
+   ],
+   "levels": 31,
+   "checked": "random 2048",
+   "transistors": 12840
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "area",
+   "cells": {
+    "AND": 680,
+    "NOT": 23,
+    "XOR": 723
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 12802
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep26",
+   "m": 26,
+   "poly": "0x400001B",
+   "flow": "delay",
+   "cells": {
+    "AND": 676,
+    "NOT": 18,
+    "XOR": 733
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 12888
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "written",
+   "cells": {
+    "AND": 729,
+    "XOR": 780
+   },
+   "front": [
+    [
+     1,
+     27
+    ]
+   ],
+   "levels": 28,
+   "checked": "random 2048",
+   "transistors": 13734
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "area",
+   "cells": {
+    "AND": 729,
+    "XOR": 780
+   },
+   "front": [
+    [
+     1,
+     9
+    ]
+   ],
+   "levels": 10,
+   "checked": "random 2048",
+   "transistors": 13734
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "delay",
+   "cells": {
+    "AND": 729,
+    "NOT": 34,
+    "XOR": 780
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 13802
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "written",
+   "cells": {
+    "AND": 729,
+    "XOR": 793
+   },
+   "front": [
+    [
+     1,
+     32
+    ]
+   ],
+   "levels": 33,
+   "checked": "random 2048",
+   "transistors": 13890
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "area",
+   "cells": {
+    "AND": 729,
+    "NOT": 22,
+    "XOR": 782
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 13802
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep27",
+   "m": 27,
+   "poly": "0x8000027",
+   "flow": "delay",
+   "cells": {
+    "AND": 729,
+    "NOT": 24,
+    "XOR": 794
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 13950
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "written",
+   "cells": {
+    "AND": 784,
+    "XOR": 783
+   },
+   "front": [
+    [
+     1,
+     28
+    ]
+   ],
+   "levels": 29,
+   "checked": "random 2048",
+   "transistors": 14100
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "area",
+   "cells": {
+    "AND": 784,
+    "XOR": 783
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 14100
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "delay",
+   "cells": {
+    "AND": 784,
+    "NOT": 2,
+    "XOR": 783
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 14104
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "written",
+   "cells": {
+    "AND": 784,
+    "XOR": 783
+   },
+   "front": [
+    [
+     1,
+     28
+    ]
+   ],
+   "levels": 29,
+   "checked": "random 2048",
+   "transistors": 14100
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "area",
+   "cells": {
+    "AND": 788,
+    "NOT": 24,
+    "XOR": 782
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 14160
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep28",
+   "m": 28,
+   "poly": "0x10000003",
+   "flow": "delay",
+   "cells": {
+    "AND": 784,
+    "NOT": 17,
+    "XOR": 783
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 14134
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "written",
+   "cells": {
+    "AND": 841,
+    "XOR": 840
+   },
+   "front": [
+    [
+     1,
+     29
+    ]
+   ],
+   "levels": 30,
+   "checked": "random 2048",
+   "transistors": 15126
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "area",
+   "cells": {
+    "AND": 841,
+    "NOT": 2,
+    "XOR": 840
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 15130
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "delay",
+   "cells": {
+    "AND": 841,
+    "NOT": 2,
+    "XOR": 840
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 15130
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "written",
+   "cells": {
+    "AND": 841,
+    "XOR": 841
+   },
+   "front": [
+    [
+     1,
+     30
+    ]
+   ],
+   "levels": 31,
+   "checked": "random 2048",
+   "transistors": 15138
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "area",
+   "cells": {
+    "AND": 841,
+    "NOT": 19,
+    "XOR": 841
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 15176
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep29",
+   "m": 29,
+   "poly": "0x20000005",
+   "flow": "delay",
+   "cells": {
+    "AND": 841,
+    "NOT": 25,
+    "XOR": 841
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 15188
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "written",
+   "cells": {
+    "AND": 900,
+    "XOR": 899
+   },
+   "front": [
+    [
+     1,
+     30
+    ]
+   ],
+   "levels": 31,
+   "checked": "random 2048",
+   "transistors": 16188
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "area",
+   "cells": {
+    "AND": 900,
+    "XOR": 899
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 16188
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "delay",
+   "cells": {
+    "AND": 900,
+    "NOT": 4,
+    "XOR": 899
+   },
+   "front": [
+    [
+     1,
+     6
+    ]
+   ],
+   "levels": 7,
+   "checked": "random 2048",
+   "transistors": 16196
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "written",
+   "cells": {
+    "AND": 900,
+    "XOR": 899
+   },
+   "front": [
+    [
+     1,
+     30
+    ]
+   ],
+   "levels": 31,
+   "checked": "random 2048",
+   "transistors": 16188
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "area",
+   "cells": {
+    "AND": 904,
+    "NOT": 17,
+    "XOR": 898
+   },
+   "front": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 16234
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep30",
+   "m": 30,
+   "poly": "0x40000003",
+   "flow": "delay",
+   "cells": {
+    "AND": 900,
+    "NOT": 17,
+    "XOR": 899
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 16222
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "written",
+   "cells": {
+    "AND": 961,
+    "XOR": 960
+   },
+   "front": [
+    [
+     1,
+     31
+    ]
+   ],
+   "levels": 32,
+   "checked": "random 2048",
+   "transistors": 17286
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "area",
+   "cells": {
+    "AND": 961,
+    "XOR": 960
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 17286
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "delay",
+   "cells": {
+    "AND": 961,
+    "NOT": 2,
+    "XOR": 960
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 17290
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "written",
+   "cells": {
+    "AND": 961,
+    "XOR": 962
+   },
+   "front": [
+    [
+     1,
+     32
+    ]
+   ],
+   "levels": 33,
+   "checked": "random 2048",
+   "transistors": 17310
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "area",
+   "cells": {
+    "AND": 961,
+    "NOT": 15,
+    "XOR": 962
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 17340
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep31",
+   "m": 31,
+   "poly": "0x80000009",
+   "flow": "delay",
+   "cells": {
+    "AND": 961,
+    "NOT": 27,
+    "XOR": 962
+   },
+   "front": [
+    [
+     1,
+     7
+    ]
+   ],
+   "levels": 8,
+   "checked": "random 2048",
+   "transistors": 17364
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     32
+    ]
+   ],
+   "levels": 33,
+   "checked": "random 2048",
+   "transistors": 19164
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     10
+    ]
+   ],
+   "levels": 11,
+   "checked": "random 2048",
+   "transistors": 19164
+  },
+  {
+   "design": "gf_mul",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "AND": 1024,
+    "NOT": 52,
+    "XOR": 1085
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 19268
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "written",
+   "cells": {
+    "AND": 1024,
+    "XOR": 1104
+   },
+   "front": [
+    [
+     1,
+     37
+    ]
+   ],
+   "levels": 38,
+   "checked": "random 2048",
+   "transistors": 19392
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "area",
+   "cells": {
+    "AND": 1028,
+    "NOT": 19,
+    "XOR": 1102
+   },
+   "front": [
+    [
+     1,
+     9
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "levels": 10,
+   "checked": "random 2048",
+   "transistors": 19430
+  },
+  {
+   "design": "gf_mul_school",
+   "field": "sweep32",
+   "m": 32,
+   "poly": "0x10000008D",
+   "flow": "delay",
+   "cells": {
+    "AND": 1024,
+    "NOT": 28,
+    "XOR": 1117
+   },
+   "front": [
+    [
+     1,
+     8
+    ]
+   ],
+   "levels": 9,
+   "checked": "random 2048",
+   "transistors": 19604
+  }
+ ]
+}
