@@ -143,6 +143,16 @@ python3 python/ch48_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They run both encoders on every message of the (7,4) code, compare the syndrome for the two places where the received bits can enter, and run the Meggitt decoder on every correctable error of the (7,4) and (15,7) codes. They also try every correctable pattern of six codes, the binary Golay code among them, in every rotation to count what error trapping catches. The third draws the chapter's eight figures.
 
+"Shortened and Quasi-Cyclic Codes" leaves out message bits to fit a cyclic code to a given word size, finds what the syndrome register needs so that the Meggitt decoder still acts at the right clock, and builds codes from circulant matrices.
+
+```bash
+python3 python/ch49_shortened_and_quasi_cyclic_codes.py
+octave --no-window-system --norc --quiet octave/ch49_shortened_and_quasi_cyclic_codes.m
+python3 python/ch49_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They run the drawn decoder of the (12,8) code on all 4096 words of length 12, loading phase included, count what happens to double errors at every shortened length, compare circulant matrices with polynomials modulo x^m - 1, and search the rate-1/2 codes with two sections of up to 12 bits. The third draws the chapter's nine figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
