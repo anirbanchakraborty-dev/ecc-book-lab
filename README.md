@@ -173,6 +173,16 @@ python3 python/ch51_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They count the bursts that escape, recompute the Hamming-distance breakpoints of three 32-bit and several shorter generators from their syndromes, and test the check values, residues and blind spots of the common parameter sets. The third draws the chapter's charts.
 
+"ARQ and Retransmission Protocols" builds stop-and-wait, go-back-N and selective repeat with their timers, windows and sequence numbers, derives the throughput of each, and computes how often a CRC lets a corrupted frame through.
+
+```bash
+python3 python/ch52_arq_and_retransmission_protocols.py
+octave --no-window-system --norc --quiet octave/ch52_arq_and_retransmission_protocols.m
+python3 python/ch52_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They test the bound on window sizes for every modulus up to 16, simulate finite windows, lost replies and bursts of damaged frames with fixed seeds, and count the undetected errors of a 16-bit check exactly and of CRC-32 at weight 5. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
