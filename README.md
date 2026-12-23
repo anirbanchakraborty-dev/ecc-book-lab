@@ -203,6 +203,16 @@ python3 python/ch54_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They search every generator polynomial for the longest burst-correcting codes, decode every correctable burst of the small codes with both decoders, sort the longer bursts by outcome, and check that the 458,752 bursts of the shortened GSM code have different syndromes. The third draws the chapter's figures.
 
+"Interleaving" proves how long a burst block and convolutional interleavers absorb, shows that an interleaved cyclic code is again cyclic, and compares the delay and memory of the two.
+
+```bash
+python3 python/ch55_interleaving.py
+octave --no-window-system --norc --quiet octave/ch55_interleaving.m
+python3 python/ch55_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They check the burst limit on every small array, find the limits of the interleaved cyclic codes by exhaustive search, compute the word failure probability on a Gilbert–Elliott channel, and count the symbols that each interleaver holds. The third draws the chapter's figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
