@@ -163,6 +163,16 @@ python3 python/ch50_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They search for the best BCH, Hartmann–Tzeng and Roos bounds by brute force, compare them with true minimum distances, compute idempotents and their values, and list the splittings behind the duadic codes. The third draws the chapter's charts.
 
+"CRC Codes" proves what a cyclic redundancy check catches at each frame length, shows how its polynomial is chosen, and computes CRC-32 and CRC-32C bit by bit.
+
+```bash
+python3 python/ch51_crc_codes.py
+octave --no-window-system --norc --quiet octave/ch51_crc_codes.m
+python3 python/ch51_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They count the bursts that escape, recompute the Hamming-distance breakpoints of three 32-bit and several shorter generators from their syndromes, and test the check values, residues and blind spots of the common parameter sets. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
