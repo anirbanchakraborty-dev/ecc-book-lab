@@ -123,6 +123,16 @@ python3 python/ch46_charts.py --out figures
 
 The first repeats the synthesis in about a minute and needs Yosys with its `yosys-abc`. The second needs Verilator 5. It compares both new multipliers with a shift-and-add multiplier, on every pair of operands in the field of 16 elements and the two byte fields and on 100,000 random pairs in the two widest fields for each of two digit sizes, and shows that a bench reducing by the wrong polynomial reports wrong products. The last two read the recorded measurements in `data/ch46/`, so they need neither tool. The chapter was measured with Yosys 0.71 and Verilator 5.054.
 
+"Cyclic Codes and Generator Polynomials" describes a code that is closed under rotation by one polynomial, builds both of its matrices and its encoder from that polynomial, and shows that every binary Hamming code has a cyclic form.
+
+```bash
+python3 python/ch47_cyclic_codes_and_generator_polynomials.py
+octave --no-window-system --norc --quiet octave/ch47_cyclic_codes_and_generator_polynomials.m
+python3 python/ch47_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They list the cyclic codes of lengths 3, 6, 7, 9 and 15, a ternary example of length 4 and the length-23 code with the parameters of the binary Golay code, and check the generator, the parity-check polynomial and the dual by going through the words. The third draws the chapter's seven figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
