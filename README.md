@@ -183,6 +183,16 @@ python3 python/ch52_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They test the bound on window sizes for every modulus up to 16, simulate finite windows, lost replies and bursts of damaged frames with fixed seeds, and count the undetected errors of a 16-bit check exactly and of CRC-32 at weight 5. The third draws the chapter's charts.
 
+"Parallel CRC Architectures" derives the logic that takes a whole word per clock, slices the same sum into tables for software, joins the CRCs of separate pieces, corrects for an incomplete last word, and shortens the feedback loop by a change of basis.
+
+```bash
+python3 python/ch53_parallel_crc_architectures.py
+octave --no-window-system --norc --quiet octave/ch53_parallel_crc_architectures.m
+python3 python/ch53_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They check every circuit against the catalog values of 14 CRCs and against 200 random messages with a fixed seed, count XOR gates for CRC-32 up to 512 bits per clock, and show what each common mistake in the bit order produces. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
