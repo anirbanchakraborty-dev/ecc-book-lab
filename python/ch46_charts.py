@@ -195,10 +195,10 @@ def depth_sweep() -> str:
         best = min(xor_levels(run(d, f"sweep{m}", "delay")) for d in ("gf_mul", "gf_mul_school"))
         x, y = rp(m, best)
         body.append(dot(x, y, GREEN if best == bound(polys[m]) else ORANGE, 3))
-    body += [text(rx + 8, ly + 10, "after the delay flow", size=12, weight_="600"),
-             text(rx + 8, ly + 28, "meets the bound", size=11, fill=GREEN),
-             text(rx + 8, ly + 44, "one level above it", size=11, fill=ORANGE),
-             text(rx + 8, ly + 60, "bound, dashed", size=11, fill=TEXT3)]
+    body += [text(rx + 90, ly + 138, "after the delay flow", size=12, weight_="600"),
+             text(rx + 90, ly + 156, "meets the bound", size=11, fill=GREEN),
+             text(rx + 90, ly + 172, "one level above it", size=11, fill=ORANGE),
+             text(rx + 90, ly + 188, "bound, dashed", size=11, fill=TEXT3)]
     body += [text(lx + lw / 2, ly + lh + 34, "field size m", "middle", size=11, fill=TEXT3),
              text(rx + rw / 2, ly + lh + 34, "field size m", "middle", size=11, fill=TEXT3),
              text(20, ly + lh + 58, "XOR levels on the deepest path, with one AND level, for m = 2 to 32.",

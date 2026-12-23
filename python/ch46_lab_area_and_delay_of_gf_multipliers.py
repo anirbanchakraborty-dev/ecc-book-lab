@@ -430,6 +430,9 @@ def check_small() -> None:
     same("constants where area flow equals greedy, is worse, is better",
          f"{sum(area[g] == gr[g] for g in RS528)} {sum(area[g] > gr[g] for g in RS528)} "
          f"{sum(area[g] < gr[g] for g in RS528)}", "6 8 0")
+    widest = max(RS528, key=lambda g: area[g] - gr[g])
+    same("widest gap between area flow and greedy: constant, area, greedy",
+         f"{widest} {area[widest]} {gr[widest]}", "925 34 28")
     same("g = 432: row by row, written, area, greedy",
          f"{naive_cost(rows[432])} {n_of(run('gf_cmul', 'rs528', 'written', 432), 'XOR')} {area[432]} {gr[432]}",
          "35 32 24 24")

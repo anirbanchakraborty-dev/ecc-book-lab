@@ -806,6 +806,8 @@ function check_small ()
   same ('greedy sharing', num (sum (gr)), '281');
   same ('constants where area flow equals greedy, is worse, is better', ...
         jn ([sum(ar == gr), sum(ar > gr), sum(ar < gr)]), '6 8 0');
+  [~, k] = max (ar - gr);
+  same ('widest gap between area flow and greedy: constant, area, greedy', jn ([gs(k), ar(k), gr(k)]), '925 34 28');
   k = find (gs == 432);
   same ('g = 432: row by row, written, area, greedy', jn ([rb(k), wr(k), ar(k), gr(k)]), '35 32 24 24');
   k = find (gs == 904);

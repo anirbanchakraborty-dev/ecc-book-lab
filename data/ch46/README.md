@@ -39,4 +39,4 @@ python3 synth/synth_gf.py --write    # measure again and rewrite the file
 python3 python/ch46_lab_area_and_delay_of_gf_multipliers.py
 ```
 
-The recorded run took 37 seconds on a recent laptop. The counts and depths depend on the Yosys and ABC build, since a different version can find a different netlist, so a run with another version may differ from the file. That is a property of synthesis, and the chapter discusses it.
+A full run takes about a minute on a recent laptop. The counts and depths depend on the Yosys and ABC build, since a different version can find a different netlist, so a run with another version may differ from the file. That is a property of synthesis, and the chapter discusses it.
