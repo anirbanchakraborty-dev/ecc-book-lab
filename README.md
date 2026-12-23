@@ -193,6 +193,16 @@ python3 python/ch53_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They check every circuit against the catalog values of 14 CRCs and against 200 random messages with a fixed seed, count XOR gates for CRC-32 up to 512 bits per clock, and show what each common mistake in the bit order produces. The third draws the chapter's charts.
 
+"Burst Errors and Fire Codes" proves how many check bits a burst needs, traps bursts with the syndrome register, builds the Fire codes and decodes them with two registers.
+
+```bash
+python3 python/ch54_burst_errors_and_fire_codes.py
+octave --no-window-system --norc --quiet octave/ch54_burst_errors_and_fire_codes.m
+python3 python/ch54_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They search every generator polynomial for the longest burst-correcting codes, decode every correctable burst of the small codes with both decoders, sort the longer bursts by outcome, and check that the 458,752 bursts of the shortened GSM code have different syndromes. The third draws the chapter's figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
