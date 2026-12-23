@@ -133,6 +133,16 @@ python3 python/ch47_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They list the cyclic codes of lengths 3, 6, 7, 9 and 15, a ternary example of length 4 and the length-23 code with the parameters of the binary Golay code, and check the generator, the parity-check polynomial and the dual by going through the words. The third draws the chapter's seven figures.
 
+"Encoding and Syndrome Circuits" builds the register that encodes a cyclic code while the message is being sent, computes the syndrome with the same register, and follows the Meggitt decoder and the error-trapping decoder clock by clock.
+
+```bash
+python3 python/ch48_encoding_and_syndrome_circuits.py
+octave --no-window-system --norc --quiet octave/ch48_encoding_and_syndrome_circuits.m
+python3 python/ch48_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They run both encoders on every message of the (7,4) code, compare the syndrome for the two places where the received bits can enter, and run the Meggitt decoder on every correctable error of the (7,4) and (15,7) codes. They also try every correctable pattern of six codes, the binary Golay code among them, in every rotation to count what error trapping catches. The third draws the chapter's eight figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
