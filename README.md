@@ -213,6 +213,16 @@ python3 python/ch55_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They check the burst limit on every small array, find the limits of the interleaved cyclic codes by exhaustive search, compute the word failure probability on a Gilbert–Elliott channel, and count the symbols that each interleaver holds. The third draws the chapter's figures.
 
+"Case Study: CRC in Links and Storage" computes the check fields of Ethernet, USB, PCI Express, iSCSI and protected disk sectors for whole frames, and shows what a link check cannot see.
+
+```bash
+python3 python/ch56_case_study_crc_in_links_and_storage.py
+octave --no-window-system --norc --quiet octave/ch56_case_study_crc_in_links_and_storage.m
+python3 python/ch56_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They check the fields against values published for an Ethernet frame, the USB packets, the iSCSI digests and the NVMe guards, find the lengths at which each generator loses distance, count the error patterns the shorter checks miss, and change data between two good links. The third draws the chapter's figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
