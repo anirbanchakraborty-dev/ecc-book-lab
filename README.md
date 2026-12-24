@@ -323,6 +323,16 @@ python3 python/ch65_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They run the four decoders on 343 received words of a code modulo 7, those that start with three zeros, and check that all four give the same answer. They also correct 120 patterns of one or two errors in one codeword of the (15,11) code over $\mathrm{GF}(16)$ with the three fast decoders. The multiplications and inversions are counted for that code and, without the linear system, for one word of the (255,239) code with eight errors. The third draws the chapter's charts.
 
+The chapter "Reed-Solomon Encoder and Syndrome Architectures" follows the registers of an encoder and of a syndrome unit clock by clock, and counts the XOR gates and the length of the loops when both take several symbols at every clock:
+
+```bash
+python3 python/ch66_rs_encoder_and_syndrome_architectures.py
+octave --no-window-system --norc --quiet octave/ch66_rs_encoder_and_syndrome_architectures.m
+python3 python/ch66_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They encode with one symbol per clock, with several, and from the values at the zeros of the generator, and check that the three agree on the 44 messages of length 11 over $\mathrm{GF}(16)$ with a single one bit. The gates are counted from the matrix of each constant multiplier, row by row and without sharing, for the Ethernet code RS(544,514) at 1 to 32 symbols per clock. These are counts from a model and not synthesis results. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
