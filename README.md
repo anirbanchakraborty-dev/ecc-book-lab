@@ -313,6 +313,16 @@ python3 python/ch64_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They list all 343 words of a code modulo 7 and all 4,096 words of a length-5 code over $\mathrm{GF}(16)$ and compare their weights with the formula for MDS codes. They also encode a made-up packet with the (204,188) code of digital television. The third draws the chapter's charts.
 
+The chapter "Transform and Interpolation Decoding" decodes received values with a linear system, with an algorithm that takes one point at a time, with Gao's decoder and with Blahut's transform decoder, and compares their work with that of the syndrome decoder:
+
+```bash
+python3 python/ch65_transform_and_interpolation_decoding.py
+octave --no-window-system --norc --quiet octave/ch65_transform_and_interpolation_decoding.m
+python3 python/ch65_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They run the four decoders on 343 received words of a code modulo 7, those that start with three zeros, and check that all four give the same answer. They also correct 120 patterns of one or two errors in one codeword of the (15,11) code over $\mathrm{GF}(16)$ with the three fast decoders. The multiplications and inversions are counted for that code and, without the linear system, for one word of the (255,239) code with eight errors. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
