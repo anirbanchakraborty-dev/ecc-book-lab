@@ -410,6 +410,18 @@ python3 python/ch73_charts.py --out figures
 
 The first and the second print the same lines, and the last draws the figures.
 
+The chapter "Majority Logic and Finite-Geometry Codes" lets several parity checks vote on one bit, takes the checks from difference sets and from the lines of finite planes, and counts the gates of the decoder. Its designs are in `hdl/majority/`: a parallel and a serial one-step decoder of the (15,7) code, the four-input majority element they share, the parallel decoder with only its seven data positions as outputs, and a parallel decoder that works from a table of syndromes. From the repository root:
+
+```
+python3 python/ch74_majority_logic_and_finite_geometry_codes.py
+octave --no-window-system --norc --quiet octave/ch74_majority_logic_and_finite_geometry_codes.m
+python3 python/ch74_charts.py --out figures
+python3 tb/majority/run_majority.py
+python3 synth/synth_majority.py
+```
+
+The first and the second print the same lines, and the third draws the figures. The fourth needs Verilator. It drives the three decoders with every codeword and every pattern of up to two errors, counts the patterns of three errors that each decoder corrects, and then plants seven faults that the bench has to catch. The fifth needs Yosys, and it counts two-input gates and logic levels. The last two compare their counts with `data/ch74/` and exit with an error if they differ, and `--write` rewrites the records.
+
 ## Layout
 
 The folders arrive as the chapters need them.
