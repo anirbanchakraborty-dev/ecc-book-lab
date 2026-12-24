@@ -1,0 +1,95 @@
+{
+  "tool": "Yosys 0.72+post",
+  "designs": {
+    "chase_decoder P=2": {
+      "two_input": 1096,
+      "and": 497,
+      "or": 278,
+      "xor": 321,
+      "not": 106,
+      "flip_flops": 188,
+      "depth": 20,
+      "memory_bits": 320
+    },
+    "chase_decoder P=3": {
+      "two_input": 1342,
+      "and": 597,
+      "or": 366,
+      "xor": 379,
+      "not": 136,
+      "flip_flops": 220,
+      "depth": 20,
+      "memory_bits": 320
+    },
+    "chase_decoder P=4": {
+      "two_input": 1575,
+      "and": 716,
+      "or": 425,
+      "xor": 434,
+      "not": 146,
+      "flip_flops": 250,
+      "depth": 20,
+      "memory_bits": 320
+    },
+    "least_reliable P=3 RW=4 IW=5": {
+      "two_input": 215,
+      "and": 128,
+      "or": 76,
+      "xor": 11,
+      "not": 28,
+      "flip_flops": 29,
+      "depth": 10,
+      "memory_bits": 0
+    },
+    "gray_syndrome P=3 M=11": {
+      "two_input": 114,
+      "and": 52,
+      "or": 26,
+      "xor": 36,
+      "not": 26,
+      "flip_flops": 14,
+      "depth": 6,
+      "memory_bits": 0
+    },
+    "two_error_decoder": {
+      "two_input": 321,
+      "and": 86,
+      "or": 60,
+      "xor": 175,
+      "not": 33,
+      "flip_flops": 26,
+      "depth": 20,
+      "memory_bits": 0
+    },
+    "flip_weight P=3": {
+      "two_input": 107,
+      "and": 52,
+      "or": 22,
+      "xor": 33,
+      "not": 18,
+      "flip_flops": 0,
+      "depth": 17,
+      "memory_bits": 0
+    },
+    "syndrome_extended": {
+      "two_input": 46,
+      "and": 29,
+      "or": 10,
+      "xor": 7,
+      "not": 2,
+      "flip_flops": 11,
+      "depth": 4,
+      "memory_bits": 0
+    },
+    "locator_sequence": {
+      "two_input": 24,
+      "and": 8,
+      "or": 15,
+      "xor": 1,
+      "not": 6,
+      "flip_flops": 6,
+      "depth": 5,
+      "memory_bits": 0
+    }
+  }
+}

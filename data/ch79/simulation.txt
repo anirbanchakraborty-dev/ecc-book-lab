@@ -1,0 +1,13 @@
+seed 7900
+words 200000
+decibels 4
+hard_wrong 19664
+chase_wrong 1974
+built_wrong 2123
+hard_only 17592
+built_only 51
+chase_not_built 334
+built_not_chase 483
+hard_none 17992
+built_none 157
+channel_errors 221674

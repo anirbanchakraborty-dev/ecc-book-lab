@@ -1,0 +1,182 @@
+{
+  "seed": 79,
+  "kinds": {
+    "noisy": 1000,
+    "tied": 500,
+    "ends": 500,
+    "uniform": 500,
+    "failing": 500
+  },
+  "totals": {
+    "1": {
+      "result": {
+        "syndromes": 2048,
+        "wrong_hard": 0,
+        "words": 3003,
+        "finished": 3003,
+        "clocks": 142437,
+        "wrong_clocks": 0,
+        "wrong_flags": 0,
+        "wrong_bits": 0,
+        "wrong_ok": 0
+      },
+      "drawn": {
+        "failing": 1302,
+        "tied_place": 1970,
+        "tied_winner": 0,
+        "restored": 532,
+        "changed": 1473,
+        "over_half": 57
+      }
+    },
+    "2": {
+      "result": {
+        "syndromes": 2048,
+        "wrong_hard": 0,
+        "words": 3003,
+        "finished": 3003,
+        "clocks": 142609,
+        "wrong_clocks": 0,
+        "wrong_flags": 0,
+        "wrong_bits": 0,
+        "wrong_ok": 0
+      },
+      "drawn": {
+        "failing": 885,
+        "tied_place": 2030,
+        "tied_winner": 20,
+        "restored": 822,
+        "changed": 1895,
+        "over_half": 142
+      }
+    },
+    "3": {
+      "result": {
+        "syndromes": 2048,
+        "wrong_hard": 0,
+        "words": 3003,
+        "finished": 3003,
+        "clocks": 143501,
+        "wrong_clocks": 0,
+        "wrong_flags": 0,
+        "wrong_bits": 0,
+        "wrong_ok": 0
+      },
+      "drawn": {
+        "failing": 586,
+        "tied_place": 2080,
+        "tied_winner": 110,
+        "restored": 1051,
+        "changed": 2186,
+        "over_half": 7
+      }
+    },
+    "4": {
+      "result": {
+        "syndromes": 2048,
+        "wrong_hard": 0,
+        "words": 3003,
+        "finished": 3003,
+        "clocks": 141972,
+        "wrong_clocks": 0,
+        "wrong_flags": 0,
+        "wrong_bits": 0,
+        "wrong_ok": 0
+      },
+      "drawn": {
+        "failing": 501,
+        "tied_place": 2091,
+        "tied_winner": 200,
+        "restored": 1296,
+        "changed": 2250,
+        "over_half": 8
+      }
+    }
+  },
+  "faults": [
+    {
+      "fault": "the value -16 gets the reliability 0",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 4230
+    },
+    {
+      "fault": "the value 15 gets the reliability 14",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 126
+    },
+    {
+      "fault": "the discrepancy loses its top bit",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 444
+    },
+    {
+      "fault": "a later candidate wins a tie",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 808
+    },
+    {
+      "fault": "the winner of the word before is kept",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 5107
+    },
+    {
+      "fault": "the output does not keep the bank of its word",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 10574
+    },
+    {
+      "fault": "the decisions are written in idle clocks",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 451
+    },
+    {
+      "fault": "the second correction is not weighed",
+      "file": "chase/flip_weight.sv",
+      "seen_in": "wrong_bits",
+      "count": 1229
+    },
+    {
+      "fault": "the reliabilities come from the bank being filled",
+      "file": "chase/chase_decoder.sv",
+      "seen_in": "wrong_bits",
+      "count": 2712
+    },
+    {
+      "fault": "the syndrome moves in the clock of the parity bit",
+      "file": "chase/syndrome_extended.sv",
+      "seen_in": "wrong_bits",
+      "count": 11615
+    },
+    {
+      "fault": "three errors pass as one",
+      "file": "chase/two_error_decoder.sv",
+      "seen_in": "wrong_hard",
+      "count": 992
+    },
+    {
+      "fault": "the trace is not tested",
+      "file": "chase/two_error_decoder.sv",
+      "seen_in": "wrong_hard",
+      "count": 496
+    },
+    {
+      "fault": "the half-trace lacks its last term",
+      "file": "chase/two_error_decoder.sv",
+      "seen_in": "wrong_hard",
+      "count": 713
+    },
+    {
+      "fault": "a reset does not stop a word",
+      "file": "chase/locator_sequence.sv",
+      "seen_in": "wrong_clocks",
+      "count": 48
+    }
+  ]
+}
