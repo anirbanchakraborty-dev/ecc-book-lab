@@ -389,6 +389,17 @@ python3 python/ch71_charts.py --out figures
 
 The first simulates the 48 decoders, the eleven that they are compared with and several smaller ones with Verilator, compares every row they send with the model in `tb/rs/rs_model.py`, and plants ten faults that must be caught. The second proves that the solver with the early decision agrees with `hdl/rs/rs_solver.sv` in every clock, and refuses two planted faults. The third maps 102 decoders and units to two-input gates with Yosys. Each of the three compares its results with `data/ch71/` and exits with an error if they differ, and `--write` rewrites the record. The fourth and the fifth print the same lines, and the last draws the figures. The records were measured with Verilator 5.054, SymbiYosys 0.72 and Yosys 0.72.
 
+The chapter "Soft-Decision Decoding of Block Codes" builds decoders that use the reliability of every bit, and compares four of them on a (15,7) code. From the repository root:
+
+```
+python3 python/ch72_simulation.py
+python3 python/ch72_soft_decision_decoding_of_block_codes.py
+octave --no-window-system --norc --quiet octave/ch72_soft_decision_decoding_of_block_codes.m
+python3 python/ch72_charts.py --out figures
+```
+
+The first sends a million words at each of six noise levels through hard-decision decoding, Chase's algorithm 2, ordered-statistics decoding of order 1 and a search through all codewords, and compares the counts with `data/ch72/simulation.txt`. It exits with an error if they differ, and `--write` rewrites the record. The run took about 47 seconds on an Apple M5 Pro. The second and the third print the same lines, and the last draws the figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
