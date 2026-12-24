@@ -1,0 +1,77 @@
+{
+ "totals": {
+  "words": 15488,
+  "wrong_parallel": 0,
+  "wrong_serial": 0,
+  "wrong_table": 0,
+  "triples": 58240,
+  "right_parallel": 0,
+  "right_serial": 8704,
+  "right_table": 0
+ },
+ "faults": [
+  {
+   "fault": "a vote that treats a tie as a yes",
+   "file": "vote4.sv",
+   "wrong": {
+    "parallel": 13440,
+    "serial": 10880,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a vote that asks for all four",
+   "file": "vote4.sv",
+   "wrong": {
+    "parallel": 11520,
+    "serial": 11520,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a check that reads position s+2 for s+3",
+   "file": "majority15_parallel.sv",
+   "wrong": {
+    "parallel": 15426,
+    "serial": 0,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a vote wired to the wrong check",
+   "file": "majority15_parallel.sv",
+   "wrong": {
+    "parallel": 11520,
+    "serial": 0,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a register that feeds back the bit uncorrected",
+   "file": "majority15_serial.sv",
+   "wrong": {
+    "parallel": 0,
+    "serial": 15360,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a serial check with one tap moved",
+   "file": "majority15_serial.sv",
+   "wrong": {
+    "parallel": 0,
+    "serial": 8356,
+    "table": 0
+   }
+  },
+  {
+   "fault": "a table built from the wrong polynomial",
+   "file": "table15_parallel.sv",
+   "wrong": {
+    "parallel": 0,
+    "serial": 0,
+    "table": 15336
+   }
+  }
+ ]
+}

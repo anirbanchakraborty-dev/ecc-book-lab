@@ -1,0 +1,50 @@
+{
+ "tool": "Yosys 0.72+post",
+ "designs": {
+  "vote4": {
+   "two_input": 7,
+   "and": 4,
+   "or": 3,
+   "xor": 0,
+   "not": 0,
+   "flip_flops": 0,
+   "depth": 3
+  },
+  "majority15_parallel": {
+   "two_input": 165,
+   "and": 60,
+   "or": 45,
+   "xor": 60,
+   "not": 0,
+   "flip_flops": 0,
+   "depth": 6
+  },
+  "majority15_data": {
+   "two_input": 98,
+   "and": 28,
+   "or": 21,
+   "xor": 49,
+   "not": 0,
+   "flip_flops": 0,
+   "depth": 6
+  },
+  "majority15_serial": {
+   "two_input": 65,
+   "and": 34,
+   "or": 18,
+   "xor": 13,
+   "not": 1,
+   "flip_flops": 15,
+   "depth": 8
+  },
+  "table15_parallel": {
+   "two_input": 427,
+   "and": 210,
+   "or": 168,
+   "xor": 49,
+   "not": 19,
+   "flip_flops": 0,
+   "depth": 11
+  }
+ }
+}
