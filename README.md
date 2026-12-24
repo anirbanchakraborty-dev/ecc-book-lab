@@ -263,6 +263,16 @@ python3 python/ch59_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. Most of the true distances are found by counting the words of the code or of its dual by weight. For the length-63 codes with 39, 36, 30 and 24 message bits they check one codeword whose weight equals the bound. The third draws the chapter's charts.
 
+The chapter "Syndromes and the Key Equation" finds the error positions from the syndromes, for up to three errors in the (15,5) code and in the binary (23,12) Golay code and for two symbol errors over $\mathrm{GF}(16)$:
+
+```bash
+python3 python/ch60_syndromes_and_the_key_equation.py
+octave --no-window-system --norc --quiet octave/ch60_syndromes_and_the_key_equation.m
+python3 python/ch60_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They run the (15,5) decoder on all 32,768 error patterns and the Golay decoder on every pattern of at most four errors. For the symbol errors they try every pair of positions with a fixed fifth of the value pairs. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
