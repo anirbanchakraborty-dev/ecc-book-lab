@@ -18,7 +18,7 @@ import json
 import os
 from pathlib import Path
 
-from ch40_charts import BG2, CYAN, GREEN, ORANGE, RED, TEXT3, default_out, dot, line, rect, sub, svg, text, wire
+from ch40_charts import BG2, CYAN, GREEN, ORANGE, RED, TEXT3, default_out, dot, line, rect, sub, svg, text, wire, xor_right
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "ch70"
 BENCH = json.loads((DATA / "rs_bench.json").read_text())
@@ -49,14 +49,14 @@ def units():
     b += block(490, 40, 110, 50, "corrections", "two lists")
     b += block(100, 190, 90, 50, "framing", "count to n")
     b += block(230, 190, 220, 50, "memory", "three words of n symbols")
-    b += [rect(530, 199, 30, 32, fill="none", width=1.5, rx=3), text(545, 220, "XOR", "middle", size=10)]
+    b += xor_right(545, 215)
     b += [text(8, 60, "in_data", size=11, mono=True), wire([(62, 56), (100, 56)], arrow=True), dot(80, 56),
           wire([(80, 56), (80, 160), (260, 160), (260, 190)], arrow=True)]
     b += [text(8, 204, "in_first", size=11, mono=True), text(8, 219, "in_last", size=11, mono=True),
           text(8, 234, "in_valid", size=11, mono=True), wire([(72, 215), (100, 215)], arrow=True)]
     b += [wire([(190, 65), (230, 65)], arrow=True), wire([(320, 65), (360, 65)], arrow=True),
-          wire([(450, 65), (490, 65)], arrow=True), wire([(545, 90), (545, 199)], arrow=True),
-          wire([(450, 215), (530, 215)], arrow=True), wire([(560, 215), (632, 215)], arrow=True),
+          wire([(450, 65), (490, 65)], arrow=True), wire([(512, 90), (512, 207), (526, 207)]),
+          wire([(450, 223), (526, 223)]), wire([(565, 215), (632, 215)], arrow=True),
           text(630, 206, "out_data", "end", size=11, mono=True)]
     b += [wire([(190, 215), (230, 215)], arrow=True), text(210, 256, "addresses", "middle", size=10, fill=TEXT3)]
     b += [wire([(145, 190), (145, 112), (275, 112), (275, 90)], arrow=True), text(151, 127, "word complete", size=10, fill=TEXT3)]
@@ -135,13 +135,14 @@ def search():
           rect(190, 137, 70, 30, width=1.5, rx=3), text(225, 156, "high sum", "middle", size=11)]
     b += [wire([(140, 62), (164, 62), (164, 41), (190, 41)], arrow=True), dot(164, 62),
           wire([(164, 62), (164, 93), (190, 93)], arrow=True), wire([(140, 152), (190, 152)], arrow=True)]
-    b += [rect(300, 26, 44, 30, width=1.5, rx=3), text(322, 45, "equal", "middle", size=11),
+    b += [rect(300, 23, 44, 40, width=1.5, rx=3), text(322, 39, "COMP", "middle", size=11), text(322, 55, "P=Q", "middle", size=11, mono=True),
           wire([(260, 41), (300, 41)], arrow=True), wire([(260, 93), (280, 93), (280, 50), (300, 50)], arrow=True), dot(280, 93)]
     for y in (26, 78, 137):
-        b += [rect(372, y, 22, 30, fill=BG2, width=1.5, rx=2)]
+        b += [rect(372, y, 22, 30, fill=BG2, width=1.5, rx=2),
+              wire([(372, y + 18), (379, y + 23), (372, y + 28)])]
     b += [wire([(344, 41), (372, 41)], arrow=True), wire([(280, 93), (372, 93)], arrow=True), wire([(260, 152), (372, 152)], arrow=True)]
-    b += block(424, 76, 66, 34, "inverter")
-    b += block(516, 108, 74, 34, "multiplier")
+    b += block(424, 76, 66, 34, "field", "inverter")
+    b += block(516, 108, 74, 34, "field", "multiplier")
     b += [wire([(394, 93), (424, 93)], arrow=True), wire([(490, 93), (553, 93), (553, 108)], arrow=True),
           wire([(394, 152), (500, 152), (500, 125), (516, 125)], arrow=True),
           wire([(394, 41), (590, 41)], arrow=True), text(594, 45, "found", size=11, mono=True),
