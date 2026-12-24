@@ -353,6 +353,16 @@ python3 python/ch68_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some values are worked by hand in the chapter and are not checked. They run the search on every pattern of at most two errors over $\mathrm{GF}(16)$ for word lengths 15 and 10, clock whole decoders for RS(255,239) and RS(544,514), and count accepted words with up to four erasures. A folded solver enters the clocked decoder only as a longer solving time, and shared gates are not counted. These are counts from a model and not synthesis results. The third draws the chapter's charts.
 
+The chapter "Case Study: BCH and Reed-Solomon in Standards" reads the codes of the compact disc, the DVD, QR symbols, CCSDS telemetry, G.709, Ethernet and DVB-S2:
+
+```bash
+python3 python/ch69_case_study_bch_and_reed_solomon_in_standards.py
+octave --no-window-system --norc --quiet octave/ch69_case_study_bch_and_reed_solomon_in_standards.m
+python3 python/ch69_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some values are worked by hand in the chapter and are not checked. They build the generators, compare them with coefficients and test words printed in open documents, decode damaged words, move bursts over the interleaved words, and compute how often a word has more than $t$ errors when the symbol errors are independent. Python solves the key equation by Berlekamp-Massey and Octave by Euclid's algorithm. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
