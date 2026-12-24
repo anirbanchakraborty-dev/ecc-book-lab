@@ -171,7 +171,7 @@ def doubled_antilog() -> str:
             *block(130, 24, 90, 98, "LOG table"),
             line(220, 43, 298, 43, arrow=True), line(220, 103, 298, 103, arrow=True),
             text(259, 37, str(log_[a]), "middle", mono=True), text(259, 97, str(log_[b]), "middle", mono=True),
-            *block(300, 24, 60, 98, "+", size=16),
+            *block(300, 24, 60, 98, "adder"),
             wire([(360, 73), (488, 73), (488, 198)], arrow=True, stroke=GREEN, width=1.5),
             text(424, 67, str(s), "middle", fill=GREEN, mono=True, weight_="600"),
             text(496, 140, "no reduction mod 255", size=11, fill=TEXT3)]

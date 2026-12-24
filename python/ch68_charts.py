@@ -19,8 +19,9 @@ named figures in the working directory.
 import argparse
 import os
 
-from ch40_charts import BG2, CYAN, GREEN, ORANGE, RED, TEXT3, default_out, dot, line, r, rect, sub, svg, text, wire, xor_right
-from ch48_charts import heading
+from ch40_charts import (BG2, CYAN, GREEN, ORANGE, RED, TEXT3, bus_mark, default_out, dot, line, nor_right, r, rect, sub,
+                         svg, text, wire, xor_right)
+from ch48_charts import and_right, heading
 from ch59_charts import axes
 from ch66_rs_encoder_and_syndrome_architectures import F16
 from ch68_chien_forney_and_pipelined_decoders import (F256, TWO, Search, decoder, least_cells, received, solve,
@@ -36,6 +37,11 @@ def block(x: float, y: float, w: float, h: float, *lines, stroke: str = "current
     top = y + h / 2 + 4 - 8 * (len(lines) - 1)
     return [rect(x, y, w, h, fill=BG2, width=1.5, rx=3, stroke=stroke),
             *(text(x + w / 2, top + 16 * i, s, "middle", size=11) for i, s in enumerate(lines))]
+
+
+def register(x: float, y: float, w: float, h: float, label: str) -> list:
+    """A block with the clock wedge of a register at the left end of its lower edge."""
+    return [*block(x, y, w, h, label), wire([(x + 5, y + h), (x + 10, y + h - 7), (x + 15, y + h)])]
 
 
 def note(x: float, y: float, s: str, anchor: str = "middle") -> str:
@@ -62,7 +68,7 @@ def search_row() -> str:
              (378, sub("w", "1"), unit.w[1], "alpha^6")]
     for y, name, value, constant in table:
         body.append(text(74, y + 4, power(value), "end", size=11))
-        body += block(110, y - 15, 50, 30, name)
+        body += register(110, y - 15, 50, 30, name)
         if constant is None:
             continue
         body += block(210, y - 15, 70, 30, r("x " + constant))
@@ -88,9 +94,11 @@ def four_lanes() -> str:
                    "Every lane multiplies the same register by its own constant", w)
     body += block(26, 180, 92, 36, r("x alpha^-kn"))
     body += [text(72, 158, "coefficient k", "middle", size=11), wire([(72, 164), (72, 180)], arrow=True)]
-    body += block(166, 170, 60, 66, "switch") + block(272, 180, 54, 46, sub("r", "k"))
+    body.append(f'<path d="M166 168L226 184V222L166 238z" fill="{BG2}" stroke="currentColor" stroke-width="1.5"/>')
+    body += [text(204, 207, "mux", "middle", size=11), text(174, 202, "1", "middle", mono=True, size=10),
+             text(174, 226, "0", "middle", mono=True, size=10), *register(272, 180, 54, 46, sub("r", "k"))]
     body += [wire([(118, 198), (166, 198)], arrow=True), wire([(226, 203), (272, 203)], arrow=True),
-             note(142, 188, "load")]
+             wire([(196, 256), (196, 230)]), note(196, 269, "load")]
     body.append(line(326, 203, 370, 203))
     ys = [92, 164, 236, 308]
     body.append(line(370, ys[0], 370, ys[3]))
@@ -111,15 +119,17 @@ def value_path() -> str:
                    "Dashed lines are rows of registers, one clock apart", w)
     body += [text(20, 104, "sum of all terms", size=11), text(20, 174, "odd sum", size=11),
              text(20, 244, "high sum", size=11)]
-    body += block(172, 84, 70, 32, "zero?") + block(172, 154, 70, 32, "inverse") + block(300, 204, 80, 40, "multiplier")
-    body += block(436, 164, 56, 40, "gate")
-    body += [wire([(130, 100), (172, 100)], arrow=True), wire([(76, 170), (172, 170)], arrow=True),
+    body += [*nor_right(207, 100), *bus_mark(170, 100, "m"), text(207, 130, "zero test", "middle", size=10, fill=TEXT3)]
+    body += block(172, 154, 70, 32, "inverse") + block(300, 204, 80, 40, "multiplier")
+    body += [and_right(464, 184), text(464, 216, "m AND gates,", "middle", size=10, fill=TEXT3),
+             text(464, 229, "one for each bit", "middle", size=10, fill=TEXT3), *bus_mark(506, 184, "m")]
+    body += [wire([(130, 100), (188, 100)]), wire([(76, 170), (172, 170)], arrow=True),
              wire([(242, 170), (270, 170), (270, 216), (300, 216)], arrow=True),
              wire([(82, 240), (250, 240), (250, 234), (300, 234)], arrow=True),
-             wire([(242, 100), (464, 100), (464, 164)], arrow=True),
-             wire([(380, 224), (408, 224), (408, 184), (436, 184)], arrow=True)]
+             wire([(233, 100), (424, 100), (424, 176), (444, 176)]),
+             wire([(380, 224), (408, 224), (408, 192), (444, 192)])]
     body += xor_right(560, 192)
-    body += [wire([(492, 184), (539, 184)]), wire([(580, 192), (640, 192)], arrow=True),
+    body += [wire([(484, 184), (539, 184)]), wire([(580, 192), (640, 192)], arrow=True),
              wire([(410, 290), (520, 290), (520, 200), (539, 200)]), text(402, 294, "symbol from the memory", "end", size=11),
              text(612, 180, "output", "middle", size=11)]
     for i, x in enumerate((150, 284, 394)):

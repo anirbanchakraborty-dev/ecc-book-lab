@@ -275,7 +275,8 @@ def rs_encoder() -> str:
         else:
             body.append(wire([(X - 2, 102), (X - 2, 166), (X + 52, 166)], arrow=True))
         body += [rect(X + 54, 152, 36, 30, fill=BG2, width=1.5, rx=3),
-                 text(X + 72, 171, f"r{k}", "middle", mono=True, size=11),
+                 wire([(X + 67, 182), (X + 72, 175), (X + 77, 182)]),
+                 text(X + 72, 169,f"r{k}", "middle", mono=True, size=11),
                  text(X + 72, 204, str(reg[k]), "middle", mono=True, size=11, fill=GREEN, weight_="600")]
         if k == 2:
             body += [line(330, 174, 385, 174, dash="3 3"), text(355, 140, "...", "middle", fill=TEXT3)]

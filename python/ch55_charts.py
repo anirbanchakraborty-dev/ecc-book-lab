@@ -133,7 +133,9 @@ def long_register() -> str:
     for k, x in enumerate((180, 256, 400, 543)):
         body.append(rect(x, y, 56, 60, fill=BG2, width=1.5, rx=3))
         for j in range(3):
-            body += [rect(x + 6 + 15 * j, wy - 9, 14, 18, fill="none", stroke=TEXT3, width=1)]
+            cx = x + 13 + 15 * j
+            body += [rect(cx - 7, wy - 9, 14, 18, fill="none", stroke=TEXT3, width=1),
+                     wire([(cx - 4, wy + 9), (cx, wy + 3), (cx + 4, wy + 9)], stroke=TEXT3, width=1)]
         body.append(text(x + 28, y + 78, f"{3 * k} to {3 * k + 2}", "middle", size=11, fill=TEXT3))
     body.append(caption(214, "The numbers under the boxes are the stages of the twelve-stage register."))
     return svg("A register in which four boxes of three flip-flops are joined by exclusive-or gates before stages 0, 6 and 9,"
@@ -201,12 +203,15 @@ def branches() -> str:
     body = heading("A convolutional interleaver and its deinterleaver with four branches",
                    "Each box holds M symbols, and all four switches step to the next branch after every symbol")
 
-    def switch(x):
-        return [rect(x, 84, 28, 160, fill=BG2, width=1.5, rx=3),
+    def switch(x, distributes):
+        """A multiplexer, or its mirror image when it hands one input out to the branches."""
+        a, b = (14, 0) if distributes else (0, 14)
+        return [f'<path d="M{x} {80 + a}L{x + 28} {80 + b}V{248 - b}L{x} {248 - a}z" fill="{BG2}" '
+                f'stroke="currentColor" stroke-width="1.5"/>',
                 *(text(x + 14, y + 4, str(j), "middle", mono=True, size=11) for j, y in enumerate(ys))]
 
     def side(x, counts):
-        out = switch(x) + switch(x + 178)
+        out = switch(x, True) + switch(x + 178, False)
         for y, k in zip(ys, counts):
             left = x + 28 + (150 - 32 * k + 2) / 2
             if k:

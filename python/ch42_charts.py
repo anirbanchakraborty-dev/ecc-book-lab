@@ -275,6 +275,9 @@ def massey_omura_figure() -> str:
     for name_, y, bits, wrap_y in (("a", ya, a, 22), ("b", yb, b, 282)):
         for i in range(4):
             body += cell(xs[i], y, f"{name_}{i} = {bits[i]}")
+            edge, tip = (y, y + 7) if name_ == "a" else (y + 34, y + 27)    # the clock wedge, away from the output
+            xc = xs[i] + w / 2
+            body.append(wire([(xc - 5, edge), (xc, tip), (xc + 5, edge)]))
         for i in range(3):
             body.append(line(xs[i + 1], y + 17, xs[i] + w + 1, y + 17, arrow=True))
         body.append(wire([(xs[0], y + 17), (44, y + 17), (44, wrap_y), (346, wrap_y), (346, y + 17),
@@ -311,6 +314,7 @@ def berlekamp_figure() -> str:
     body = []
     for i in range(4):
         body += cell(xs[i], y, f"t{i} = {seq[i]}")
+        body.append(wire([(xc[i] + 7, y + 34), (xc[i] + 12, y + 27), (xc[i] + 17, y + 34)]))
     for i in range(3):
         body.append(line(xs[i + 1], y + 17, xs[i] + w + 1, y + 17, arrow=True))
     body += xor_right(520, 30)

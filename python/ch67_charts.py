@@ -40,6 +40,11 @@ def block(x: float, y: float, w: float, h: float, *lines) -> list:
             *(text(x + w / 2, top + 16 * i, s, "middle", size=11) for i, s in enumerate(lines))]
 
 
+def register(x: float, y: float, w: float, h: float, label: str) -> list:
+    """A block with the clock wedge of a register at the left end of its lower edge."""
+    return [*block(x, y, w, h, label), wire([(x + 4, y + h), (x + 8, y + h - 6), (x + 12, y + h)])]
+
+
 def note(x: float, y: float, s: str, anchor: str = "middle") -> str:
     return text(x, y, s, anchor, size=11, fill=TEXT3)
 
@@ -58,10 +63,10 @@ def tree_loop() -> str:
     body = heading("The tree design for t = 2, with the update of one coefficient",
                    "The red path leaves a register and has to return to it within one clock", w)
     rows = [y0, y0 + 80, y0 + 160]
-    body += block(20, 62, 54, 24, sub("S", "n+2"))
+    body += register(20, 62, 54, 24, sub("S", "n+2"))
     for i, y in enumerate(rows):
-        body += block(20, y - 22, 54, 24, sub("S", ("n+1", "n", "n-1")[i]))
-        body += block(104, y - 2, 42, 24, sub("c", str(i)))
+        body += register(20, y - 22, 54, 24, sub("S", ("n+1", "n", "n-1")[i]))
+        body += register(104,y - 2, 42, 24, sub("c", str(i)))
         body += block(180, y - 18, 58, 40, "multiplier")
         body.append(wire([(74, y - 10), (180, y - 10)]))
         if i != 1:
@@ -79,9 +84,9 @@ def tree_loop() -> str:
     body.append(wire([(238, rows[2] + 2), (334, rows[2] + 2), (334, 240), (349, 240)]))
     body += [wire([(390, 232), (470, 232)], **red), text(428, 224, "d", "middle", size=12, weight_="600")]
     body += block(470, 222, 60, 40, "multiplier")
-    body += block(400, 242, 46, 24, sub("b", "0")) + [wire([(446, 254), (470, 254)])]
+    body += register(400, 242, 46, 24, sub("b", "0")) + [wire([(446, 254), (470, 254)])]
     body += block(470, 138, 60, 40, "multiplier")
-    body += block(400, 134, 46, 24, "gamma") + [wire([(446, 146), (470, 146)])]
+    body += register(400, 126, 46, 36, "gamma") + [wire([(446, 146), (470, 146)])]
     body += [text(444, 174, sub("c", "1"), "end", size=12), wire([(450, 170), (470, 170)])]
     body += xor_right(590, 234)
     body.append(wire([(530, 158), (550, 158), (550, 226), (569, 226)]))

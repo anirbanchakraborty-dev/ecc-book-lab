@@ -289,7 +289,8 @@ def loops():
                    "Vertical bars are pipeline registers, and the levels are XOR gates in series")
 
     def bars(xs, y):
-        return [rect(x - 3, y - 24, 6, 48, fill=CYAN, stroke=CYAN) for x in xs]
+        return [s for x in xs for s in (rect(x - 6, y - 24, 12, 48, fill=BG2, stroke=CYAN, width=1.5),
+                                        wire([(x - 4, y + 24), (x, y + 17), (x + 4, y + 24)], stroke=CYAN, width=1.5))]
 
     for y, name, note, colour in ((130, "Direct", "9 levels in one clock", ORANGE),
                                   (260, "Data matrix pipelined", "5 levels in one clock", CYAN),
@@ -303,14 +304,14 @@ def loops():
             body += block(90, y - 24, 130, 48)
             body += bars([116, 142, 168, 194, 220] if last else [162, 220], y)
             body.append(text(155, y + 40, "data matrix, 9 levels", "middle", size=11))
-        body.append(line(223 if name != "Direct" else 220, y, 299, y))
+        body.append(line(226 if name != "Direct" else 220, y, 299, y))
         body += xor_right(320, y - 8)
         body += [line(340, y - 8, 380, y - 8), line(424, y - 8, 500, y - 8, arrow=not last), dot(470, y - 8),
                  wire([(470, y - 8), (470, y - 50), (442, y - 50)]), wire([(338, y - 50), (280, y - 50), (280, y - 16), (299, y - 16)])]
         body += dff(380, y - 20)
         body += block(338, y - 62, 104, 24, "bit-serial loop" if last else "loop matrix")
         if last:
-            body.append(line(500, y - 8, 520, y - 8))
+            body.append(line(500, y - 8, 514, y - 8))
             body += block(520, y - 32, 104, 48)
             body += bars([520, 555, 590], y - 8)
             body.append(text(572, y + 32, "output matrix, 5 levels", "middle", size=11))

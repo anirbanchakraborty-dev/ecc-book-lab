@@ -200,8 +200,11 @@ def datapath():
         body += [wire([(x + 144, y + 26), (x + 154, y + 26), (x + 154, y + 12), (x + 164, y + 12)]),
                  wire([(x + 134, y + 74), (x + 134, y + 50)]),
                  text(x + 134, y + 86, f"empty[{k}]", "middle", mono=True, size=10)]
-    body += [line(576, y + 12, 626, y + 12, arrow=True), text(632, y + 16, "crc", mono=True, size=11),
-             text(601, y + 4, "inv", "middle", size=10, fill=TEXT3)]
+    body += [line(576, y + 12, 592, y + 12),
+             f'<path d="M592 {y + 2}L612 {y + 12}L592 {y + 22}z" fill="{BG2}" stroke="currentColor" stroke-width="1.5"/>',
+             f'<circle cx="615" cy="{y + 12}" r="3" fill="{BG2}" stroke="currentColor" stroke-width="1.5"/>',
+             line(618, y + 12, 640, y + 12, arrow=True), text(646, y + 16, "crc", mono=True, size=11),
+             text(610, y - 6, "32 NOT gates", "middle", size=10, fill=TEXT3)]
     body.append(caption(356, "Each flip-flop symbol stands for a 32-bit register. The valid bits beside t0 to t3 are not drawn."))
     return svg("Data passes a stage that clears the empty lanes, then the step and the register in a loop, and the finished"
                " register leaves through three trimming stages", 370, body, W)

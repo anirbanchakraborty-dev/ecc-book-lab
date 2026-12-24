@@ -232,7 +232,9 @@ def fire_decoder() -> str:
     body += block(100, 80, 150, 60, "ring of c stages", r("divides by x^c + 1"))
     body += block(100, 210, 150, 60, "m-stage register", "divides by p(x)")
     body += block(310, 80, 130, 60, "trap", "upper stages 0?")
-    body += block(310, 210, 130, 60, "compare", "same pattern?")
+    body += [rect(310, 210, 130, 60, fill=BG2, width=1.5, rx=3), text(375, 244, "COMP", "middle", weight_="600"),
+             text(375, 224, "Q", "middle", size=11), text(315, 244, "P", size=11), text(436, 244, "P=Q", "end", size=11),
+             text(375, 262, "same pattern?", "middle", size=11, fill=TEXT3)]
     body += block(500, 130, 140, 90, "place j", "j = -t mod c", "j = -u mod e")
     body += [text(20, 166, "received", size=11), line(20, 175, 60, 175), dot(60, 175),
              wire([(60, 175), (60, 110), (100, 110)], arrow=True), wire([(60, 175), (60, 240), (100, 240)], arrow=True),
