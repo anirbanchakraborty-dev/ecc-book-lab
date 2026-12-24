@@ -1,0 +1,199 @@
+# The numbers that the chapter "Puncturing and Tail-Biting" states, or that its scripts check behind it, one "label: value" to a line.
+# python/ch84_puncturing_and_tail_biting.py and its Octave twin recompute each value and stop at the first difference.
+# One bit in four deleted
+ended word of 1011: 11 01 00 10 10 11
+sent under 10/11: 11 1 00 0 10 1
+bits sent and bits made: 9 12
+weight sent in 40 ticks of 101010... under 11/10: 2
+weight sent in 40 ticks of 101010... under 10/11: 22
+# Free distances of published patterns
+5,7 rate 1/2 pattern 1/1, distance, detours, ones, gain: 5 1 1 3.98
+5,7 rate 2/3 pattern 10/11, distance, detours, ones, gain: 3 1 1 3.01
+5,7 rate 3/4 pattern 101/110, distance, detours, ones, gain: 3 6 15 3.52
+5,7 rate 4/5 pattern 1011/1100, distance, detours, ones, gain: 2 1 1 2.04
+5,7 rate 5/6 pattern 10111/11000, distance, detours, ones, gain: 2 2 2 2.22
+5,7 rate 6/7 pattern 101111/110000, distance, detours, ones, gain: 2 4 5 2.34
+5,7 rate 7/8 pattern 1011111/1100000, distance, detours, ones, gain: 2 6 8 2.43
+171,133 rate 1/2 pattern 1/1, distance, detours, ones, gain: 10 11 36 6.99
+171,133 rate 2/3 pattern 10/11, distance, detours, ones, gain: 6 1 3 6.02
+171,133 rate 3/4 pattern 101/110, distance, detours, ones, gain: 5 8 42 5.74
+171,133 rate 4/5 pattern 1000/1111, distance, detours, ones, gain: 4 3 12 5.05
+171,133 rate 5/6 pattern 10101/11010, distance, detours, ones, gain: 4 14 92 5.23
+171,133 rate 6/7 pattern 100101/111010, distance, detours, ones, gain: 3 1 5 4.10
+171,133 rate 7/8 pattern 1000101/1111010, distance, detours, ones, gain: 3 2 9 4.19
+# All patterns that send one bit more than the period
+5,7 period 2, patterns, catastrophic, best distance: 4 2 3
+5,7 period 3, patterns, catastrophic, best distance: 15 3 3
+5,7 period 4, patterns, catastrophic, best distance: 56 16 2
+5,7 period 5, patterns, catastrophic, best distance: 210 40 2
+5,7 period 6, patterns, catastrophic, best distance: 792 150 2
+5,7 period 7, patterns, catastrophic, best distance: 3003 448 2
+171,133 period 2, patterns, catastrophic, best distance: 4 0 6
+171,133 period 3, patterns, catastrophic, best distance: 15 3 5
+171,133 period 4, patterns, catastrophic, best distance: 56 32 4
+171,133 period 5, patterns, catastrophic, best distance: 210 65 4
+171,133 period 6, patterns, catastrophic, best distance: 792 150 3
+5,7 period 4 with six bits kept, catastrophic, best distance, fewest detours: 2 4 23
+# The minors of two patterns
+minors under 10/11: X+X^2, 1+X^2, 1+X+X^2
+their common divisor under 10/11: 1
+minors under 11/10: 1+X^2, X+X^2, 1+X^2
+their common divisor under 11/10: 1+X
+# Decoding with deleted positions
+metrics of 00 01 10 11 at time 0: 0 - - -
+metrics of 00 01 10 11 at time 1: 1 - 1 -
+metrics of 00 01 10 11 at time 2: 2 1 1 2
+metrics of 00 01 10 11 at time 3: 2 2 1 2
+metrics of 00 01 10 11 at time 4: 2 2 2 1
+metrics of 00 01 10 11 at time 5: 3 1 - -
+metrics of 00 01 10 11 at time 6: 1 - - -
+decoded message: 1011
+single errors corrected: 144 of 144
+received words decoded to a nearest word: 512 of 512
+# Work for each message bit with 64 states
+rate 2/3, merged branches, comparisons, punctured branches, comparisons: 128.0 96.0 128 64
+rate 3/4, merged branches, comparisons, punctured branches, comparisons: 170.7 149.3 128 64
+rate 4/5, merged branches, comparisons, punctured branches, comparisons: 256.0 240.0 128 64
+rate 5/6, merged branches, comparisons, punctured branches, comparisons: 409.6 396.8 128 64
+rate 6/7, merged branches, comparisons, punctured branches, comparisons: 682.7 672.0 128 64
+rate 7/8, merged branches, comparisons, punctured branches, comparisons: 1170.3 1161.1 128 64
+# Rate-compatible patterns
+5,7 family with 8 of 8, distance, detours, best of all patterns: 5 4 5 4
+5,7 family with 7 of 8, distance, detours, best of all patterns: 4 3 4 3
+5,7 family with 6 of 8, distance, detours, best of all patterns: 4 23 4 23
+5,7 family with 5 of 8, distance, detours, best of all patterns: 2 1 2 1
+5,7 family is nested: yes
+171,133 family with 8 of 8, distance, detours, best of all patterns: 10 44 10 44
+171,133 family with 7 of 8, distance, detours, best of all patterns: 7 2 7 2
+171,133 family with 6 of 8, distance, detours, best of all patterns: 6 2 6 2
+171,133 family with 5 of 8, distance, detours, best of all patterns: 4 3 4 3
+171,133 family is nested: yes
+171,133 period 5 with 9 to 6 bits kept, best patterns: 7:1 6:2 5:4 4:14
+171,133 period 5 with 9 to 6 bits kept, nested in the best: 7:1 6:2 5:4 3:1
+171,133 period 5 with 9 to 6 bits kept, a nested family without loss: 7:4 6:10 5:6 4:14
+# Three ways to end a block
+5,7 with 9 message bits, rate with the tail and its price in dB: 0.4091 0.872
+5,7 with 9 message bits, least weight by place, truncated: 5 5 5 5 4 4 3 3 2
+5,7 with 9 message bits, least weight by place, with the tail: 5
+171,133 with 32 message bits, rate with the tail and its price in dB: 0.4211 0.746
+171,133 with 32 message bits, least weight by place, truncated: 10 10 10 10 10 10 10 9 9 9 9 9 9 8 8 7 7 6 6 6 6 6 5 5 5 4 4 4 4 3 3 2
+171,133 with 32 message bits, least weight by place, with the tail: 10
+# Tail-biting words
+word of 1000: 11 01 11 00
+word of 0100: 00 11 01 11
+word of 0010: 11 00 11 01
+word of 0001: 01 11 00 11
+start state and word of 1011: 11 01 10 00 10
+lengths at which the enumeration agrees with the closed paths: 18 of 18
+5,7 least distance for 2 to 20 message bits: 1 2 2 3 3 4 4 5 5 5 5 5 5 5 5 5 5 5 5
+171,133 least distance for 6 to 40 message bits: 4 4 4 6 6 4 6 4 6 6 8 6 8 6 8 8 8 8 8 10 8 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+171,133 least distance for 27 to 640 message bits, smallest and largest: 10 10
+171,133 lengths from 6 to 40 at which the two searches agree: 35
+5,7 with 9 message bits, distance, words, ones: 5 18 54
+5,7 with 20 message bits, distance, words, ones: 5 20 20
+171,133 with 24 message bits, distance, words, ones: 8 24 432
+171,133 with 25 message bits, distance, words, ones: 10 575 5525
+171,133 with 26 message bits, distance, words, ones: 8 13 260
+171,133 with 32 message bits, distance, words, ones: 10 384 1856
+5,7 with 9 message bits and the tail, distance, words, ones: 5 9 9
+171,133 with 32 message bits and the tail, distance, words, ones: 10 308 973
+# Circular states of recursive encoders
+feedback 5, lengths up to 200 that fail and the first: 200 1
+feedback 7, lengths up to 200 that fail and the first: 66 3
+feedback 133, lengths up to 200 that fail and the first: 3 63
+feedback 171, lengths up to 200 that fail and the first: 66 3
+feedback 5, 4 message bits, messages with a circular state, states each: 4 of 16, 4
+feedback 7, 3 message bits, messages with a circular state, states each: 2 of 8, 4
+feedback 7, 4 message bits, messages with a circular state, states each: 16 of 16, 1
+feedback 7, message 1011, state reached from 00, circular state: 11 01
+# Decoding tail-biting words
+exact decoder finds a nearest word, 5 message bits: 1024 of 1024
+wrap-around stops after pass 1, nearest, farther, no closed path: 256 0 0
+wrap-around stops after pass 2, nearest, farther, no closed path: 132 8 0
+wrap-around stops after pass 3, nearest, farther, no closed path: 32 0 0
+wrap-around stops after pass 4, nearest, farther, no closed path: 0 0 0
+wrap-around does not stop, nearest, farther, no closed path: 356 25 215
+exact answer to the bad word: 01001 2 01 00 01 11 11
+words as near as that: 1
+pass 1, metrics, start and end of the best path, its bits: 0 3 2 3, 11 00, 11100
+pass 2, metrics, start and end of the best path, its bits: 3 3 3 3, 00 00, 11100
+wrap-around answer to the bad word: 11100 3 11 10 01 10 11
+9 message bits and two errors, right, stopped: 78336 61440 of 78336
+# Simulated links
+5,7 at 1 dB, message errors, cut, tail, exact, wrap: 2.13e-01 1.67e-01 1.42e-01 1.49e-01
+5,7 at 1 dB, half intervals of tail and exact: 7.3e-04 6.8e-04
+5,7 at 1 dB, bit errors, cut, tail, exact, wrap: 6.12e-02 4.44e-02 6.25e-02 6.56e-02
+5,7 at 1 dB, message bounds of tail and tail-biting: 5.27e-01 4.69e-01
+5,7 at 1 dB, bit bounds of tail and tail-biting: 1.83e-01 2.20e-01
+5,7 at 1 dB, percent stopped after pass 1, not stopped, mean passes: 69.3 16.4 1.65
+5,7 at 1 dB, wrap answers unlike the exact one per million, after pass 1: 23228 0
+5,7 at 2 dB, message errors, cut, tail, exact, wrap: 1.22e-01 8.28e-02 6.48e-02 6.86e-02
+5,7 at 2 dB, half intervals of tail and exact: 5.4e-04 4.8e-04
+5,7 at 2 dB, bit errors, cut, tail, exact, wrap: 3.15e-02 2.01e-02 2.80e-02 2.97e-02
+5,7 at 2 dB, message bounds of tail and tail-biting: 1.81e-01 1.47e-01
+5,7 at 2 dB, bit bounds of tail and tail-biting: 5.52e-02 6.72e-02
+5,7 at 2 dB, percent stopped after pass 1, not stopped, mean passes: 80.2 10.2 1.41
+5,7 at 2 dB, wrap answers unlike the exact one per million, after pass 1: 10350 0
+5,7 at 3 dB, message errors, cut, tail, exact, wrap: 6.14e-02 3.29e-02 2.23e-02 2.37e-02
+5,7 at 3 dB, half intervals of tail and exact: 3.5e-04 2.9e-04
+5,7 at 3 dB, bit errors, cut, tail, exact, wrap: 1.38e-02 7.27e-03 9.38e-03 1.00e-02
+5,7 at 3 dB, message bounds of tail and tail-biting: 5.29e-02 3.72e-02
+5,7 at 3 dB, bit bounds of tail and tail-biting: 1.38e-02 1.64e-02
+5,7 at 3 dB, percent stopped after pass 1, not stopped, mean passes: 89.1 5.5 1.22
+5,7 at 3 dB, wrap answers unlike the exact one per million, after pass 1: 3348 0
+5,7 at 4 dB, message errors, cut, tail, exact, wrap: 2.67e-02 9.99e-03 5.58e-03 5.97e-03
+5,7 at 4 dB, half intervals of tail and exact: 1.4e-04 1.0e-04
+5,7 at 4 dB, bit errors, cut, tail, exact, wrap: 5.17e-03 1.96e-03 2.27e-03 2.44e-03
+5,7 at 4 dB, message bounds of tail and tail-biting: 1.28e-02 7.32e-03
+5,7 at 4 dB, bit bounds of tail and tail-biting: 2.81e-03 3.09e-03
+5,7 at 4 dB, percent stopped after pass 1, not stopped, mean passes: 94.9 2.5 1.10
+5,7 at 4 dB, wrap answers unlike the exact one per million, after pass 1: 742 0
+5,7 at 5 dB, message errors, cut, tail, exact, wrap: 1.02e-02 2.20e-03 9.43e-04 1.00e-03
+5,7 at 5 dB, half intervals of tail and exact: 4.1e-05 2.7e-05
+5,7 at 5 dB, bit errors, cut, tail, exact, wrap: 1.69e-03 3.82e-04 3.76e-04 4.06e-04
+5,7 at 5 dB, message bounds of tail and tail-biting: 2.46e-03 1.05e-03
+5,7 at 5 dB, bit bounds of tail and tail-biting: 4.51e-04 4.24e-04
+5,7 at 5 dB, percent stopped after pass 1, not stopped, mean passes: 98.0 1.0 1.04
+5,7 at 5 dB, wrap answers unlike the exact one per million, after pass 1: 102 0
+5,7 at 6 dB, message errors, cut, tail, exact, wrap: 3.38e-03 3.40e-04 1.04e-04 1.09e-04
+5,7 at 6 dB, half intervals of tail and exact: 1.1e-05 6.3e-06
+5,7 at 6 dB, bit errors, cut, tail, exact, wrap: 4.83e-04 5.20e-05 4.01e-05 4.24e-05
+5,7 at 6 dB, message bounds of tail and tail-biting: 3.48e-04 1.03e-04
+5,7 at 6 dB, bit bounds of tail and tail-biting: 5.45e-05 3.92e-05
+5,7 at 6 dB, percent stopped after pass 1, not stopped, mean passes: 99.3 0.3 1.01
+5,7 at 6 dB, wrap answers unlike the exact one per million, after pass 1: 10 0
+171,133 at 1 dB, message errors, cut, tail, exact, wrap: 3.50e-01 1.94e-01 1.49e-01 1.56e-01
+171,133 at 1 dB, half intervals of tail and exact: 1.7e-03 1.6e-03
+171,133 at 1 dB, bit errors, cut, tail, exact, wrap: 7.43e-02 4.55e-02 6.29e-02 6.67e-02
+171,133 at 1 dB, message bounds of tail and tail-biting: 1.20e+01 1.28e+01
+171,133 at 1 dB, bit bounds of tail and tail-biting: 4.90e+00 6.37e+00
+171,133 at 1 dB, percent stopped after pass 1, not stopped, mean passes: 44.2 32.8 2.24
+171,133 at 1 dB, wrap answers unlike the exact one per million, after pass 1: 33620 0
+171,133 at 2 dB, message errors, cut, tail, exact, wrap: 1.76e-01 5.55e-02 3.24e-02 3.47e-02
+171,133 at 2 dB, half intervals of tail and exact: 6.3e-04 4.9e-04
+171,133 at 2 dB, bit errors, cut, tail, exact, wrap: 2.68e-02 1.10e-02 1.28e-02 1.40e-02
+171,133 at 2 dB, message bounds of tail and tail-biting: 4.73e-01 3.99e-01
+171,133 at 2 dB, bit bounds of tail and tail-biting: 1.57e-01 1.92e-01
+171,133 at 2 dB, percent stopped after pass 1, not stopped, mean passes: 67.9 17.1 1.67
+171,133 at 2 dB, wrap answers unlike the exact one per million, after pass 1: 6922 0
+171,133 at 3 dB, message errors, cut, tail, exact, wrap: 7.71e-02 9.25e-03 3.44e-03 3.73e-03
+171,133 at 3 dB, half intervals of tail and exact: 1.3e-04 8.1e-05
+171,133 at 3 dB, bit errors, cut, tail, exact, wrap: 7.97e-03 1.50e-03 1.20e-03 1.34e-03
+171,133 at 3 dB, message bounds of tail and tail-biting: 2.10e-02 9.51e-03
+171,133 at 3 dB, bit bounds of tail and tail-biting: 4.66e-03 4.02e-03
+171,133 at 3 dB, percent stopped after pass 1, not stopped, mean passes: 85.1 7.7 1.30
+171,133 at 3 dB, wrap answers unlike the exact one per million, after pass 1: 652 0
+171,133 at 4 dB, message errors, cut, tail, exact, wrap: 3.07e-02 8.87e-04 1.72e-04 1.84e-04
+171,133 at 4 dB, half intervals of tail and exact: 2.6e-05 1.2e-05
+171,133 at 4 dB, bit errors, cut, tail, exact, wrap: 2.23e-03 1.22e-04 4.82e-05 5.46e-05
+171,133 at 4 dB, message bounds of tail and tail-biting: 1.11e-03 2.23e-04
+171,133 at 4 dB, bit bounds of tail and tail-biting: 1.65e-04 6.77e-05
+171,133 at 4 dB, percent stopped after pass 1, not stopped, mean passes: 94.0 3.1 1.12
+171,133 at 4 dB, wrap answers unlike the exact one per million, after pass 1: 24 0
+171,133 at 5 dB, message errors, cut, tail, exact, wrap: 1.11e-02 5.14e-05 3.80e-06 4.40e-06
+171,133 at 5 dB, half intervals of tail and exact: 6.3e-06 1.7e-06
+171,133 at 5 dB, bit errors, cut, tail, exact, wrap: 6.04e-04 5.95e-06 1.17e-06 1.53e-06
+171,133 at 5 dB, message bounds of tail and tail-biting: 4.82e-05 4.77e-06
+171,133 at 5 dB, bit bounds of tail and tail-biting: 5.70e-06 1.01e-06
+171,133 at 5 dB, percent stopped after pass 1, not stopped, mean passes: 97.8 1.1 1.04
+171,133 at 5 dB, wrap answers unlike the exact one per million, after pass 1: 1 0
