@@ -1,0 +1,101 @@
+{
+  "seed": 8600,
+  "vectors": {
+    "branch3": 49,
+    "branch4": 225,
+    "acs2": 258048,
+    "acs4_small": 358400,
+    "acs4": 20000,
+    "small2": 143805,
+    "large2": 8886,
+    "large4": 4453,
+    "small2_sets": 1013,
+    "small2_widest": 15,
+    "large2_widest": 30,
+    "large4_widest": 30
+  },
+  "totals": {
+    "wrong_branch": 0,
+    "wrong_acs2": 0,
+    "wrong_acs4_six": 0,
+    "wrong_acs4_tree": 0,
+    "wrong_small2": 0,
+    "wrong_large2": 0,
+    "wrong_large4_six": 0,
+    "wrong_large4_tree": 0
+  },
+  "faults": [
+    {
+      "fault": "the second value is charged to the opposite bit",
+      "file": "branch_metrics.sv",
+      "seen_in": "wrong_branch",
+      "count": 252
+    },
+    {
+      "fault": "a tie goes to the branch that drops a 1",
+      "file": "acs2.sv",
+      "seen_in": "wrong_acs2",
+      "count": 4096
+    },
+    {
+      "fault": "the sums are compared as plain numbers",
+      "file": "acs2.sv",
+      "seen_in": "wrong_acs2",
+      "count": 63488
+    },
+    {
+      "fault": "the comparison is one bit narrower",
+      "file": "acs2.sv",
+      "seen_in": "wrong_small2",
+      "count": 143559
+    },
+    {
+      "fault": "the larger sum is kept",
+      "file": "acs2.sv",
+      "seen_in": "wrong_acs2",
+      "count": 253952
+    },
+    {
+      "fault": "one of the six comparisons is reversed",
+      "file": "acs4.sv",
+      "seen_in": "wrong_acs4_six",
+      "count": 155819
+    },
+    {
+      "fault": "the tree reports the loser of the last comparison",
+      "file": "acs4.sv",
+      "seen_in": "wrong_acs4_tree",
+      "count": 181456
+    },
+    {
+      "fault": "both branches into a state carry the label of the first",
+      "file": "path_metrics2.sv",
+      "seen_in": "wrong_large2",
+      "count": 8860
+    },
+    {
+      "fault": "the two generators are exchanged",
+      "file": "path_metrics2.sv",
+      "seen_in": "wrong_large2",
+      "count": 8232
+    },
+    {
+      "fault": "a reset leaves the path metrics as they are",
+      "file": "path_metrics2.sv",
+      "seen_in": "wrong_large2",
+      "count": 8449
+    },
+    {
+      "fault": "an idle clock is taken as a tick",
+      "file": "path_metrics2.sv",
+      "seen_in": "wrong_large2",
+      "count": 8732
+    },
+    {
+      "fault": "the two ticks of a radix-4 step are exchanged",
+      "file": "path_metrics4.sv",
+      "seen_in": "wrong_large4_six",
+      "count": 4337
+    }
+  ]
+}

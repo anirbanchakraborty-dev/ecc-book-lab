@@ -1,0 +1,152 @@
+# The numbers that the chapter "Viterbi Decoder Architecture" states, or that its scripts check behind it, one "label: value" to a line.
+# python/ch86_viterbi_decoder_architecture.py and its Octave twin recompute each value and stop at the first difference.
+
+# The work of one tick
+64 states: additions, comparisons, decision bits: 128 64 64
+
+# Branch metrics
+received +3 -2: metrics of 00 01 10 11: 2 0 5 3
+received -1 +3: metrics of 00 01 10 11: 1 4 0 3
+3 bits: received pairs, metrics, equal to the sum of contradicted magnitudes: 49 196 196
+3 bits: metrics equal to the correlation form: 196
+3 bits: pairs with opposite metrics adding to the magnitudes and a smallest metric 0: 49
+4 bits: received pairs, metrics, equal to the sum of contradicted magnitudes: 225 900 900
+4 bits: metrics equal to the correlation form: 900
+4 bits: pairs with opposite metrics adding to the magnitudes and a smallest metric 0: 225
+
+# Butterflies
+5/7: butterflies, with labels c and its opposite: 2 2
+5/7: butterflies with first label 00 01 10 11: 1 1 0 0
+15/17: butterflies, with labels c and its opposite: 4 4
+15/17: butterflies with first label 00 01 10 11: 1 1 1 1
+23/35: butterflies, with labels c and its opposite: 8 8
+23/35: butterflies with first label 00 01 10 11: 2 2 2 2
+171/133: butterflies, with labels c and its opposite: 32 32
+171/133: butterflies with first label 00 01 10 11: 8 8 8 8
+171/133: first labels of butterflies 0 to 7: 00 01 00 01 11 10 11 10
+171/133: first labels of butterflies 8 to 15: 11 10 11 10 00 01 00 01
+171/133: first labels of butterflies 16 to 23: 10 11 10 11 01 00 01 00
+171/133: first labels of butterflies 24 to 31: 01 00 01 00 10 11 10 11
+
+# One add, compare and select in bits
+true sums: 69 61
+stored metrics 66 and 61: 000010 111101
+stored sums: 000101 111101
+difference and its sign bit: 111000 1
+
+# The spread of the path metrics
+5/7: least weights into states 00 01 10 11: 0 3 2 3
+5/7: memory, D, free distance: 2 3 5
+15/17: memory, D, free distance: 3 4 6
+23/35: memory, D, free distance: 4 5 7
+171/133: memory, D, free distance: 6 8 10
+171/133: states of weight 8: 000001 001011 100001 101011
+5/7, largest value 1: sets of differences, largest spread, largest compared difference: 57 3 5
+5/7, largest value 3: sets of differences, largest spread, largest compared difference: 1013 9 15
+15/17, largest value 1: sets of differences, largest spread, largest compared difference: 1983 4 6
+5/7, value 3: metrics after 20 ticks of full strength zeros: 0 9 6 9
+171/133, value 3, full strength zeros: spread and compared difference reached: 24 30
+171/133, value 3, full strength zeros: ticks until each is reached: 23 24
+171/133, value 3: metrics are 3 times the least weights: True
+
+# Wrapped metrics
+171/133 in 200 ticks of noise: largest spread, largest compared difference: 17 22
+171/133 with 40 ticks of full strength zeros after it: 24 30
+171/133, 4 bits: wrong decisions of 12800 in noise, of 2560 in zeros: 1253 492
+171/133, 5 bits: wrong decisions of 12800 in noise, of 2560 in zeros: 86 104
+171/133, 6 bits: wrong decisions of 12800 in noise, of 2560 in zeros: 0 0
+sign bit right exactly from -2^(w-1) to 2^(w-1)-1, for w from 2 to 8: True
+5/7, largest value 3: spread bounds, compared difference, metric bits: 12 9 15 5
+171/133, largest value 3: spread bounds, compared difference, metric bits: 36 24 30 6
+171/133, largest value 7: spread bounds, compared difference, metric bits: 84 56 70 8
+171/133, largest value 15: spread bounds, compared difference, metric bits: 180 120 150 9
+5/7, metrics 0 9 6 9, received +3 +3: first and second sum of state 00: 0 15
+the difference in 5 bits and in 4 bits: 01111 1111
+5/7, metrics 0 9 6 9, received +3 +3: new metrics: 0 9 6 9
+171/133, value 3: the difference 30 in 6 bits and in 5 bits: 011110 11110
+5/7, metrics 0 4 3 1, received +3 -2: new metrics, dropped bits: 2 3 3 1 | 0 0 0 1
+5/7, metrics 0 4 3 1, received +3 -2: second sums less first sums: 5 3 3 -7
+
+# Two ticks in one step
+64 states, two ticks, radix 2: additions, comparisons: 256 128
+64 states, two ticks, radix 4: branch sums, path sums, comparisons in parallel, in a tree: 16 256 384 192
+64 states, three ticks, radix 8: branch sums, path sums, comparisons in parallel, in a tree: 64 512 1792 448
+5/7: weights of the three patterns of dropped bits 01 10 11: 5 5 6
+15/17: weights of the three patterns of dropped bits 01 10 11: 6 7 6
+23/35: weights of the three patterns of dropped bits 01 10 11: 7 7 8
+171/133: weights of the three patterns of dropped bits 01 10 11: 10 10 10
+171/133: selections of 7680 equal to two steps of radix 2, largest difference of the four sums: 7680 30
+
+# Quantized values
+step 0.45, largest value 3: levels of 1.13 -0.20 0.50 -1.71: 3 0 1 -3
+seven levels at 3 dB: best step tried, its bit error rate: 0.45 6.96e-04
+seven levels at 3 dB: bit error rate at the smallest and the largest step tried: 0.25 1.29e-03 0.65 9.61e-04
+eight levels at 3 dB: best step tried, its bit error rate: 0.40 6.17e-04
+eight levels at 3 dB: bit error rate at the smallest and the largest step tried: 0.25 9.40e-04 0.65 9.69e-04
+fifteen levels at 3 dB: best step tried, its bit error rate: 0.24 4.53e-04
+fifteen levels at 3 dB: bit error rate at the smallest and the largest step tried: 0.12 8.87e-04 0.36 5.14e-04
+unrounded on the same words: bit error rate: 3.85e-04
+2.0 dB, 100000 words: bit error rates and half intervals: 5.27e-03 5.0e-05 8.27e-03 6.5e-05 7.61e-03 6.1e-05 5.96e-03 5.3e-05
+2.5 dB, 100000 words: bit error rates and half intervals: 1.51e-03 2.4e-05 2.55e-03 3.2e-05 2.30e-03 3.0e-05 1.75e-03 2.6e-05
+3.0 dB, 300000 words: bit error rates and half intervals: 3.86e-04 6.3e-06 7.08e-04 8.9e-06 6.24e-04 8.2e-06 4.55e-04 6.9e-06
+3.5 dB, 500000 words: bit error rates and half intervals: 8.74e-05 2.1e-06 1.72e-04 3.0e-06 1.49e-04 2.8e-06 1.05e-04 2.3e-06
+4.0 dB, 1000000 words: bit error rates and half intervals: 1.81e-05 6.2e-07 3.84e-05 9.3e-07 3.31e-05 8.6e-07 2.22e-05 7.0e-07
+4.5 dB, 2000000 words: bit error rates and half intervals: 3.02e-06 1.7e-07 7.49e-06 2.7e-07 6.25e-06 2.5e-07 3.90e-06 1.9e-07
+fewest wrong bits behind a rate: 6032
+unrounded: dB at 1e-03 and at 1e-04: 2.65 3.45
+seven levels: loss in dB at 1e-03, half interval: 0.21 0.005
+seven levels: loss in dB at 1e-04, half interval: 0.23 0.007
+eight levels: loss in dB at 1e-03, half interval: 0.17 0.005
+eight levels: loss in dB at 1e-04, half interval: 0.18 0.007
+fifteen levels: loss in dB at 1e-03, half interval: 0.06 0.004
+fifteen levels: loss in dB at 1e-04, half interval: 0.06 0.005
+gain in dB over seven levels at 1e-03, eight and fifteen levels: 0.046 0.158
+gain in dB over seven levels at 1e-04, eight and fifteen levels: 0.049 0.167
+
+# Fewer units than states
+64 states: clocks for one tick with 1, 4, 32 butterfly units: 32 8 1
+8 states, tick 0: addresses read by butterflies 0 to 3: 0,1 2,3 4,5 6,7
+8 states, tick 1: addresses read by butterflies 0 to 3: 0,2 4,6 1,3 5,7
+8 states, tick 2: addresses read by butterflies 0 to 3: 0,4 1,5 2,6 3,7
+8 states, tick 3: addresses read by butterflies 0 to 3: 0,1 2,3 4,5 6,7
+memory 2, 4 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 8 8 4 8
+memory 3, 6 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 24 24 8 24
+memory 4, 8 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 64 64 16 64
+memory 5, 10 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 160 160 32 160
+memory 6, 12 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 384 384 64 384
+memory 7, 14 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 896 896 128 896
+memory 8, 16 ticks: butterflies, in place, apart by the lowest bit, apart by parity: 2048 2048 256 2048
+
+# Circuits
+branch_metrics Q=3: two-input gates, flip-flops, levels, levels in the loop: 65 0 8 -
+branch_metrics Q=4: two-input gates, flip-flops, levels, levels in the loop: 104 0 10 -
+acs2 W=6 B=3: two-input gates, flip-flops, levels, levels in the loop: 80 0 15 -
+acs2 W=7 B=3: two-input gates, flip-flops, levels, levels in the loop: 94 0 15 -
+acs2 W=8 B=4: two-input gates, flip-flops, levels, levels in the loop: 111 0 17 -
+acs2 W=9 B=5: two-input gates, flip-flops, levels, levels in the loop: 144 0 17 -
+acs4 W=6 B=4 PARALLEL=1: two-input gates, flip-flops, levels, levels in the loop: 273 0 18 -
+acs4 W=6 B=4 PARALLEL=0: two-input gates, flip-flops, levels, levels in the loop: 217 0 25 -
+acs4 W=8 B=5 PARALLEL=1: two-input gates, flip-flops, levels, levels in the loop: 384 0 20 -
+acs4 W=8 B=5 PARALLEL=0: two-input gates, flip-flops, levels, levels in the loop: 304 0 29 -
+path_metrics2 M=2 G1=5 G2=7 Q=3 W=5: two-input gates, flip-flops, levels, levels in the loop: 434 38 16 16
+path_metrics2 Q=3 W=6: two-input gates, flip-flops, levels, levels in the loop: 6974 462 18 18
+path_metrics2 Q=4 W=8: two-input gates, flip-flops, levels, levels in the loop: 9440 594 20 20
+path_metrics4 Q=3 W=6 PARALLEL=1: two-input gates, flip-flops, levels, levels in the loop: 19834 578 21 21
+path_metrics4 Q=3 W=6 PARALLEL=0: two-input gates, flip-flops, levels, levels in the loop: 16250 578 28 28
+path_metrics4 Q=4 W=8 PARALLEL=1: two-input gates, flip-flops, levels, levels in the loop: 27630 722 23 23
+path_metrics4 Q=4 W=8 PARALLEL=0: two-input gates, flip-flops, levels, levels in the loop: 22510 722 32 32
+radix 4 with six comparisons: levels less radix 2 in percent, rate ratio, gate ratio: 17 1.71 2.84
+radix 4 with a tree of three: levels less radix 2 in percent, rate ratio, gate ratio: 56 1.29 2.33
+bench, branch3: 49
+bench, branch4: 225
+bench, acs2: 258048
+bench, acs4_small: 358400
+bench, acs4: 20000
+bench, small2: 143805
+bench, large2: 8886
+bench, large4: 4453
+bench, small2_sets: 1013
+bench, small2_widest: 15
+bench, large2_widest: 30
+bench, large4_widest: 30
+bench: wrong outputs, faults planted, faults reported: 0 12 12
