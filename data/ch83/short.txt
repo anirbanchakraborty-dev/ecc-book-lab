@@ -1,0 +1,2 @@
+# decibels words flips hard_wrong hard_bits hard_squares hard_events soft_wrong soft_bits soft_squares soft_events
+3.92 4000000 4792858 223541 372852 734706 223605 46501 67799 119463 46508
