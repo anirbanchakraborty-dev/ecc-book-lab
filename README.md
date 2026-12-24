@@ -400,6 +400,16 @@ python3 python/ch72_charts.py --out figures
 
 The first sends a million words at each of six noise levels through hard-decision decoding, Chase's algorithm 2, ordered-statistics decoding of order 1 and a search through all codewords, and compares the counts with `data/ch72/simulation.txt`. It exits with an error if they differ, and `--write` rewrites the record. The run took about 47 seconds on an Apple M5 Pro. The second and the third print the same lines, and the last draws the figures.
 
+The chapter "Trellises for Block Codes" draws a code as a graph whose paths are its codewords, counts the states of that graph, and finds a most likely codeword on it with the Viterbi algorithm. From the repository root:
+
+```
+python3 python/ch73_trellises_for_block_codes.py
+octave --no-window-system --norc --quiet octave/ch73_trellises_for_block_codes.m
+python3 python/ch73_charts.py --out figures
+```
+
+The first and the second print the same lines, and the last draws the figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
