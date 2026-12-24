@@ -343,6 +343,16 @@ python3 python/ch67_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They run the circuits on all 65,536 sets of four syndromes over $\mathrm{GF}(16)$ and compare them with the algorithm that divides. They also correct 576 patterns of at most three errors in the (15,9) code and one pattern of 15 errors in RS(544,514), and run folded arrays with fewer cells. These are counts from a model and not synthesis results. The third draws the chapter's charts.
 
+The chapter "Chien, Forney, and Pipelined Decoders" searches several positions per clock, computes the error values beside the search, and joins all stages to a decoder that works on several words at the same time:
+
+```bash
+python3 python/ch68_chien_forney_and_pipelined_decoders.py
+octave --no-window-system --norc --quiet octave/ch68_chien_forney_and_pipelined_decoders.m
+python3 python/ch68_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some values are worked by hand in the chapter and are not checked. They run the search on every pattern of at most two errors over $\mathrm{GF}(16)$ for word lengths 15 and 10, clock whole decoders for RS(255,239) and RS(544,514), and count accepted words with up to four erasures. A folded solver enters the clocked decoder only as a longer solving time, and shared gates are not counted. These are counts from a model and not synthesis results. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
