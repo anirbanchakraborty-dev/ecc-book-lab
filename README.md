@@ -293,6 +293,16 @@ python3 python/ch62_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some intermediate values and exercise answers are worked by hand in the chapter and are not checked. They check the invariant, the degree relation and the single stopping step on all 1,024 syndromes of the binary code and on one of every 15 nonzero syndromes of the symbol code that differ by a constant factor, which settles all 65,536. They compare each result with the Berlekamp-Massey algorithm and count the multiplications and inversions. The third draws the chapter's charts.
 
+The chapter "The Chien Search, Forney's Formula and Erasures" finds the roots of the locator position by position, computes the error values, and decodes errors together with erasures, for the (15,5) code and for codes over $\mathrm{GF}(16)$:
+
+```bash
+python3 python/ch63_chien_search_forney_and_erasures.py
+octave --no-window-system --norc --quiet octave/ch63_chien_search_forney_and_erasures.m
+python3 python/ch63_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They decode 160 pseudo-random patterns, ten for each allowed number of errors and erasures with six syndromes, and they classify all 65,536 sequences of four syndromes for zero to four erasures. For fixed erased positions they also classify all patterns of one or two errors beyond the bound, trying one of every 15 that differ only by a constant factor. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
