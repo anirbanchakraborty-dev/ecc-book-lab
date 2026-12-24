@@ -1,0 +1,105 @@
+# The values stated in chapter 85, "Sequential and Threshold Decoding", one per line as label: value.
+# The Python script and the Octave script recompute each one and compare it with this file.
+# The Fano metric
+one bit that agrees and one that differs at crossover 0.045: 0.434 -3.974
+pairs with 0, 1 and 2 disagreements: 0.867 -3.540 -7.948
+the same in units of the first: 1.00 -4.08 -9.17
+pairs without the bias: -0.133 -4.540 -8.948
+word sent for 1011: 110100101011
+values along 101100: -4 -3 -2 -1 -5 -4
+values along 000000: -4 -8 -7 -11 -10 -19
+# The stack algorithm
+stack before step 1: root 0
+stack before step 2: 0 -4, 1 -4
+stack before step 3: 1 -4, 00 -8, 01 -8
+stack before step 4: 10 -3, 00 -8, 01 -8, 11 -13
+stack before step 5: 101 -2, 00 -8, 01 -8, 100 -12, 11 -13
+stack before step 6: 1011 -1, 00 -8, 01 -8, 1010 -11, 100 -12, 11 -13
+stack before step 7: 10110 -5, 00 -8, 01 -8, 1010 -11, 100 -12, 11 -13
+stack before step 8: 101100 -4, 00 -8, 01 -8, 1010 -11, 100 -12, 11 -13
+message, steps and value: 1011 7 -4
+# The Fano algorithm
+Fano action 1 with step 5: lower root 0 -5
+Fano action 2 with step 5: forward 0 -4 -5
+Fano action 3 with step 5: back root 0 -5
+Fano action 4 with step 5: forward 1 -4 -5
+Fano action 5 with step 5: forward 10 -3 -5
+Fano action 6 with step 5: forward 101 -2 -5
+Fano action 7 with step 5: forward 1011 -1 -5
+Fano action 8 with step 5: forward 10110 -5 -5
+Fano action 9 with step 5: forward 101100 -4 -5
+message, moves and lowerings with step 1: 1011 24 8
+message, moves and lowerings with step 4: 1011 24 2
+message, moves and lowerings with step 5: 1011 8 1
+message, moves and lowerings with step 8: 1011 14 1
+# Against maximum likelihood
+small code, words with a longer distance than the best, of 4,096: 0
+small code, rivals with a higher lowest value: 0
+small code, Fano answers that are worse with steps 1, 4, 5 and 10: 0 48 192 696
+small code, fewest and most steps: 6 23
+small code, exact mean steps, word error rate and wrong bits per word: 6.3530 0.006400 0.010190
+small code, exact mean steps with the distance alone: 6.4637
+systematic code, words with a longer distance than the best, of 65,536: 144
+systematic code, rivals with a higher lowest value: 0
+systematic code, answer and steps for 00 01 01 00 01 00 00 00: 0101 10
+systematic code, two smallest distances: 1000 2 0000 3
+systematic code, word of 1000: 1101010001000000
+systematic code, values along 1000: -9 -8 -7 -6 -5 -4 -3 -2
+systematic code, word of 0101: 0011011001000001
+systematic code, values along 0101: 1 -3 -2 -6 -5 -4 -3 -7
+# The cutoff rate
+crossover with cutoff rate one half: 0.0449
+cutoff rate at crossover 0.045: 0.500
+decibels of Eb/N0 where the cutoff rate is one half, hard and soft: 4.59 2.46
+decibels above the capacity limits 1.77 and 0.19: 2.82 2.27
+exact soft ratio, -ln(sqrt 2 - 1): 0.8814 0.8814
+cutoff rate, right factor and bound at crossover 0.01: 0.738 0.848 15.5
+sum over 24 branches at crossover 0.01: 0.78
+cutoff rate, right factor and bound at crossover 0.02: 0.644 0.905 45.5
+sum over 24 branches at crossover 0.02: 1.28
+tail exponents at crossover 0.03, 0.045 and 0.06: 1.46 1.00 0.67
+# Threshold decoding
+differences of the taps: 1 2 3 4 5 6
+tap sets up to memory 8, with distinct differences, tests that agree: 255 48 510
+smallest memory with four taps: 6
+positions in the checks, with feedback and without: 11 17
+first bit wrong after 0, 1 or 2 errors, of cases: 0 106
+first bit wrong after 3 errors, of cases: 85 364
+patterns on 12 ticks with at most 2 errors in 7 ticks, wrong: 2216 0
+smallest weight over 512 messages: 5
+syndrome of the example: 101010111100
+failing checks with feedback: 3 3 1 1 2 2 0 1
+message bits wrong with feedback: 0 1 2 3
+failing checks without feedback: 3 2 3 3 2 2 2 2
+message bits wrong without feedback: 0
+# Bursts
+spread 1, burst, guard, pairs, wrong at the guard or 1 or 2 more, wrong at one less: 2 12 8 0 2
+spread 2, burst, guard, pairs, wrong at the guard or 1 or 2 more, wrong at one less: 4 24 128 0 32
+spread 3, burst, guard, pairs, wrong at the guard or 1 or 2 more, wrong at one less: 6 36 2048 0 512
+smallest guard over burst at rate 1/2: 3
+smallest guard over burst at rate 3/4: 7
+# The simulated work
+states of a memory of 31: 2,147,483,648
+decibels lost to the tail: 0.50
+crossover 0.03, decibels with the tail: 5.98
+crossover 0.03, frames, message bits, given up, wrong: 4,000,000 1,024,000,000 13 1
+crossover 0.03, measured crossover: 0.0300
+crossover 0.03, mean steps per tick, with 100,000 for a word given up: 1.16
+crossover 0.03, share of words over 1,000 and 10,000 steps: 0.0046 0.0001
+crossover 0.03, slope from 2,000 to 20,000 steps and exponent: 1.55 1.46
+crossover 0.045, decibels with the tail: 5.08
+crossover 0.045, frames, message bits, given up, wrong: 2,000,000 512,000,000 712 3
+crossover 0.045, measured crossover: 0.0450
+crossover 0.045, mean steps per tick, with 100,000 for a word given up: 2.12
+crossover 0.045, share of words over 1,000 and 10,000 steps: 0.054 0.0039
+crossover 0.045, slope from 2,000 to 20,000 steps and exponent: 1.07 1.00
+crossover 0.06, decibels with the tail: 4.33
+crossover 0.06, frames, message bits, given up, wrong: 400,000 102,400,000 3,196 14
+crossover 0.06, measured crossover: 0.0600
+crossover 0.06, mean steps per tick, with 100,000 for a word given up: 9.32
+crossover 0.06, share of words over 1,000 and 10,000 steps: 0.24 0.041
+crossover 0.06, slope from 2,000 to 20,000 steps and exponent: 0.73 0.67
+40 message bits, biased, words, given up, wrong, mean steps: 100,000 0 0 101
+40 message bits, unbiased, words, given up, wrong, mean steps: 100,000 2,395 0 7,611
+small run, words, given up: 4,000,000 0
+small run, mean steps, word error rate and wrong bits per word: 6.3533 0.006458 0.010284
