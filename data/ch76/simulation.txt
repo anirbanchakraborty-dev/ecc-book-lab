@@ -1,0 +1,9 @@
+# Chapter 76, one simulation, seed 7600. Written by python/ch76_simulation.py --write.
+# rounds: a^2/sigma^2 in dB, words, then the words decoded wrongly from
+#         the first six bits, the six new bits alone, the first six sent twice,
+#         all twelve bits, and wrong both at first and after the repeat,
+#         wrong both at first and after the new bits
+rounds -2 400000 180722 183444 87604 69818 70153 58216
+rounds 0 400000 118764 122337 36554 24194 27594 19358
+rounds 2 400000 59922 63038 8830 4099 6206 3168
+rounds 4 400000 19742 21763 1103 212 681 156
