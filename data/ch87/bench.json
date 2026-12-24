@@ -1,0 +1,108 @@
+{
+  "seed": 8700,
+  "vectors": {
+    "small": 44785,
+    "large": 14832,
+    "chain": 7658
+  },
+  "totals": {
+    "wrong_small_x": 0,
+    "wrong_small_t": 0,
+    "wrong_large_x": 0,
+    "wrong_large_t": 0,
+    "wrong_chain_x": 0,
+    "wrong_chain_t": 0
+  },
+  "faults": [
+    {
+      "fault": "the multiplexers take the losing survivor",
+      "file": "survivor_exchange.sv",
+      "seen_in": "wrong_large_x",
+      "count": 5682
+    },
+    {
+      "fault": "a register keeps its place and does not shift",
+      "file": "survivor_exchange.sv",
+      "seen_in": "wrong_large_x",
+      "count": 6186
+    },
+    {
+      "fault": "the output always follows state 0",
+      "file": "survivor_exchange.sv",
+      "seen_in": "wrong_large_x",
+      "count": 1073
+    },
+    {
+      "fault": "ready comes one tick early",
+      "file": "survivor_exchange.sv",
+      "seen_in": "wrong_small_x",
+      "count": 159
+    },
+    {
+      "fault": "the bank is written before it is read",
+      "file": "decision_bank.sv",
+      "seen_in": "wrong_large_t",
+      "count": 4175
+    },
+    {
+      "fault": "the bank ignores its write signal",
+      "file": "decision_bank.sv",
+      "seen_in": "wrong_large_t",
+      "count": 4294
+    },
+    {
+      "fault": "the direction never turns",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 4413
+    },
+    {
+      "fault": "the trace reads in the order of writing",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 1795
+    },
+    {
+      "fault": "the trace reads the idle bank",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 1722
+    },
+    {
+      "fault": "the decoder starts from the named state and not where the trace ended",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 1874
+    },
+    {
+      "fault": "the trace goes on across blocks",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 701
+    },
+    {
+      "fault": "the starting state is taken one tick early",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 763
+    },
+    {
+      "fault": "the decoder appends the opposite decision bit",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 4688
+    },
+    {
+      "fault": "the bits of a block are not turned around",
+      "file": "survivor_traceback.sv",
+      "seen_in": "wrong_large_t",
+      "count": 4784
+    },
+    {
+      "fault": "the two generators are exchanged in the array",
+      "file": "path_metrics2.sv",
+      "seen_in": "wrong_chain_t",
+      "count": 2383
+    }
+  ]
+}

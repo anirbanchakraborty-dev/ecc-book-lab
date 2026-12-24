@@ -1,0 +1,154 @@
+# The numbers that the chapter "Survivor Memory and High-Speed Viterbi" states, or that its scripts check behind it, one "label: value" to a line.
+# python/ch87_survivor_memory_and_high_speed_viterbi.py and its Octave twin recompute each value and stop at the first difference.
+
+# One run of the code 5/7
+sent pairs of 1011 and two zeros: 11 01 00 10 10 11
+tick 1: metric/dropped bit/register of states 00 01 10 11: 1/0/0 - 1/0/1 -
+tick 2: metric/dropped bit/register of states 00 01 10 11: 2/0/00 1/0/10 2/0/01 3/0/11
+tick 3: metric/dropped bit/register of states 00 01 10 11: 2/0/000 3/0/010 1/1/101 3/0/011
+tick 4: metric/dropped bit/register of states 00 01 10 11: 3/0/0000 3/0/1010 3/0/0001 1/0/1011
+tick 5: metric/dropped bit/register of states 00 01 10 11: 3/0/00000 2/1/10110 3/1/10101 2/1/10111
+tick 6: metric/dropped bit/register of states 00 01 10 11: 2/1/101100 3/1/101110 3/0/000001 3/1/101111
+states met by the traceback from 00: 00 01 11 10 01 10 00
+bits read by the traceback, last tick first: 0 0 1 1 0 1
+
+# Where the survivors meet
+5/7, bits wrong at 0.06: depth of the common state in 1000 ticks, smallest, median, largest: 2 3 18
+5/7, bits wrong at 0.06: ticks of 1000 with a common state within 5 m ticks: 953
+171/133 at 3 dB: depth of the common state in 1000 ticks, smallest, median, largest: 10 21 47
+171/133 at 3 dB: ticks of 1000 with a common state within 5 m ticks: 907
+
+# Storage, activity and latency
+register exchange, 64 states, depth 64: flip-flops, multiplexers: 3712 3648
+register exchange, 4 states, depth 5: flip-flops, multiplexers: 12 8
+traceback, 64 states, depth 64: bits of three banks, bits of the buffer: 12288 64
+traceback, 64 states, depth 64: bits written and read in a tick: 64 128
+traceback, 64 states, depth 64: latency in ticks: 256
+traceback bits over register exchange flip-flops: 3.33
+register exchange at 3 dB: flip-flops that change in a tick, mean over 1000 ticks: 1896
+the same as a share of all in percent: 51
+K = 15, L = 170: bits of three banks, bytes, 4 L + K: 8355840 1044480 695
+
+# Three banks
+5/7, depth 5: bits out of the three banks, equal to a trace of their own, 4 depths late: 1180 1180
+5/7, depth 5: words read and written in 1200 ticks: 2380 1200
+171/133, depth 64: bits out of the three banks, equal to a trace of their own, 4 depths late: 944 944
+171/133, depth 64: words read and written in 1200 ticks: 2144 1200
+depth 64: least and largest decision depth: 64 127
+
+# A depth that is proved
+5/7: a(1) to a(14): 2 3 3 4 4 5 5 6 6 7 7 8 8 9
+171/133: a(1) to a(40): 2 3 3 4 4 4 4 5 5 5 6 6 6 6 6 7 7 8 8 9 9 9 9 9 9 10 10 11 11 11 12 12 12 12 13 13 13 13 14 14
+5/7: free distance, largest least weight, ticks to reach all least weights: 5 3 2
+5/7: depth proved for the best state and for a fixed state: 5 11
+171/133: free distance, largest least weight, ticks to reach all least weights: 10 8 10
+171/133: depth proved for the best state and for a fixed state: 25 51
+5/7, 16 ticks, up to 2 errors: streams: 4232
+5/7: streams with a wrong bit at depths 0 to 13, best state: 3483 893 901 665 330 0 0 0 0 0 0 0 0 0
+5/7: streams with a wrong bit at depths 0 to 13, state 0: 4232 4232 3940 3567 2933 1947 850 606 377 122 0 0 0 0
+rate 1/2: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 10 25 27 30
+rate 2/3: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 6 26 33 45
+rate 3/4: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 5 38 47 60
+rate 4/5: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 4 47 67 75
+rate 5/6: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 4 43 73 90
+rate 6/7: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 3 33 51 105
+rate 7/8: free distance, depth proved, depth with a(h+1) above it, 2.5 m / (1 - R): 3 48 83 120
+
+# Error rate against depth
+rate 1/2: bits at each point: 48000000
+rate 1/2, 3.0 dB, whole decoder: wrong bits, error rate, half interval: 17466 3.64e-04 1.5e-05
+rate 1/2, whole decoder: dB at 1e-03: 2.64
+rate 1/2, 3.0 dB, depth 20: error rates from the best state and from state 0: 1.46e-03 4.51e-02
+rate 1/2, depth 20: loss in dB at 1e-03 and half interval, best state, state 0: 0.503 0.013 -
+rate 1/2, 3.0 dB, depth 30: error rates from the best state and from state 0: 5.62e-04 8.21e-03
+rate 1/2, depth 30: loss in dB at 1e-03 and half interval, best state, state 0: 0.160 0.008 -
+rate 1/2, 3.0 dB, depth 40: error rates from the best state and from state 0: 3.98e-04 1.76e-03
+rate 1/2, depth 40: loss in dB at 1e-03 and half interval, best state, state 0: 0.042 0.004 0.592 0.012
+rate 1/2, 3.0 dB, depth 50: error rates from the best state and from state 0: 3.69e-04 6.11e-04
+rate 1/2, depth 50: loss in dB at 1e-03 and half interval, best state, state 0: 0.010 0.002 0.187 0.008
+rate 1/2, 3.0 dB, depth 60: error rates from the best state and from state 0: 3.65e-04 4.09e-04
+rate 1/2, depth 60: loss in dB at 1e-03 and half interval, best state, state 0: 0.002 0.001 0.052 0.004
+rate 1/2, 3.0 dB, depth 64: error rates from the best state and from state 0: 3.64e-04 3.86e-04
+rate 1/2, depth 64: loss in dB at 1e-03 and half interval, best state, state 0: 0.001 0.001 0.030 0.003
+rate 1/2, best state: least depth tried with a loss below 0.05 and 0.01 dB: 40 50
+rate 1/2, state 0: least depth tried with a loss below 0.05 and 0.01 dB: 62 72
+rate 1/2, 3.0 dB: ticks in a million without a common state at depths 30 and 60: 141837 1104
+rate 7/8: bits at each point: 48000000
+rate 7/8, 5.0 dB, whole decoder: wrong bits, error rate, half interval: 14494 3.02e-04 2.3e-05
+rate 7/8, whole decoder: dB at 1e-03: 4.61
+rate 7/8, 5.0 dB, depth 60: error rates from the best state and from state 0: 1.23e-03 3.47e-02
+rate 7/8, depth 60: loss in dB at 1e-03 and half interval, best state, state 0: 0.454 0.021 -
+rate 7/8, 5.0 dB, depth 90: error rates from the best state and from state 0: 4.42e-04 5.57e-03
+rate 7/8, depth 90: loss in dB at 1e-03 and half interval, best state, state 0: 0.129 0.013 -
+rate 7/8, 5.0 dB, depth 120: error rates from the best state and from state 0: 3.25e-04 1.16e-03
+rate 7/8, depth 120: loss in dB at 1e-03 and half interval, best state, state 0: 0.036 0.006 0.437 0.020
+rate 7/8, 5.0 dB, depth 150: error rates from the best state and from state 0: 3.08e-04 4.45e-04
+rate 7/8, depth 150: loss in dB at 1e-03 and half interval, best state, state 0: 0.010 0.003 0.130 0.011
+rate 7/8, 5.0 dB, depth 180: error rates from the best state and from state 0: 3.04e-04 3.29e-04
+rate 7/8, depth 180: loss in dB at 1e-03 and half interval, best state, state 0: 0.003 0.001 0.036 0.005
+rate 7/8, 5.0 dB, depth 240: error rates from the best state and from state 0: 3.02e-04 3.03e-04
+rate 7/8, depth 240: loss in dB at 1e-03 and half interval, best state, state 0: 0.000 0.000 0.002 0.001
+rate 7/8, best state: least depth tried with a loss below 0.05 and 0.01 dB: 114 156
+rate 7/8, state 0: least depth tried with a loss below 0.05 and 0.01 dB: 174 210
+rate 7/8, 5.0 dB: ticks in a million without a common state at depths 90 and 180: 125025 687
+
+# Blocks decoded side by side
+3 dB, whole decoder: bits, wrong bits: 46080000 17021
+12 ticks before and after: extra wrong bits in percent, half interval: 151.4 5.3
+18 ticks before and after: extra wrong bits in percent, half interval: 53.9 3.2
+24 ticks before and after: extra wrong bits in percent, half interval: 19.2 1.9
+30 ticks before and after: extra wrong bits in percent, half interval: 6.5 1.2
+36 ticks before and after: extra wrong bits in percent, half interval: 2.3 0.7
+42 ticks before and after: extra wrong bits in percent, half interval: 0.8 0.5
+48 ticks before and after: extra wrong bits in percent, half interval: 0.2 0.2
+18 ticks before, 60 after: extra percent, half interval: 12.9 1.6
+60 ticks before, 24 after: extra percent, half interval: 14.6 1.6
+24 ticks before, 60 after: extra percent, half interval: 4.6 1.0
+60 ticks before, 30 after: extra percent, half interval: 5.1 1.0
+30 ticks before, 60 after: extra percent, half interval: 1.5 0.6
+60 ticks before, 36 after: extra percent, half interval: 1.9 0.6
+36 ticks before, 60 after: extra percent, half interval: 0.4 0.3
+60 ticks before, 42 after: extra percent, half interval: 0.5 0.5
+24 ticks: extra wrong bits from the front alone, the back alone, both: 777 2488 3265
+efficiency in percent with 36 before and 42 after, blocks of 64, 256, 1024: 45 77 93
+decoders for one bit a clock with 36 before and 42 after, blocks of 64 and 256: 2.22 1.30
+
+# Several ticks in one loop
+random triples of 4 by 4 matrices of 200 with equal products: 200
+5/7: matrix of the pair 10, rows after, columns before: 1 1 inf inf / inf inf 2 0 / 1 1 inf inf / inf inf 0 2
+5/7: matrix of the pair 01: 1 1 inf inf / inf inf 0 2 / 1 1 inf inf / inf inf 2 0
+5/7: product, second tick on the left: 2 2 3 1 / 1 1 2 4 / 2 2 3 1 / 3 3 0 2
+5/7: steps of six ticks of 40 with the metrics of six single ticks: 40
+64 states, 1 ticks at once: additions and comparisons outside, in the loop, additions a tick, levels: 0 0 128 64 128 1
+64 states, 2 ticks at once: additions and comparisons outside, in the loop, additions a tick, levels: 256 0 256 192 256 2
+64 states, 3 ticks at once: additions and comparisons outside, in the loop, additions a tick, levels: 768 0 512 448 427 3
+64 states, 6 ticks at once: additions and comparisons outside, in the loop, additions a tick, levels: 7936 0 4096 4032 2005 6
+64 states, 12 ticks at once: additions and comparisons outside, in the loop, additions a tick, levels: 57088 24576 4096 4032 5099 6
+64 states, 6 ticks at once: additions a tick over those of one tick at a time: 15.7
+
+# Registers inside the addition and the comparison
+values of the digits 1021 and 0222: 13 14
+digits of the smaller one, its value, flags, second one taken: 0221 13 1 0 0 -1 0
+0121 and the binary number 0011: digits, value: 0220 12
+pairs of numbers of 4 digits, right selections, right after every digit: 6561 6561 6561
+sums of a number of 4 digits and one of 4 bits, right sums: 1296 1296
+5/7, 40 ticks with 8 digits: ticks with equal metrics and decisions, clocks: 40 86
+
+# Examples and exercises
+states met by the traceback from 10: 10 00 00 00 00 00 00
+bits read by it, last tick first: 1 0 0 0 0 0
+256 states, depth 80: register exchange flip-flops, bits of three banks: 18432 61440
+64 states, depth 120: bits of three banks, latency in ticks: 23040 480
+metrics 0 4 3 1 after the pairs 10 and 01 by the product, tick by tick: 2 1 2 3 / 2 1 2 3
+0202 and 0121: digits of the smaller one, its value, flags, second one taken: 0121 9 0 1 0 1 1
+rate 3/4: a(38), a(39), 2 m: 4 5 12
+
+# Circuits
+survivor_exchange M=2 DEPTH=5: two-input gates, inverters, flip-flops, memory bits, levels: 108 10 17 0 10
+survivor_exchange M=6 DEPTH=64: two-input gates, inverters, flip-flops, memory bits, levels: 22698 75 3721 0 26
+survivor_traceback M=2 DEPTH=5 BANKS=memory: two-input gates, inverters, flip-flops, memory bits, levels: 300 37 32 60 12
+survivor_traceback M=6 DEPTH=64 BANKS=memory: two-input gates, inverters, flip-flops, memory bits, levels: 2225 52 109 12288 20
+survivor_traceback M=6 DEPTH=64 BANKS=mapped: two-input gates, inverters, flip-flops, memory bits, levels: 76248 271 12589 0 20
+depth 64: gates of register exchange over those of traceback: 10.2
+bench: clocks of the small, large and chain runs: 44785 14832 7658
+bench: wrong outputs, faults planted, faults reported: 0 15 15

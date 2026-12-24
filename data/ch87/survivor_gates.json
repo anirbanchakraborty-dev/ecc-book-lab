@@ -1,0 +1,55 @@
+{
+  "tool": "Yosys 0.72+post",
+  "designs": {
+    "survivor_exchange M=2 DEPTH=5": {
+      "two_input": 108,
+      "and": 69,
+      "or": 36,
+      "xor": 3,
+      "not": 10,
+      "flip_flops": 17,
+      "memory_bits": 0,
+      "depth": 10
+    },
+    "survivor_exchange M=6 DEPTH=64": {
+      "two_input": 22698,
+      "and": 15067,
+      "or": 7624,
+      "xor": 7,
+      "not": 75,
+      "flip_flops": 3721,
+      "memory_bits": 0,
+      "depth": 26
+    },
+    "survivor_traceback M=2 DEPTH=5 BANKS=memory": {
+      "two_input": 300,
+      "and": 192,
+      "or": 96,
+      "xor": 12,
+      "not": 37,
+      "flip_flops": 32,
+      "memory_bits": 60,
+      "depth": 12
+    },
+    "survivor_traceback M=6 DEPTH=64 BANKS=memory": {
+      "two_input": 2225,
+      "and": 1409,
+      "or": 781,
+      "xor": 35,
+      "not": 52,
+      "flip_flops": 109,
+      "memory_bits": 12288,
+      "depth": 20
+    },
+    "survivor_traceback M=6 DEPTH=64 BANKS=mapped": {
+      "two_input": 76248,
+      "and": 50855,
+      "or": 25358,
+      "xor": 35,
+      "not": 271,
+      "flip_flops": 12589,
+      "memory_bits": 0,
+      "depth": 20
+    }
+  }
+}
