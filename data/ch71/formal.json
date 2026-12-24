@@ -1,0 +1,16 @@
+{
+ "engine": "smtbmc bitwuzla",
+ "tasks": [
+  {"task": "RS(15,11), 3 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(15,11), 4 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 2 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 3 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 4 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 5 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 7 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 9 cells", "fault": false, "verdict": "PASS"},
+  {"task": "RS(255,239), 13 cells", "fault": false, "verdict": "PASS"},
+  {"task": "d0 caught at the wrong time", "fault": true, "verdict": "FAIL"},
+  {"task": "sign of k ignored", "fault": true, "verdict": "FAIL"}
+ ]
+}
