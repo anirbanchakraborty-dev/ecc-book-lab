@@ -503,6 +503,16 @@ python3 tb/conv/run_conv.py
 
 The first and the second print the same lines, and the third draws the figures. The fourth needs Verilator. It sends every message of one to eight bits, ended by its tail, through a feedforward and a recursive systematic encoder for each of the two codes, compares every output pair with polynomial products and quotients, and then plants four faults that the bench has to catch. It compares its counts with `data/ch81/` and exits with an error if they differ, and `--write` rewrites the record.
 
+The chapter "Distance and Catastrophic Encoders" finds the free distance and the column distances of rate 1/2 convolutional codes, tests encoders for the catastrophic property, carries one rate 2/3 code through three generator matrices, and searches all pairs of generators up to constraint length 9 for the best ones. From the repository root:
+
+```
+python3 python/ch82_distance_and_catastrophic_encoders.py
+octave --no-window-system --norc --quiet octave/ch82_distance_and_catastrophic_encoders.m
+python3 python/ch82_charts.py --out figures
+```
+
+The first and the second print the same lines, and the third draws the figures.
+
 ## Layout
 
 The folders arrive as the chapters need them.
