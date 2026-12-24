@@ -1,0 +1,55 @@
+# Simulated counts for "Case Study: Concatenated Systems", written by ch78_simulation.py
+# seed 78, 20 runs of 240 words of 255 symbols at each ratio, unquantized decisions
+# ratio: inner Eb/N0 in dB, information bits, wrong channel bits if sliced, wrong decoded bits,
+#        wrong symbols, bursts, bits spanned by the bursts, longest burst, symbols touched by bursts
+ratio 1.5 9792000 2298295 148960 45518 15299 257738 130 45518
+ratio 2.0 9792000 2038381 49956 16248 6369 85336 100 16248
+ratio 2.5 9792000 1785781 14091 4890 2208 23640 60 4890
+# lengths: inner Eb/N0, then the number of bursts of 1 to 8 bits, 9 to 16 bits, and so on
+lengths 1.5 5234 4151 2508 1497 836 458 272 128 92 53 28 23 5 6 6 1 1
+lengths 2.0 2710 1876 891 469 207 119 52 25 11 5 1 2 1
+lengths 2.5 1115 676 267 98 32 10 7 3
+# failed: E, inner Eb/N0, depth, words with more than E wrong symbols, and the
+#         sum over the runs of the squares of their failed words
+failed 16 1.5 1 576 17070
+failed 16 1.5 2 313 5363
+failed 16 1.5 3 217 2645
+failed 16 1.5 4 132 1242
+failed 16 1.5 5 97 775
+failed 16 1.5 8 76 384
+failed 16 1.5 16 89 555
+failed 16 2.0 1 12 18
+failed 16 2.0 2 2 4
+failed 16 2.0 3 0 0
+failed 16 2.0 4 0 0
+failed 16 2.0 5 0 0
+failed 16 2.0 8 0 0
+failed 16 2.0 16 0 0
+failed 16 2.5 1 0 0
+failed 16 2.5 2 0 0
+failed 16 2.5 3 0 0
+failed 16 2.5 4 0 0
+failed 16 2.5 5 0 0
+failed 16 2.5 8 0 0
+failed 16 2.5 16 0 0
+failed 8 1.5 1 2456 302552
+failed 8 1.5 2 2653 353561
+failed 8 1.5 3 2759 382809
+failed 8 1.5 4 2816 398514
+failed 8 1.5 5 2875 415859
+failed 8 1.5 8 2946 436516
+failed 8 1.5 16 2876 416246
+failed 8 2.0 1 404 8504
+failed 8 2.0 2 144 1224
+failed 8 2.0 3 90 568
+failed 8 2.0 4 58 216
+failed 8 2.0 5 46 146
+failed 8 2.0 8 34 100
+failed 8 2.0 16 44 156
+failed 8 2.5 1 16 26
+failed 8 2.5 2 2 2
+failed 8 2.5 3 0 0
+failed 8 2.5 4 0 0
+failed 8 2.5 5 0 0
+failed 8 2.5 8 0 0
+failed 8 2.5 16 0 0
