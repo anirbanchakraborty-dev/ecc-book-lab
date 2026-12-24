@@ -273,6 +273,16 @@ python3 python/ch60_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They run the (15,5) decoder on all 32,768 error patterns and the Golay decoder on every pattern of at most four errors. For the symbol errors they try every pair of positions with a fixed fifth of the value pairs. The third draws the chapter's charts.
 
+The chapter "The Berlekamp-Massey Algorithm" builds the shortest shift register that generates the syndromes, one symbol at a time, for the (15,5) code and for a code over $\mathrm{GF}(16)$ that corrects two symbols:
+
+```bash
+python3 python/ch61_berlekamp_massey_algorithm.py
+octave --no-window-system --norc --quiet octave/ch61_berlekamp_massey_algorithm.m
+python3 python/ch61_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. They compare the algorithm with a search over all registers for the 510 binary sequences of one to eight symbols, and they run it on all 1,024 syndromes of the binary code and on one of every 15 nonzero syndromes of the symbol code that differ by a constant factor, which settles all 65,536. They also count the multiplications and inversions. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
