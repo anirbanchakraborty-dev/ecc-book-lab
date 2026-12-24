@@ -1,0 +1,177 @@
+{
+ "tool": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)",
+ "rows": [
+  {
+   "code": "RS(15,11)",
+   "unit": "multiplier",
+   "AND": 16,
+   "XOR": 15,
+   "NOT": 0,
+   "FF": 0,
+   "depth": 4,
+   "formula": [
+    16,
+    15
+   ]
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "inverter",
+   "AND": 20,
+   "XOR": 3,
+   "NOT": 17,
+   "FF": 0,
+   "depth": 5,
+   "formula": null
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "syndrome",
+   "AND": 16,
+   "XOR": 26,
+   "NOT": 1,
+   "FF": 16,
+   "depth": 4,
+   "formula": [
+    0,
+    27
+   ]
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "solver, 7 cells",
+   "AND": 304,
+   "XOR": 178,
+   "NOT": 130,
+   "FF": 66,
+   "depth": 7,
+   "formula": [
+    224,
+    238
+   ]
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "solver, 3 cells",
+   "AND": 271,
+   "XOR": 94,
+   "NOT": 209,
+   "FF": 92,
+   "depth": 8,
+   "formula": [
+    96,
+    102
+   ]
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "search",
+   "AND": 129,
+   "XOR": 50,
+   "NOT": 127,
+   "FF": 47,
+   "depth": 7,
+   "formula": [
+    0,
+    25
+   ]
+  },
+  {
+   "code": "RS(15,11)",
+   "unit": "decoder, 7 cells",
+   "AND": 765,
+   "XOR": 301,
+   "NOT": 548,
+   "FF": 198,
+   "depth": 13,
+   "formula": null,
+   "memory": 180
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "multiplier",
+   "AND": 64,
+   "XOR": 77,
+   "NOT": 0,
+   "FF": 0,
+   "depth": 7,
+   "formula": [
+    64,
+    77
+   ]
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "inverter",
+   "AND": 280,
+   "XOR": 349,
+   "NOT": 68,
+   "FF": 0,
+   "depth": 40,
+   "formula": null
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "syndrome",
+   "AND": 272,
+   "XOR": 345,
+   "NOT": 161,
+   "FF": 128,
+   "depth": 6,
+   "formula": [
+    0,
+    386
+   ]
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "solver, 2 cells",
+   "AND": 1029,
+   "XOR": 291,
+   "NOT": 797,
+   "FF": 450,
+   "depth": 14,
+   "formula": [
+    256,
+    324
+   ]
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "solver, 25 cells",
+   "AND": 3760,
+   "XOR": 2930,
+   "NOT": 700,
+   "FF": 414,
+   "depth": 12,
+   "formula": [
+    3200,
+    4050
+   ]
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "search",
+   "AND": 917,
+   "XOR": 767,
+   "NOT": 667,
+   "FF": 185,
+   "depth": 47,
+   "formula": [
+    0,
+    396
+   ]
+  },
+  {
+   "code": "RS(255,239)",
+   "unit": "decoder, 2 cells",
+   "AND": 4136,
+   "XOR": 1503,
+   "NOT": 3368,
+   "FF": 1082,
+   "depth": 51,
+   "formula": null,
+   "memory": 6120
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "tools": [
+  "SBY v0.72",
+  "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)",
+  "Z3 version 5.5.0 - 64 bit"
+ ],
+ "tasks": [
+  {
+   "task": "timing7",
+   "top": "rs_timing_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": false,
+   "verdict": "PASS"
+  },
+  {
+   "task": "timing3",
+   "top": "rs_timing_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": false,
+   "verdict": "PASS"
+  },
+  {
+   "task": "linear4",
+   "top": "rs_linear_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": false,
+   "verdict": "PASS"
+  },
+  {
+   "task": "linear8",
+   "top": "rs_linear_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": false,
+   "verdict": "PASS"
+  },
+  {
+   "task": "timing7, length not checked",
+   "top": "rs_timing_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": true,
+   "verdict": "FAIL"
+  },
+  {
+   "task": "timing7, two words of memory",
+   "top": "rs_timing_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": true,
+   "verdict": "FAIL"
+  },
+  {
+   "task": "linear4, cells not restarted",
+   "top": "rs_linear_formal",
+   "mode": "prove",
+   "engine": "abc pdr",
+   "fault": true,
+   "verdict": "FAIL"
+  },
+  {
+   "task": "timing7, both events happen",
+   "top": "rs_timing_formal",
+   "mode": "cover",
+   "engine": "smtbmc z3",
+   "fault": false,
+   "verdict": "PASS"
+  }
+ ]
+}

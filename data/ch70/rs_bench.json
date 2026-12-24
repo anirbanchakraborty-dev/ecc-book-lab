@@ -1,0 +1,923 @@
+{
+ "tool": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "runs": [
+  {
+   "decoder": "small7",
+   "run": "patterns",
+   "latency": 37,
+   "sent": 23851,
+   "kinds": {
+    "weight 0": 1,
+    "weight 1": 225,
+    "weight 2": 23625
+   },
+   "clocks": 357807,
+   "symbols": 357765,
+   "words": 23851,
+   "corrected": 23851,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 37
+  },
+  {
+   "decoder": "small7",
+   "run": "syndromes",
+   "latency": 37,
+   "sent": 65536,
+   "kinds": {
+    "corrected": 23851,
+    "refused": 41685
+   },
+   "clocks": 983082,
+   "symbols": 983040,
+   "words": 65536,
+   "corrected": 23851,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 37
+  },
+  {
+   "decoder": "small7",
+   "run": "random",
+   "latency": 37,
+   "sent": 7800,
+   "kinds": {
+    "weight 0, no pause": 300,
+    "weight 1, no pause": 300,
+    "weight 2, no pause": 300,
+    "weight 3, no pause": 300,
+    "weight 4, no pause": 300,
+    "check symbols only, no pause": 600,
+    "first and last symbol, no pause": 600,
+    "burst up to t, no pause": 600,
+    "burst beyond t, no pause": 600,
+    "weight 0, with pauses": 300,
+    "weight 1, with pauses": 300,
+    "weight 2, with pauses": 300,
+    "weight 3, with pauses": 300,
+    "weight 4, with pauses": 300,
+    "check symbols only, with pauses": 600,
+    "first and last symbol, with pauses": 600,
+    "burst up to t, with pauses": 600,
+    "burst beyond t, with pauses": 600
+   },
+   "clocks": 127518,
+   "symbols": 117000,
+   "words": 7800,
+   "corrected": 6195,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 37
+  },
+  {
+   "decoder": "small7",
+   "run": "framing",
+   "latency": 37,
+   "sent": 1200,
+   "kinds": {
+    "whole word": 1200,
+    "cut short by the next word": 200,
+    "last mark too early": 200,
+    "symbols outside a word": 200,
+    "last mark too late": 200,
+    "last mark missing": 200,
+    "reset inside a word": 200,
+    "reset while the decoder works": 200
+   },
+   "clocks": 33933,
+   "symbols": 12512,
+   "words": 886,
+   "corrected": 886,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 37
+  },
+  {
+   "decoder": "small3",
+   "run": "patterns",
+   "latency": 45,
+   "sent": 23851,
+   "kinds": {
+    "weight 0": 1,
+    "weight 1": 225,
+    "weight 2": 23625
+   },
+   "clocks": 357815,
+   "symbols": 357765,
+   "words": 23851,
+   "corrected": 23851,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 45
+  },
+  {
+   "decoder": "small3",
+   "run": "syndromes",
+   "latency": 45,
+   "sent": 65536,
+   "kinds": {
+    "corrected": 23851,
+    "refused": 41685
+   },
+   "clocks": 983090,
+   "symbols": 983040,
+   "words": 65536,
+   "corrected": 23851,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 45
+  },
+  {
+   "decoder": "small3",
+   "run": "random",
+   "latency": 45,
+   "sent": 7800,
+   "kinds": {
+    "weight 0, no pause": 300,
+    "weight 1, no pause": 300,
+    "weight 2, no pause": 300,
+    "weight 3, no pause": 300,
+    "weight 4, no pause": 300,
+    "check symbols only, no pause": 600,
+    "first and last symbol, no pause": 600,
+    "burst up to t, no pause": 600,
+    "burst beyond t, no pause": 600,
+    "weight 0, with pauses": 300,
+    "weight 1, with pauses": 300,
+    "weight 2, with pauses": 300,
+    "weight 3, with pauses": 300,
+    "weight 4, with pauses": 300,
+    "check symbols only, with pauses": 600,
+    "first and last symbol, with pauses": 600,
+    "burst up to t, with pauses": 600,
+    "burst beyond t, with pauses": 600
+   },
+   "clocks": 127526,
+   "symbols": 117000,
+   "words": 7800,
+   "corrected": 6195,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 45
+  },
+  {
+   "decoder": "small3",
+   "run": "framing",
+   "latency": 45,
+   "sent": 1200,
+   "kinds": {
+    "whole word": 1200,
+    "cut short by the next word": 200,
+    "last mark too early": 200,
+    "symbols outside a word": 200,
+    "last mark too late": 200,
+    "last mark missing": 200,
+    "reset inside a word": 200,
+    "reset while the decoder works": 200
+   },
+   "clocks": 34824,
+   "symbols": 11236,
+   "words": 875,
+   "corrected": 875,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 45
+  },
+  {
+   "decoder": "short10",
+   "run": "syndromes",
+   "latency": 27,
+   "sent": 65536,
+   "kinds": {
+    "corrected": 10276,
+    "refused": 55260
+   },
+   "clocks": 655392,
+   "symbols": 655360,
+   "words": 65536,
+   "corrected": 10276,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 27
+  },
+  {
+   "decoder": "short10",
+   "run": "random",
+   "latency": 27,
+   "sent": 7800,
+   "kinds": {
+    "weight 0, no pause": 300,
+    "weight 1, no pause": 300,
+    "weight 2, no pause": 300,
+    "weight 3, no pause": 300,
+    "weight 4, no pause": 300,
+    "check symbols only, no pause": 600,
+    "first and last symbol, no pause": 600,
+    "burst up to t, no pause": 600,
+    "burst beyond t, no pause": 600,
+    "weight 0, with pauses": 300,
+    "weight 1, with pauses": 300,
+    "weight 2, with pauses": 300,
+    "weight 3, with pauses": 300,
+    "weight 4, with pauses": 300,
+    "check symbols only, with pauses": 600,
+    "first and last symbol, with pauses": 600,
+    "burst up to t, with pauses": 600,
+    "burst beyond t, with pauses": 600
+   },
+   "clocks": 85128,
+   "symbols": 78000,
+   "words": 7800,
+   "corrected": 5676,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 27
+  },
+  {
+   "decoder": "short10",
+   "run": "framing",
+   "latency": 27,
+   "sent": 1200,
+   "kinds": {
+    "whole word": 1200,
+    "cut short by the next word": 200,
+    "last mark too early": 200,
+    "symbols outside a word": 200,
+    "last mark too late": 200,
+    "last mark missing": 200,
+    "reset inside a word": 200,
+    "reset while the decoder works": 200
+   },
+   "clocks": 23403,
+   "symbols": 8064,
+   "words": 882,
+   "corrected": 882,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 27
+  },
+  {
+   "decoder": "cd32",
+   "run": "random",
+   "latency": 71,
+   "sent": 7800,
+   "kinds": {
+    "weight 0, no pause": 300,
+    "weight 1, no pause": 300,
+    "weight 2, no pause": 300,
+    "weight 3, no pause": 300,
+    "weight 4, no pause": 300,
+    "check symbols only, no pause": 600,
+    "first and last symbol, no pause": 600,
+    "burst up to t, no pause": 600,
+    "burst beyond t, no pause": 600,
+    "weight 0, with pauses": 300,
+    "weight 1, with pauses": 300,
+    "weight 2, with pauses": 300,
+    "weight 3, with pauses": 300,
+    "weight 4, with pauses": 300,
+    "check symbols only, with pauses": 600,
+    "first and last symbol, with pauses": 600,
+    "burst up to t, with pauses": 600,
+    "burst beyond t, with pauses": 600
+   },
+   "clocks": 271755,
+   "symbols": 249600,
+   "words": 7800,
+   "corrected": 5410,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 71
+  },
+  {
+   "decoder": "cd32",
+   "run": "framing",
+   "latency": 71,
+   "sent": 1200,
+   "kinds": {
+    "whole word": 1200,
+    "cut short by the next word": 200,
+    "last mark too early": 200,
+    "symbols outside a word": 200,
+    "last mark too late": 200,
+    "last mark missing": 200,
+    "reset inside a word": 200,
+    "reset while the decoder works": 200
+   },
+   "clocks": 69434,
+   "symbols": 27148,
+   "words": 901,
+   "corrected": 901,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 71
+  },
+  {
+   "decoder": "byte255",
+   "run": "random",
+   "latency": 721,
+   "sent": 2500,
+   "kinds": {
+    "weight 0, no pause": 50,
+    "weight 1, no pause": 50,
+    "weight 2, no pause": 50,
+    "weight 3, no pause": 50,
+    "weight 4, no pause": 50,
+    "weight 5, no pause": 50,
+    "weight 6, no pause": 50,
+    "weight 7, no pause": 50,
+    "weight 8, no pause": 50,
+    "weight 9, no pause": 50,
+    "weight 10, no pause": 50,
+    "weight 11, no pause": 50,
+    "weight 12, no pause": 50,
+    "weight 13, no pause": 50,
+    "weight 14, no pause": 50,
+    "weight 15, no pause": 50,
+    "weight 16, no pause": 50,
+    "check symbols only, no pause": 100,
+    "first and last symbol, no pause": 100,
+    "burst up to t, no pause": 100,
+    "burst beyond t, no pause": 100,
+    "weight 0, with pauses": 50,
+    "weight 1, with pauses": 50,
+    "weight 2, with pauses": 50,
+    "weight 3, with pauses": 50,
+    "weight 4, with pauses": 50,
+    "weight 5, with pauses": 50,
+    "weight 6, with pauses": 50,
+    "weight 7, with pauses": 50,
+    "weight 8, with pauses": 50,
+    "weight 9, with pauses": 50,
+    "weight 10, with pauses": 50,
+    "weight 11, with pauses": 50,
+    "weight 12, with pauses": 50,
+    "weight 13, with pauses": 50,
+    "weight 14, with pauses": 50,
+    "weight 15, with pauses": 50,
+    "weight 16, with pauses": 50,
+    "check symbols only, with pauses": 100,
+    "first and last symbol, with pauses": 100,
+    "burst up to t, with pauses": 100,
+    "burst beyond t, with pauses": 100
+   },
+   "clocks": 694671,
+   "symbols": 637500,
+   "words": 2500,
+   "corrected": 1500,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 721
+  },
+  {
+   "decoder": "byte255",
+   "run": "framing",
+   "latency": 721,
+   "sent": 150,
+   "kinds": {
+    "whole word": 150,
+    "cut short by the next word": 25,
+    "last mark too early": 25,
+    "symbols outside a word": 25,
+    "last mark too late": 25,
+    "last mark missing": 25,
+    "reset inside a word": 25,
+    "reset while the decoder works": 25
+   },
+   "clocks": 70439,
+   "symbols": 24010,
+   "words": 109,
+   "corrected": 109,
+   "frame": 0,
+   "mark": 0,
+   "verdict": 0,
+   "data": 0,
+   "first_in": 0,
+   "first_out": 721
+  }
+ ],
+ "faults": [
+  {
+   "name": "syndrome cells not restarted",
+   "file": "rs_syndrome.sv",
+   "caught": [
+    "patterns",
+    "syndromes",
+    "small3",
+    "short10",
+    "framing"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 164700,
+     "data": 34815
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 599280,
+     "data": 60109
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 11114,
+     "data": 1347
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 164700,
+     "data": 34815
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 51380,
+     "data": 11104
+    }
+   }
+  },
+  {
+   "name": "sign of k ignored",
+   "file": "rs_solver.sv",
+   "caught": [
+    "patterns",
+    "syndromes",
+    "small3",
+    "short10",
+    "framing"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 23625,
+     "data": 3150
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 26775,
+     "data": 3346
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 244,
+     "data": 33
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 23625,
+     "data": 3150
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 2690,
+     "data": 529
+    }
+   }
+  },
+  {
+   "name": "d0 not kept",
+   "file": "rs_solver.sv",
+   "caught": [
+    "small3"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 350535,
+     "data": 48177
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    }
+   }
+  },
+  {
+   "name": "load constant left out",
+   "file": "rs_search.sv",
+   "caught": [
+    "short10"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 42730,
+     "data": 11168
+    }
+   }
+  },
+  {
+   "name": "value constant off by one",
+   "file": "rs_search.sv",
+   "caught": [
+    "alone",
+    "patterns",
+    "syndromes",
+    "small3",
+    "short10",
+    "framing"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 2
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 44310
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 44310
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 767
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 44310
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 8965
+    }
+   }
+  },
+  {
+   "name": "early tests left out",
+   "file": "rs_search.sv",
+   "caught": [],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    }
+   }
+  },
+  {
+   "name": "zeros not counted",
+   "file": "rs_search.sv",
+   "caught": [
+    "syndromes",
+    "short10"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 513000,
+     "data": 0
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 18410,
+     "data": 377
+    }
+   }
+  },
+  {
+   "name": "two words of memory",
+   "file": "rs_decoder.sv",
+   "caught": [
+    "patterns",
+    "syndromes",
+    "small3",
+    "short10",
+    "framing"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 335325
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 921356
+    },
+    "small7 framing": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 1118
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 335325
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 69992
+    }
+   }
+  },
+  {
+   "name": "length of the word not checked",
+   "file": "rs_decoder.sv",
+   "caught": [
+    "framing"
+   ],
+   "errors": {
+    "small7 alone": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 syndromes": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "small7 framing": {
+     "frame": 2956,
+     "mark": 386,
+     "verdict": 1174,
+     "data": 6925
+    },
+    "small3 patterns": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    },
+    "short10 random": {
+     "frame": 0,
+     "mark": 0,
+     "verdict": 0,
+     "data": 0
+    }
+   }
+  }
+ ],
+ "trace": [
+  "0 in 1 0 syn 0000 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "1 in 1 0 syn 0000 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "2 in 1 0 syn 0000 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "3 in 1 0 syn 0000 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "4 in 1 a syn 0000 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "5 in 1 0 syn aaaa solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "6 in 1 0 syn dfe7 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "7 in 1 0 syn 41de solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "8 in 1 0 syn c81f solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "9 in 1 0 syn 7c4d solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "10 in 1 0 syn 9a39 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "11 in 1 6 syn 8fc1 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "12 in 1 0 syn d734 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "13 in 1 0 syn 4dc8 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "14 in 1 0 syn c253 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "15 in 0 0 syn 7376 solver 0 0000000 0000000 g 0 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "16 in 0 0 syn 7376 solver 1 1007376 1007376 g 1 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "17 in 0 0 syn 7376 solver 1 6101d20 0100737 g 6 k -1 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "18 in 0 0 syn 7376 solver 1 076068c 0100737 g 6 k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "19 in 0 0 syn 7376 solver 1 0c17207 0076068 g c k -1 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "20 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 0 l 000 h 00 stage 0 0 0 0 out 0 0 0",
+  "21 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 14 l 292 h 18 stage 0 0 0 0 out 0 0 0",
+  "22 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 13 l 812 h c5 stage 1 14 0 1 out 0 0 0",
+  "23 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 12 l 622 h fd stage 1 13 0 9 out 0 0 0",
+  "24 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 11 l b42 h 88 stage 1 12 0 1 out 0 0 0",
+  "25 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 10 l a82 h a5 stage 1 11 0 0 out 0 0 0",
+  "26 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 9 l e32 h 1d stage 1 10 1 a out 0 0 0",
+  "27 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 8 l d62 h c8 stage 1 9 0 4 out 0 0 0",
+  "28 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 7 l 1c2 h f5 stage 1 8 0 f out 0 0 0",
+  "29 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 6 l 4b2 h 8d stage 1 7 0 8 out 0 0 0",
+  "30 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 5 l 352 h a8 stage 1 6 0 2 out 0 0 0",
+  "31 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 4 l ca2 h 15 stage 1 5 0 5 out 0 0 0",
+  "32 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 3 l 572 h cd stage 1 4 0 5 out 0 0 0",
+  "33 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 2 l 7e2 h f8 stage 1 3 1 6 out 0 0 0",
+  "34 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 1 l ff2 h 85 stage 1 2 0 9 out 0 0 0",
+  "35 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 1 0 l 9d2 h ad stage 1 1 0 2 out 0 0 0",
+  "36 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 292 h 18 stage 1 0 0 f out 0 0 0",
+  "37 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 812 h c5 stage 0 15 0 1 out 1 0 1",
+  "38 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 622 h fd stage 0 15 0 9 out 1 0 1",
+  "39 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l b42 h 88 stage 0 15 0 1 out 1 0 1",
+  "40 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l a82 h a5 stage 0 15 0 0 out 1 0 1",
+  "41 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l e32 h 1d stage 0 15 0 a out 1 0 1",
+  "42 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l d62 h c8 stage 0 15 0 4 out 1 0 1",
+  "43 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 1c2 h f5 stage 0 15 0 f out 1 0 1",
+  "44 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 4b2 h 8d stage 0 15 0 8 out 1 0 1",
+  "45 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 352 h a8 stage 0 15 0 2 out 1 0 1",
+  "46 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l ca2 h 15 stage 0 15 0 5 out 1 0 1",
+  "47 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 572 h cd stage 0 15 0 5 out 1 0 1",
+  "48 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 7e2 h f8 stage 0 15 0 6 out 1 0 1",
+  "49 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l ff2 h 85 stage 0 15 0 9 out 1 0 1",
+  "50 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 9d2 h ad stage 0 15 0 2 out 1 0 1",
+  "51 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 292 h 18 stage 0 15 0 f out 1 0 1",
+  "52 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 812 h c5 stage 0 15 0 1 out 0 0 1",
+  "53 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l 622 h fd stage 0 15 0 9 out 0 0 1",
+  "54 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l b42 h 88 stage 0 15 0 1 out 0 0 1",
+  "55 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l a82 h a5 stage 0 15 0 0 out 0 0 1",
+  "56 in 0 0 syn 7376 solver 0 009d2ad 0076068 g c k 0 search 0 15 l e32 h 1d stage 0 15 0 a out 0 0 1"
+ ]
+}
