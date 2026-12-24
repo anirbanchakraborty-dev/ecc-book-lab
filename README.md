@@ -363,6 +363,19 @@ python3 python/ch69_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some values are worked by hand in the chapter and are not checked. They build the generators, compare them with coefficients and test words printed in open documents, decode damaged words, move bursts over the interleaved words, and compute how often a word has more than $t$ errors when the symbol errors are independent. Python solves the key equation by Berlekamp-Massey and Octave by Euclid's algorithm. The third draws the chapter's charts.
 
+The project chapter "Project: A Reed-Solomon Decoder" puts syndrome cells, a folded key-equation solver, a Chien search and a Forney unit together in one decoder, with RS(15,11) and RS(255,239) as its two main codes. From the repository root:
+
+```bash
+python3 tb/rs/run_rs.py
+python3 formal/rs/run_formal_rs.py
+python3 synth/synth_rs.py
+python3 python/ch70_project_reed_solomon_decoder.py
+octave --no-window-system --norc --quiet octave/ch70_project_reed_solomon_decoder.m
+python3 python/ch70_charts.py --out figures
+```
+
+The first builds five decoders with Verilator, compares `out_valid` in every clock, and the other outputs while it is high, with the Python model in `tb/rs/rs_model.py`, and plants nine faults, of which one is expected to pass unseen. It takes about two minutes. The second proves the timing, the framing and the use of the memory for RS(15,11), and the linearity of the syndrome unit for both codes. The arithmetic of the solver and the search is simulated and not proved. The third maps the units to two-input gates with Yosys and compares the counts with `data/ch70/`. The fourth and the fifth print the same lines, recompute the two-error word clock by clock and read the recorded runs. Add `--record` to the first two or `--write` to the third to rewrite the records. They were measured with Verilator 5.054, SymbiYosys 0.72, Yosys 0.72, Z3 5.5.0 and Python 3.15.3.
+
 ## Layout
 
 The folders arrive as the chapters need them.
