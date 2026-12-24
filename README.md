@@ -253,6 +253,16 @@ The first writes 61 modules to a temporary folder, turns their parts into 270 ne
 
 The lab needs Yosys with its `yosys-abc` and Python 3.10 or newer with nothing outside the standard library. It was measured with Yosys 0.72 and Python 3.15.3.
 
+The chapter "BCH Codes" chooses the zeros of a cyclic code so that a wanted minimum distance is guaranteed, and compares the distance asked for with the true one at lengths from 15 to 73:
+
+```bash
+python3 python/ch59_bch_codes.py
+octave --no-window-system --norc --quiet octave/ch59_bch_codes.m
+python3 python/ch59_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number in the chapter does not come out. Most of the true distances are found by counting the words of the code or of its dual by weight. For the length-63 codes with 39, 36, 30 and 24 message bits they check one codeword whose weight equals the bound. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
