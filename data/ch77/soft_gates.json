@@ -1,0 +1,104 @@
+{
+  "tool": "Yosys 0.72+post",
+  "designs": {
+    "least_reliable P=2": {
+      "two_input": 122,
+      "and": 73,
+      "or": 42,
+      "xor": 7,
+      "not": 20,
+      "flip_flops": 17,
+      "depth": 10
+    },
+    "least_reliable P=4": {
+      "two_input": 278,
+      "and": 163,
+      "or": 100,
+      "xor": 15,
+      "not": 35,
+      "flip_flops": 35,
+      "depth": 10
+    },
+    "least_reliable P=6": {
+      "two_input": 434,
+      "and": 253,
+      "or": 158,
+      "xor": 23,
+      "not": 49,
+      "flip_flops": 53,
+      "depth": 10
+    },
+    "gray_syndrome M=4": {
+      "two_input": 71,
+      "and": 35,
+      "or": 14,
+      "xor": 22,
+      "not": 14,
+      "flip_flops": 8,
+      "depth": 7
+    },
+    "count_syndrome M=4": {
+      "two_input": 67,
+      "and": 37,
+      "or": 10,
+      "xor": 20,
+      "not": 5,
+      "flip_flops": 8,
+      "depth": 6
+    },
+    "gray_syndrome M=8": {
+      "two_input": 115,
+      "and": 55,
+      "or": 22,
+      "xor": 38,
+      "not": 22,
+      "flip_flops": 12,
+      "depth": 7
+    },
+    "count_syndrome M=8": {
+      "two_input": 111,
+      "and": 61,
+      "or": 14,
+      "xor": 36,
+      "not": 5,
+      "flip_flops": 12,
+      "depth": 6
+    },
+    "gray_syndrome M=16": {
+      "two_input": 203,
+      "and": 95,
+      "or": 38,
+      "xor": 70,
+      "not": 38,
+      "flip_flops": 20,
+      "depth": 7
+    },
+    "count_syndrome M=16": {
+      "two_input": 199,
+      "and": 109,
+      "or": 22,
+      "xor": 68,
+      "not": 5,
+      "flip_flops": 20,
+      "depth": 6
+    },
+    "saturating_combiner S=5": {
+      "two_input": 52,
+      "and": 16,
+      "or": 23,
+      "xor": 13,
+      "not": 14,
+      "flip_flops": 0,
+      "depth": 14
+    },
+    "saturating_combiner S=6": {
+      "two_input": 74,
+      "and": 25,
+      "or": 35,
+      "xor": 14,
+      "not": 20,
+      "flip_flops": 0,
+      "depth": 15
+    }
+  }
+}

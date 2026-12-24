@@ -1,0 +1,14 @@
+# Chapter 77, one simulation, seed 7701. Written by python/ch77_simulation.py --write.
+# 100000 words, 4 copies, -4 dB per copy.
+# store: bits of a received value, bits of a stored sum, step, wrong words,
+#        wrong only here, wrong only with real numbers. 0 0 0 is the real sum.
+store 0 0 0 8995 0 0
+store 4 6 0.5 9324 1080 751
+store 4 5 0.5 9333 1089 751
+store 4 4 0.5 10722 2830 1103
+store 3 5 1.0 10116 2369 1248
+store 3 4 1.0 10118 2375 1252
+# pair: received and stored bits of two receivers, wrong only in the first,
+#       wrong only in the second
+pair 4 5 4 6 10 1
+pair 3 5 4 5 2242 1459

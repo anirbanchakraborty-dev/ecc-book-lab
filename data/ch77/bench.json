@@ -1,0 +1,68 @@
+{
+  "seed": 7700,
+  "totals": {
+    "sorter_clocks": 6400,
+    "wrong_sorter": 0,
+    "pattern_clocks": 8500,
+    "wrong_gray": 0,
+    "wrong_count": 0,
+    "combiner_cases": 1024,
+    "wrong_combiner": 0
+  },
+  "faults": [
+    {
+      "fault": "a tie moves the later position in front",
+      "file": "least_reliable.sv",
+      "seen_in": "wrong_sorter",
+      "count": 4686
+    },
+    {
+      "fault": "the empty flag of a cell is ignored",
+      "file": "least_reliable.sv",
+      "seen_in": "wrong_sorter",
+      "count": 5895
+    },
+    {
+      "fault": "a new word does not empty the cells",
+      "file": "least_reliable.sv",
+      "seen_in": "wrong_sorter",
+      "count": 6298
+    },
+    {
+      "fault": "the Gray step flips the lowest 1",
+      "file": "gray_syndrome.sv",
+      "seen_in": "wrong_gray",
+      "count": 7500
+    },
+    {
+      "fault": "the Gray pattern is the plain count",
+      "file": "gray_syndrome.sv",
+      "seen_in": "wrong_gray",
+      "count": 7500
+    },
+    {
+      "fault": "the counting circuit forgets the hard decision",
+      "file": "count_syndrome.sv",
+      "seen_in": "wrong_count",
+      "count": 8500
+    },
+    {
+      "fault": "the sum wraps instead of saturating at the top",
+      "file": "saturating_combiner.sv",
+      "seen_in": "wrong_combiner",
+      "count": 28
+    },
+    {
+      "fault": "the sum wraps instead of saturating at the bottom",
+      "file": "saturating_combiner.sv",
+      "seen_in": "wrong_combiner",
+      "count": 45
+    },
+    {
+      "fault": "the first copy is added to the old content",
+      "file": "saturating_combiner.sv",
+      "seen_in": "wrong_combiner",
+      "count": 496
+    }
+  ]
+}
