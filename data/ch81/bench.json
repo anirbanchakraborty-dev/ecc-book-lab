@@ -1,0 +1,39 @@
+{
+  "seed": 8100,
+  "totals": {
+    "ticks_0": 4606,
+    "wrong_forward_0": 0,
+    "wrong_recursive_0": 0,
+    "wrong_end_0": 0,
+    "ticks_1": 6646,
+    "wrong_forward_1": 0,
+    "wrong_recursive_1": 0,
+    "wrong_end_1": 0
+  },
+  "faults": [
+    {
+      "fault": "the register shifts while valid is low",
+      "file": "conv_feedforward.sv",
+      "seen_in": "wrong_forward",
+      "count": 3720
+    },
+    {
+      "fault": "the feedback leaves out the oldest bit",
+      "file": "conv_recursive.sv",
+      "seen_in": "wrong_recursive",
+      "count": 4350
+    },
+    {
+      "fault": "the tail sends zeros",
+      "file": "conv_recursive.sv",
+      "seen_in": "wrong_recursive",
+      "count": 2797
+    },
+    {
+      "fault": "the second output taps the input, not the sum",
+      "file": "conv_recursive.sv",
+      "seen_in": "wrong_recursive",
+      "count": 4857
+    }
+  ]
+}
