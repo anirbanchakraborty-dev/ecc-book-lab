@@ -333,6 +333,16 @@ python3 python/ch66_charts.py --out figures
 
 The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They encode with one symbol per clock, with several, and from the values at the zeros of the generator, and check that the three agree on the 44 messages of length 11 over $\mathrm{GF}(16)$ with a single one bit. The gates are counted from the matrix of each constant multiplier, row by row and without sharing, for the Ethernet code RS(544,514) at 1 to 32 symbols per clock. These are counts from a model and not synthesis results. The third draws the chapter's charts.
 
+The chapter "Key-Equation Solver Architectures" runs the Berlekamp-Massey and Euclidean algorithms without divisions as rows of cells, clock by clock, and counts their multipliers, adders, registers and clocks:
+
+```bash
+python3 python/ch67_key_equation_solver_architectures.py
+octave --no-window-system --norc --quiet octave/ch67_key_equation_solver_architectures.m
+python3 python/ch67_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some intermediate values are worked by hand in the chapter and are not checked. They run the circuits on all 65,536 sets of four syndromes over $\mathrm{GF}(16)$ and compare them with the algorithm that divides. They also correct 576 patterns of at most three errors in the (15,9) code and one pattern of 15 errors in RS(544,514), and run folded arrays with fewer cells. These are counts from a model and not synthesis results. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
