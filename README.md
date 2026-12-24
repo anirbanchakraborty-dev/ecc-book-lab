@@ -283,6 +283,16 @@ python3 python/ch61_charts.py --out figures
 
 The first two print the same lines and fail if a number in the chapter does not come out. They compare the algorithm with a search over all registers for the 510 binary sequences of one to eight symbols, and they run it on all 1,024 syndromes of the binary code and on one of every 15 nonzero syndromes of the symbol code that differ by a constant factor, which settles all 65,536. They also count the multiplications and inversions. The third draws the chapter's charts.
 
+The chapter "Decoding with the Euclidean Algorithm" divides $x^{2t}$ by the syndrome polynomial, repeats the division until the degree of the remainder falls below $t$, and reads the error locator and the error evaluator from the last row, for the same two codes:
+
+```bash
+python3 python/ch62_euclidean_algorithm_decoding.py
+octave --no-window-system --norc --quiet octave/ch62_euclidean_algorithm_decoding.m
+python3 python/ch62_charts.py --out figures
+```
+
+The first two print the same lines and fail if a number they check does not come out. Some intermediate values and exercise answers are worked by hand in the chapter and are not checked. They check the invariant, the degree relation and the single stopping step on all 1,024 syndromes of the binary code and on one of every 15 nonzero syndromes of the symbol code that differ by a constant factor, which settles all 65,536. They compare each result with the Berlekamp-Massey algorithm and count the multiplications and inversions. The third draws the chapter's charts.
+
 ## Layout
 
 The folders arrive as the chapters need them.
