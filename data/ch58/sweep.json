@@ -1,0 +1,2452 @@
+{
+ "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)",
+ "flows": {
+  "written": "",
+  "area": "abc -g AND,XOR;",
+  "delay": "abc -g AND,XOR -script +strash;balance,-x;map;"
+ },
+ "seed": 58,
+ "streams": 32,
+ "clocks": 400,
+ "runs": [
+  {
+   "crc": "crc8_smbus",
+   "bits": 8,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 21,
+      "levels": 3
+     },
+     "written": {
+      "gates": 21,
+      "nots": 0,
+      "levels": 3
+     },
+     "area": {
+      "gates": 21,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 21,
+      "nots": 0,
+      "levels": 3
+     }
+    }
+   },
+   "flops": 17,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 16,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 44,
+      "levels": 5
+     },
+     "written": {
+      "gates": 44,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 44,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 45,
+      "nots": 5,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 27,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 32,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 79,
+      "levels": 6
+     },
+     "written": {
+      "gates": 79,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 79,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 79,
+      "nots": 9,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 38,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 64,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 154,
+      "levels": 7
+     },
+     "written": {
+      "gates": 154,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 154,
+      "nots": 6,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 154,
+      "nots": 14,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 50,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 128,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 297,
+      "levels": 8
+     },
+     "written": {
+      "gates": 297,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 298,
+      "nots": 8,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 298,
+      "nots": 18,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 63,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 256,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 425,
+      "levels": 9
+     },
+     "written": {
+      "gates": 425,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 426,
+      "nots": 10,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 428,
+      "nots": 21,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 77,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 512,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 682,
+      "levels": 10
+     },
+     "written": {
+      "gates": 682,
+      "nots": 0,
+      "levels": 10
+     },
+     "area": {
+      "gates": 682,
+      "nots": 11,
+      "levels": 10
+     },
+     "delay": {
+      "gates": 684,
+      "nots": 21,
+      "levels": 10
+     }
+    },
+    "trim8": {
+     "generator": {
+      "gates": 15,
+      "levels": 3
+     },
+     "written": {
+      "gates": 15,
+      "nots": 0,
+      "levels": 3
+     },
+     "area": {
+      "gates": 15,
+      "nots": 0,
+      "levels": 3
+     },
+     "delay": {
+      "gates": 15,
+      "nots": 0,
+      "levels": 3
+     }
+    },
+    "trim16": {
+     "generator": {
+      "gates": 18,
+      "levels": 4
+     },
+     "written": {
+      "gates": 18,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 18,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 18,
+      "nots": 3,
+      "levels": 4
+     }
+    },
+    "trim32": {
+     "generator": {
+      "gates": 20,
+      "levels": 3
+     },
+     "written": {
+      "gates": 20,
+      "nots": 0,
+      "levels": 3
+     },
+     "area": {
+      "gates": 20,
+      "nots": 0,
+      "levels": 3
+     },
+     "delay": {
+      "gates": 20,
+      "nots": 3,
+      "levels": 3
+     }
+    },
+    "trim64": {
+     "generator": {
+      "gates": 13,
+      "levels": 3
+     },
+     "written": {
+      "gates": 13,
+      "nots": 0,
+      "levels": 3
+     },
+     "area": {
+      "gates": 13,
+      "nots": 0,
+      "levels": 3
+     },
+     "delay": {
+      "gates": 13,
+      "nots": 0,
+      "levels": 3
+     }
+    },
+    "trim128": {
+     "generator": {
+      "gates": 2,
+      "levels": 1
+     },
+     "written": {
+      "gates": 2,
+      "nots": 0,
+      "levels": 1
+     },
+     "area": {
+      "gates": 2,
+      "nots": 0,
+      "levels": 1
+     },
+     "delay": {
+      "gates": 2,
+      "nots": 0,
+      "levels": 1
+     }
+    },
+    "trim256": {
+     "generator": {
+      "gates": 3,
+      "levels": 2
+     },
+     "written": {
+      "gates": 3,
+      "nots": 0,
+      "levels": 2
+     },
+     "area": {
+      "gates": 3,
+      "nots": 0,
+      "levels": 2
+     },
+     "delay": {
+      "gates": 3,
+      "nots": 0,
+      "levels": 2
+     }
+    }
+   },
+   "flops": 92,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 8,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 26,
+      "levels": 3
+     },
+     "written": {
+      "gates": 25,
+      "nots": 0,
+      "levels": 3
+     },
+     "area": {
+      "gates": 21,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 24,
+      "nots": 0,
+      "levels": 3
+     }
+    }
+   },
+   "flops": 17,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 16,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 58,
+      "levels": 4
+     },
+     "written": {
+      "gates": 54,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 49,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 52,
+      "nots": 3,
+      "levels": 4
+     }
+    }
+   },
+   "flops": 27,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 32,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 118,
+      "levels": 5
+     },
+     "written": {
+      "gates": 110,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 106,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 104,
+      "nots": 0,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 38,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 64,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 250,
+      "levels": 6
+     },
+     "written": {
+      "gates": 233,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 220,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 220,
+      "nots": 2,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 50,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 128,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 508,
+      "levels": 7
+     },
+     "written": {
+      "gates": 449,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 427,
+      "nots": 0,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 428,
+      "nots": 2,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 63,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 256,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1016,
+      "levels": 8
+     },
+     "written": {
+      "gates": 906,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 873,
+      "nots": 0,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 878,
+      "nots": 0,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 77,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc8_smbus",
+   "bits": 512,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 2032,
+      "levels": 9
+     },
+     "written": {
+      "gates": 1812,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 1743,
+      "nots": 0,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 1740,
+      "nots": 3,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 92,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 8,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 43,
+      "levels": 5
+     },
+     "written": {
+      "gates": 43,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 43,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 45,
+      "nots": 4,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 33,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 16,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 82,
+      "levels": 6
+     },
+     "written": {
+      "gates": 82,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 82,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 89,
+      "nots": 9,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 51,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 32,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 142,
+      "levels": 7
+     },
+     "written": {
+      "gates": 142,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 143,
+      "nots": 6,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 143,
+      "nots": 11,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 70,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 64,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 238,
+      "levels": 8
+     },
+     "written": {
+      "gates": 238,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 240,
+      "nots": 14,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 240,
+      "nots": 22,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 90,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 128,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 444,
+      "levels": 9
+     },
+     "written": {
+      "gates": 444,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 446,
+      "nots": 21,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 446,
+      "nots": 51,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 111,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 256,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 822,
+      "levels": 10
+     },
+     "written": {
+      "gates": 822,
+      "nots": 0,
+      "levels": 10
+     },
+     "area": {
+      "gates": 824,
+      "nots": 40,
+      "levels": 10
+     },
+     "delay": {
+      "gates": 839,
+      "nots": 84,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 133,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 512,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1514,
+      "levels": 12
+     },
+     "written": {
+      "gates": 1514,
+      "nots": 0,
+      "levels": 12
+     },
+     "area": {
+      "gates": 1524,
+      "nots": 66,
+      "levels": 11
+     },
+     "delay": {
+      "gates": 1520,
+      "nots": 139,
+      "levels": 11
+     }
+    },
+    "trim8": {
+     "generator": {
+      "gates": 35,
+      "levels": 5
+     },
+     "written": {
+      "gates": 35,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 34,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 35,
+      "nots": 8,
+      "levels": 5
+     }
+    },
+    "trim16": {
+     "generator": {
+      "gates": 62,
+      "levels": 5
+     },
+     "written": {
+      "gates": 62,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 62,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 65,
+      "nots": 9,
+      "levels": 5
+     }
+    },
+    "trim32": {
+     "generator": {
+      "gates": 57,
+      "levels": 5
+     },
+     "written": {
+      "gates": 57,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 57,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 59,
+      "nots": 7,
+      "levels": 5
+     }
+    },
+    "trim64": {
+     "generator": {
+      "gates": 56,
+      "levels": 5
+     },
+     "written": {
+      "gates": 56,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 56,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 56,
+      "nots": 7,
+      "levels": 5
+     }
+    },
+    "trim128": {
+     "generator": {
+      "gates": 60,
+      "levels": 4
+     },
+     "written": {
+      "gates": 60,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 60,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 61,
+      "nots": 9,
+      "levels": 4
+     }
+    },
+    "trim256": {
+     "generator": {
+      "gates": 59,
+      "levels": 4
+     },
+     "written": {
+      "gates": 59,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 58,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 63,
+      "nots": 6,
+      "levels": 4
+     }
+    }
+   },
+   "flops": 156,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 8,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 69,
+      "levels": 4
+     },
+     "written": {
+      "gates": 56,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 49,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 56,
+      "nots": 2,
+      "levels": 4
+     }
+    }
+   },
+   "flops": 33,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 16,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 141,
+      "levels": 5
+     },
+     "written": {
+      "gates": 105,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 103,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 105,
+      "nots": 0,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 51,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 32,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 265,
+      "levels": 5
+     },
+     "written": {
+      "gates": 201,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 196,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 199,
+      "nots": 4,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 70,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 64,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 535,
+      "levels": 6
+     },
+     "written": {
+      "gates": 415,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 403,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 408,
+      "nots": 5,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 90,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 128,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1032,
+      "levels": 7
+     },
+     "written": {
+      "gates": 810,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 796,
+      "nots": 0,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 787,
+      "nots": 15,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 111,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 256,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 2121,
+      "levels": 8
+     },
+     "written": {
+      "gates": 1647,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 1590,
+      "nots": 0,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 1620,
+      "nots": 9,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 133,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc16_t10dif",
+   "bits": 512,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 4164,
+      "levels": 9
+     },
+     "written": {
+      "gates": 3269,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 3170,
+      "nots": 0,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 3186,
+      "nots": 9,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 156,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc32",
+   "bits": 8,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 71,
+      "levels": 5
+     },
+     "written": {
+      "gates": 71,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 71,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 72,
+      "nots": 4,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 65,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 16,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 125,
+      "levels": 6
+     },
+     "written": {
+      "gates": 125,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 125,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 126,
+      "nots": 18,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 99,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 32,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 254,
+      "levels": 6
+     },
+     "written": {
+      "gates": 254,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 256,
+      "nots": 3,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 276,
+      "nots": 18,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 134,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 64,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 452,
+      "levels": 7
+     },
+     "written": {
+      "gates": 452,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 458,
+      "nots": 18,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 474,
+      "nots": 33,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 170,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc32",
+   "bits": 128,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 839,
+      "levels": 9
+     },
+     "written": {
+      "gates": 839,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 844,
+      "nots": 33,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 864,
+      "nots": 76,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 207,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc32",
+   "bits": 256,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1555,
+      "levels": 9
+     },
+     "written": {
+      "gates": 1555,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 1569,
+      "nots": 65,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 1610,
+      "nots": 136,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 245,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc32",
+   "bits": 512,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 2895,
+      "levels": 10
+     },
+     "written": {
+      "gates": 2895,
+      "nots": 0,
+      "levels": 10
+     },
+     "area": {
+      "gates": 2918,
+      "nots": 124,
+      "levels": 10
+     },
+     "delay": {
+      "gates": 2968,
+      "nots": 235,
+      "levels": 10
+     }
+    },
+    "trim8": {
+     "generator": {
+      "gates": 61,
+      "levels": 5
+     },
+     "written": {
+      "gates": 61,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 61,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 61,
+      "nots": 13,
+      "levels": 5
+     }
+    },
+    "trim16": {
+     "generator": {
+      "gates": 121,
+      "levels": 5
+     },
+     "written": {
+      "gates": 121,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 121,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 121,
+      "nots": 19,
+      "levels": 5
+     }
+    },
+    "trim32": {
+     "generator": {
+      "gates": 210,
+      "levels": 6
+     },
+     "written": {
+      "gates": 210,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 212,
+      "nots": 7,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 211,
+      "nots": 23,
+      "levels": 6
+     }
+    },
+    "trim64": {
+     "generator": {
+      "gates": 224,
+      "levels": 6
+     },
+     "written": {
+      "gates": 224,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 229,
+      "nots": 7,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 229,
+      "nots": 25,
+      "levels": 6
+     }
+    },
+    "trim128": {
+     "generator": {
+      "gates": 218,
+      "levels": 6
+     },
+     "written": {
+      "gates": 218,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 220,
+      "nots": 5,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 219,
+      "nots": 15,
+      "levels": 6
+     }
+    },
+    "trim256": {
+     "generator": {
+      "gates": 214,
+      "levels": 6
+     },
+     "written": {
+      "gates": 214,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 214,
+      "nots": 5,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 221,
+      "nots": 17,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 284,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc32",
+   "bits": 8,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 114,
+      "levels": 4
+     },
+     "written": {
+      "gates": 91,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 84,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 93,
+      "nots": 3,
+      "levels": 4
+     }
+    }
+   },
+   "flops": 65,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 16,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 215,
+      "levels": 5
+     },
+     "written": {
+      "gates": 162,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 150,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 164,
+      "nots": 4,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 99,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 32,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 452,
+      "levels": 6
+     },
+     "written": {
+      "gates": 332,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 322,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 326,
+      "nots": 2,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 134,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 64,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 937,
+      "levels": 6
+     },
+     "written": {
+      "gates": 684,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 669,
+      "nots": 3,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 674,
+      "nots": 8,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 170,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc32",
+   "bits": 128,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1995,
+      "levels": 7
+     },
+     "written": {
+      "gates": 1401,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 1369,
+      "nots": 0,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 1391,
+      "nots": 20,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 207,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc32",
+   "bits": 256,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 3976,
+      "levels": 8
+     },
+     "written": {
+      "gates": 2790,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 2724,
+      "nots": 0,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 2747,
+      "nots": 16,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 245,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc32",
+   "bits": 512,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 7989,
+      "levels": 9
+     },
+     "written": {
+      "gates": 5556,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 5444,
+      "nots": 3,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 5459,
+      "nots": 16,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 284,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc32c",
+   "bits": 8,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 81,
+      "levels": 5
+     },
+     "written": {
+      "gates": 81,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 81,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 88,
+      "nots": 10,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 65,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 16,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 145,
+      "levels": 6
+     },
+     "written": {
+      "gates": 145,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 145,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 152,
+      "nots": 17,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 99,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 32,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 252,
+      "levels": 7
+     },
+     "written": {
+      "gates": 252,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 255,
+      "nots": 9,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 257,
+      "nots": 20,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 134,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 64,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 454,
+      "levels": 7
+     },
+     "written": {
+      "gates": 454,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 458,
+      "nots": 22,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 482,
+      "nots": 37,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 170,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc32c",
+   "bits": 128,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 845,
+      "levels": 9
+     },
+     "written": {
+      "gates": 845,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 851,
+      "nots": 33,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 875,
+      "nots": 70,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 207,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc32c",
+   "bits": 256,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1556,
+      "levels": 10
+     },
+     "written": {
+      "gates": 1556,
+      "nots": 0,
+      "levels": 10
+     },
+     "area": {
+      "gates": 1572,
+      "nots": 51,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 1608,
+      "nots": 122,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 245,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc32c",
+   "bits": 512,
+   "form": "shared",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 2882,
+      "levels": 11
+     },
+     "written": {
+      "gates": 2882,
+      "nots": 0,
+      "levels": 11
+     },
+     "area": {
+      "gates": 2896,
+      "nots": 113,
+      "levels": 11
+     },
+     "delay": {
+      "gates": 2962,
+      "nots": 226,
+      "levels": 10
+     }
+    },
+    "trim8": {
+     "generator": {
+      "gates": 74,
+      "levels": 4
+     },
+     "written": {
+      "gates": 74,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 74,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 75,
+      "nots": 11,
+      "levels": 4
+     }
+    },
+    "trim16": {
+     "generator": {
+      "gates": 137,
+      "levels": 5
+     },
+     "written": {
+      "gates": 137,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 137,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 142,
+      "nots": 12,
+      "levels": 5
+     }
+    },
+    "trim32": {
+     "generator": {
+      "gates": 228,
+      "levels": 6
+     },
+     "written": {
+      "gates": 228,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 231,
+      "nots": 10,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 236,
+      "nots": 23,
+      "levels": 6
+     }
+    },
+    "trim64": {
+     "generator": {
+      "gates": 229,
+      "levels": 6
+     },
+     "written": {
+      "gates": 229,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 230,
+      "nots": 4,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 232,
+      "nots": 21,
+      "levels": 6
+     }
+    },
+    "trim128": {
+     "generator": {
+      "gates": 219,
+      "levels": 7
+     },
+     "written": {
+      "gates": 219,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 219,
+      "nots": 10,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 223,
+      "nots": 24,
+      "levels": 6
+     }
+    },
+    "trim256": {
+     "generator": {
+      "gates": 214,
+      "levels": 5
+     },
+     "written": {
+      "gates": 214,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 215,
+      "nots": 3,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 223,
+      "nots": 18,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 284,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc32c",
+   "bits": 8,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 138,
+      "levels": 4
+     },
+     "written": {
+      "gates": 105,
+      "nots": 0,
+      "levels": 4
+     },
+     "area": {
+      "gates": 100,
+      "nots": 0,
+      "levels": 4
+     },
+     "delay": {
+      "gates": 106,
+      "nots": 7,
+      "levels": 4
+     }
+    }
+   },
+   "flops": 65,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 16,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 272,
+      "levels": 5
+     },
+     "written": {
+      "gates": 191,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 185,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 199,
+      "nots": 10,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 99,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 32,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 534,
+      "levels": 6
+     },
+     "written": {
+      "gates": 359,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 351,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 371,
+      "nots": 12,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 134,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32c",
+   "bits": 64,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 1018,
+      "levels": 6
+     },
+     "written": {
+      "gates": 713,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 688,
+      "nots": 0,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 705,
+      "nots": 2,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 170,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc32c",
+   "bits": 128,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 2030,
+      "levels": 7
+     },
+     "written": {
+      "gates": 1434,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 1389,
+      "nots": 0,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 1410,
+      "nots": 17,
+      "levels": 7
+     }
+    }
+   },
+   "flops": 207,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc32c",
+   "bits": 256,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 4156,
+      "levels": 8
+     },
+     "written": {
+      "gates": 2873,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 2814,
+      "nots": 0,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 2849,
+      "nots": 19,
+      "levels": 8
+     }
+    }
+   },
+   "flops": 245,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc32c",
+   "bits": 512,
+   "form": "rows",
+   "parts": {
+    "step": {
+     "generator": {
+      "gates": 8226,
+      "levels": 9
+     },
+     "written": {
+      "gates": 5733,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 5602,
+      "nots": 0,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 5627,
+      "nots": 10,
+      "levels": 9
+     }
+    }
+   },
+   "flops": 284,
+   "crcs_compared": 3369
+  },
+  {
+   "crc": "crc32",
+   "bits": 32,
+   "form": "ahead",
+   "parts": {
+    "data": {
+     "generator": {
+      "gates": 222,
+      "levels": 5
+     },
+     "written": {
+      "gates": 222,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 222,
+      "nots": 0,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 228,
+      "nots": 17,
+      "levels": 5
+     }
+    },
+    "loop": {
+     "generator": {
+      "gates": 254,
+      "levels": 5
+     },
+     "written": {
+      "gates": 254,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 254,
+      "nots": 4,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 257,
+      "nots": 20,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 170,
+   "crcs_compared": 3215
+  },
+  {
+   "crc": "crc32",
+   "bits": 64,
+   "form": "ahead",
+   "parts": {
+    "data": {
+     "generator": {
+      "gates": 420,
+      "levels": 7
+     },
+     "written": {
+      "gates": 420,
+      "nots": 0,
+      "levels": 7
+     },
+     "area": {
+      "gates": 423,
+      "nots": 15,
+      "levels": 7
+     },
+     "delay": {
+      "gates": 426,
+      "nots": 38,
+      "levels": 7
+     }
+    },
+    "loop": {
+     "generator": {
+      "gates": 249,
+      "levels": 5
+     },
+     "written": {
+      "gates": 249,
+      "nots": 0,
+      "levels": 5
+     },
+     "area": {
+      "gates": 250,
+      "nots": 6,
+      "levels": 5
+     },
+     "delay": {
+      "gates": 255,
+      "nots": 17,
+      "levels": 5
+     }
+    }
+   },
+   "flops": 207,
+   "crcs_compared": 3304
+  },
+  {
+   "crc": "crc32",
+   "bits": 128,
+   "form": "ahead",
+   "parts": {
+    "data": {
+     "generator": {
+      "gates": 807,
+      "levels": 8
+     },
+     "written": {
+      "gates": 807,
+      "nots": 0,
+      "levels": 8
+     },
+     "area": {
+      "gates": 812,
+      "nots": 27,
+      "levels": 8
+     },
+     "delay": {
+      "gates": 826,
+      "nots": 69,
+      "levels": 8
+     }
+    },
+    "loop": {
+     "generator": {
+      "gates": 260,
+      "levels": 6
+     },
+     "written": {
+      "gates": 260,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 261,
+      "nots": 4,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 263,
+      "nots": 16,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 245,
+   "crcs_compared": 3241
+  },
+  {
+   "crc": "crc32",
+   "bits": 256,
+   "form": "ahead",
+   "parts": {
+    "data": {
+     "generator": {
+      "gates": 1523,
+      "levels": 9
+     },
+     "written": {
+      "gates": 1523,
+      "nots": 0,
+      "levels": 9
+     },
+     "area": {
+      "gates": 1529,
+      "nots": 60,
+      "levels": 9
+     },
+     "delay": {
+      "gates": 1557,
+      "nots": 129,
+      "levels": 9
+     }
+    },
+    "loop": {
+     "generator": {
+      "gates": 243,
+      "levels": 6
+     },
+     "written": {
+      "gates": 243,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 242,
+      "nots": 3,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 249,
+      "nots": 20,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 284,
+   "crcs_compared": 3306
+  },
+  {
+   "crc": "crc32",
+   "bits": 512,
+   "form": "ahead",
+   "parts": {
+    "data": {
+     "generator": {
+      "gates": 2863,
+      "levels": 10
+     },
+     "written": {
+      "gates": 2863,
+      "nots": 0,
+      "levels": 10
+     },
+     "area": {
+      "gates": 2884,
+      "nots": 121,
+      "levels": 10
+     },
+     "delay": {
+      "gates": 2920,
+      "nots": 253,
+      "levels": 10
+     }
+    },
+    "loop": {
+     "generator": {
+      "gates": 255,
+      "levels": 6
+     },
+     "written": {
+      "gates": 255,
+      "nots": 0,
+      "levels": 6
+     },
+     "area": {
+      "gates": 255,
+      "nots": 3,
+      "levels": 6
+     },
+     "delay": {
+      "gates": 257,
+      "nots": 22,
+      "levels": 6
+     }
+    }
+   },
+   "flops": 324,
+   "crcs_compared": 3369
+  }
+ ]
+}
