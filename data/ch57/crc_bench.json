@@ -1,0 +1,191 @@
+{
+ "verilator": "Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261101",
+ "self_checks": [
+  {
+   "fault": "none",
+   "units": true,
+   "published": true,
+   "messages": true,
+   "check_value": "CBF43926"
+  },
+  {
+   "fault": "term",
+   "units": false,
+   "published": true,
+   "messages": false,
+   "check_value": "CBF43926"
+  },
+  {
+   "fault": "lane",
+   "units": false,
+   "published": false,
+   "messages": false,
+   "check_value": "1898913F"
+  },
+  {
+   "fault": "trim",
+   "units": false,
+   "published": false,
+   "messages": false,
+   "check_value": "00C49E49"
+  },
+  {
+   "fault": "mask",
+   "units": true,
+   "published": true,
+   "messages": false,
+   "check_value": "CBF43926"
+  },
+  {
+   "fault": "poly",
+   "units": false,
+   "published": false,
+   "messages": false,
+   "check_value": "E3069283"
+  },
+  {
+   "fault": "typed",
+   "units": true,
+   "published": false,
+   "messages": false,
+   "check_value": "E3069283"
+  }
+ ],
+ "runs": {
+  "crc5_token_d4": {
+   "messages": 4368,
+   "published": 0,
+   "beats": 12816,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 12822,
+   "clocks_with_pauses": 25760
+  },
+  "crc5_usb_d11": {
+   "messages": 2048,
+   "published": 3,
+   "beats": 2048,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 2054,
+   "clocks_with_pauses": 4109
+  },
+  "crc8_smbus_d16": {
+   "messages": 1781,
+   "published": 1,
+   "beats": 58667,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 58674,
+   "clocks_with_pauses": 117691
+  },
+  "crc8_smbus_d32": {
+   "messages": 1781,
+   "published": 1,
+   "beats": 29747,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 29755,
+   "clocks_with_pauses": 59460
+  },
+  "crc16_t10dif_d32": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 29831,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 29839,
+   "clocks_with_pauses": 59617
+  },
+  "crc32_d8": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 116209,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 116215,
+   "clocks_with_pauses": 233147
+  },
+  "crc32_d64": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  },
+  "crc32_d64_rows": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15376,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 15385,
+   "clocks_with_pauses": 30881
+  },
+  "crc32_d64_ahead": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15258,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 15268,
+   "clocks_with_pauses": 30661
+  },
+  "crc32c_d64": {
+   "messages": 1787,
+   "published": 7,
+   "beats": 17014,
+   "mismatches": 0,
+   "predicted": 0,
+   "clocks": 17023,
+   "clocks_with_pauses": 34154
+  },
+  "fault_term": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 1594,
+   "predicted": 1594,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  },
+  "fault_lane": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 1781,
+   "predicted": 1781,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  },
+  "fault_trim": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 893,
+   "predicted": 893,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  },
+  "fault_mask": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 1560,
+   "predicted": 1560,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  },
+  "fault_poly": {
+   "messages": 1782,
+   "published": 2,
+   "beats": 15149,
+   "mismatches": 1782,
+   "predicted": 1782,
+   "clocks": 15158,
+   "clocks_with_pauses": 30439
+  }
+ }
+}

@@ -1,0 +1,944 @@
+{
+ "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)",
+ "flows": {
+  "written": "",
+  "area": "abc -g AND,XOR;",
+  "delay": "abc -g AND,XOR -script +strash;balance,-x;map;"
+ },
+ "runs": [
+  {
+   "design": "crc5_token_d4",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 8
+   },
+   "gates": 8,
+   "levels": 3
+  },
+  {
+   "design": "crc5_token_d4",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "XOR": 8
+   },
+   "gates": 8,
+   "levels": 3
+  },
+  {
+   "design": "crc5_token_d4",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "XOR": 8
+   },
+   "gates": 8,
+   "levels": 3
+  },
+  {
+   "design": "crc5_token_d4",
+   "part": "module",
+   "flow": "written",
+   "flops": 11
+  },
+  {
+   "design": "crc5_usb_d11",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 23
+   },
+   "gates": 23,
+   "levels": 5
+  },
+  {
+   "design": "crc5_usb_d11",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "XOR": 23
+   },
+   "gates": 23,
+   "levels": 5
+  },
+  {
+   "design": "crc5_usb_d11",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 3,
+    "XOR": 23
+   },
+   "gates": 23,
+   "levels": 5
+  },
+  {
+   "design": "crc5_usb_d11",
+   "part": "module",
+   "flow": "written",
+   "flops": 11
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 44
+   },
+   "gates": 44,
+   "levels": 5
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "XOR": 44
+   },
+   "gates": 44,
+   "levels": 5
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 5,
+    "XOR": 45
+   },
+   "gates": 45,
+   "levels": 5
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d16",
+   "part": "module",
+   "flow": "written",
+   "flops": 27
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 79
+   },
+   "gates": 79,
+   "levels": 6
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "XOR": 79
+   },
+   "gates": 79,
+   "levels": 6
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 9,
+    "XOR": 79
+   },
+   "gates": 79,
+   "levels": 6
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "XOR": 15
+   },
+   "gates": 15,
+   "levels": 3
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 18
+   },
+   "gates": 18,
+   "levels": 4
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 18
+   },
+   "gates": 18,
+   "levels": 4
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 3,
+    "XOR": 18
+   },
+   "gates": 18,
+   "levels": 4
+  },
+  {
+   "design": "crc8_smbus_d32",
+   "part": "module",
+   "flow": "written",
+   "flops": 38
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 142
+   },
+   "gates": 142,
+   "levels": 7
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "NOT": 6,
+    "XOR": 143
+   },
+   "gates": 143,
+   "levels": 7
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 11,
+    "XOR": 143
+   },
+   "gates": 143,
+   "levels": 7
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 35
+   },
+   "gates": 35,
+   "levels": 5
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 34
+   },
+   "gates": 34,
+   "levels": 4
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "NOT": 8,
+    "XOR": 35
+   },
+   "gates": 35,
+   "levels": 5
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 62
+   },
+   "gates": 62,
+   "levels": 5
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 62
+   },
+   "gates": 62,
+   "levels": 5
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 9,
+    "XOR": 65
+   },
+   "gates": 65,
+   "levels": 5
+  },
+  {
+   "design": "crc16_t10dif_d32",
+   "part": "module",
+   "flow": "written",
+   "flops": 70
+  },
+  {
+   "design": "crc32_d8",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 71
+   },
+   "gates": 71,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d8",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "XOR": 71
+   },
+   "gates": 71,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d8",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 4,
+    "XOR": 72
+   },
+   "gates": 72,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d8",
+   "part": "module",
+   "flow": "written",
+   "flops": 65
+  },
+  {
+   "design": "crc32_d64",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 452
+   },
+   "gates": 452,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "NOT": 18,
+    "XOR": 458
+   },
+   "gates": 458,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 33,
+    "XOR": 474
+   },
+   "gates": 474,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "NOT": 13,
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 19,
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim32",
+   "flow": "written",
+   "cells": {
+    "XOR": 210
+   },
+   "gates": 210,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim32",
+   "flow": "area",
+   "cells": {
+    "NOT": 7,
+    "XOR": 212
+   },
+   "gates": 212,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64",
+   "part": "trim32",
+   "flow": "delay",
+   "cells": {
+    "NOT": 23,
+    "XOR": 211
+   },
+   "gates": 211,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64",
+   "part": "module",
+   "flow": "written",
+   "flops": 170
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 684
+   },
+   "gates": 684,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "NOT": 3,
+    "XOR": 669
+   },
+   "gates": 669,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 8,
+    "XOR": 674
+   },
+   "gates": 674,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 83
+   },
+   "gates": 83,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 75
+   },
+   "gates": 75,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "NOT": 7,
+    "XOR": 82
+   },
+   "gates": 82,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 159
+   },
+   "gates": 159,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 156
+   },
+   "gates": 156,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 10,
+    "XOR": 161
+   },
+   "gates": 161,
+   "levels": 4
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim32",
+   "flow": "written",
+   "cells": {
+    "XOR": 306
+   },
+   "gates": 306,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim32",
+   "flow": "area",
+   "cells": {
+    "XOR": 297
+   },
+   "gates": 297,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "trim32",
+   "flow": "delay",
+   "cells": {
+    "NOT": 7,
+    "XOR": 302
+   },
+   "gates": 302,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_rows",
+   "part": "module",
+   "flow": "written",
+   "flops": 170
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "data",
+   "flow": "written",
+   "cells": {
+    "XOR": 420
+   },
+   "gates": 420,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "data",
+   "flow": "area",
+   "cells": {
+    "NOT": 15,
+    "XOR": 423
+   },
+   "gates": 423,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "data",
+   "flow": "delay",
+   "cells": {
+    "NOT": 38,
+    "XOR": 426
+   },
+   "gates": 426,
+   "levels": 7
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "loop",
+   "flow": "written",
+   "cells": {
+    "XOR": 249
+   },
+   "gates": 249,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "loop",
+   "flow": "area",
+   "cells": {
+    "NOT": 6,
+    "XOR": 250
+   },
+   "gates": 250,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "loop",
+   "flow": "delay",
+   "cells": {
+    "NOT": 17,
+    "XOR": 255
+   },
+   "gates": 255,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "NOT": 13,
+    "XOR": 61
+   },
+   "gates": 61,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 19,
+    "XOR": 121
+   },
+   "gates": 121,
+   "levels": 5
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim32",
+   "flow": "written",
+   "cells": {
+    "XOR": 210
+   },
+   "gates": 210,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim32",
+   "flow": "area",
+   "cells": {
+    "NOT": 7,
+    "XOR": 212
+   },
+   "gates": 212,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "trim32",
+   "flow": "delay",
+   "cells": {
+    "NOT": 23,
+    "XOR": 211
+   },
+   "gates": 211,
+   "levels": 6
+  },
+  {
+   "design": "crc32_d64_ahead",
+   "part": "module",
+   "flow": "written",
+   "flops": 207
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "step",
+   "flow": "written",
+   "cells": {
+    "XOR": 454
+   },
+   "gates": 454,
+   "levels": 7
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "step",
+   "flow": "area",
+   "cells": {
+    "NOT": 22,
+    "XOR": 458
+   },
+   "gates": 458,
+   "levels": 7
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "step",
+   "flow": "delay",
+   "cells": {
+    "NOT": 37,
+    "XOR": 482
+   },
+   "gates": 482,
+   "levels": 7
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim8",
+   "flow": "written",
+   "cells": {
+    "XOR": 74
+   },
+   "gates": 74,
+   "levels": 4
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim8",
+   "flow": "area",
+   "cells": {
+    "XOR": 74
+   },
+   "gates": 74,
+   "levels": 4
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim8",
+   "flow": "delay",
+   "cells": {
+    "NOT": 11,
+    "XOR": 75
+   },
+   "gates": 75,
+   "levels": 4
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim16",
+   "flow": "written",
+   "cells": {
+    "XOR": 137
+   },
+   "gates": 137,
+   "levels": 5
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim16",
+   "flow": "area",
+   "cells": {
+    "XOR": 137
+   },
+   "gates": 137,
+   "levels": 5
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim16",
+   "flow": "delay",
+   "cells": {
+    "NOT": 12,
+    "XOR": 142
+   },
+   "gates": 142,
+   "levels": 5
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim32",
+   "flow": "written",
+   "cells": {
+    "XOR": 228
+   },
+   "gates": 228,
+   "levels": 6
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim32",
+   "flow": "area",
+   "cells": {
+    "NOT": 10,
+    "XOR": 231
+   },
+   "gates": 231,
+   "levels": 6
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "trim32",
+   "flow": "delay",
+   "cells": {
+    "NOT": 23,
+    "XOR": 236
+   },
+   "gates": 236,
+   "levels": 6
+  },
+  {
+   "design": "crc32c_d64",
+   "part": "module",
+   "flow": "written",
+   "flops": 170
+  }
+ ]
+}

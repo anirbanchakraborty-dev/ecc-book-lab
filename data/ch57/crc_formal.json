@@ -1,0 +1,344 @@
+{
+ "yosys": "Yosys 0.72+post (git sha1 ce77108c5df1b0fb4cbe2edbc2953d702f792bff, Release, AppleClang clang++ 21.0.0.21000401)",
+ "sby": "SBY v0.72",
+ "z3": "Z3 version 5.5.0 - 64 bit",
+ "limit_seconds": 120.0,
+ "tasks": {
+  "step_crc5_token_d4": {
+   "design": "crc5_token_d4",
+   "check": "step",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "step_crc5_usb_d11": {
+   "design": "crc5_usb_d11",
+   "check": "step",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "step_crc8_smbus_d16": {
+   "design": "crc8_smbus_d16",
+   "check": "step",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "step_crc32_d8": {
+   "design": "crc32_d8",
+   "check": "step",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "step_crc8_smbus_d32": {
+   "design": "crc8_smbus_d32",
+   "check": "step",
+   "fault": "none",
+   "verdict": "TIMEOUT",
+   "seconds": 120.0,
+   "expected": "PASS|TIMEOUT"
+  },
+  "step_crc16_t10dif_d32": {
+   "design": "crc16_t10dif_d32",
+   "check": "step",
+   "fault": "none",
+   "verdict": "TIMEOUT",
+   "seconds": 120.0,
+   "expected": "PASS|TIMEOUT"
+  },
+  "step_crc32_d64": {
+   "design": "crc32_d64",
+   "check": "step",
+   "fault": "none",
+   "verdict": "TIMEOUT",
+   "seconds": 120.0,
+   "expected": "PASS|TIMEOUT"
+  },
+  "units_crc5_token_d4": {
+   "design": "crc5_token_d4",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.4,
+   "expected": "PASS"
+  },
+  "units_crc5_usb_d11": {
+   "design": "crc5_usb_d11",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.4,
+   "expected": "PASS"
+  },
+  "units_crc8_smbus_d16": {
+   "design": "crc8_smbus_d16",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.5,
+   "expected": "PASS"
+  },
+  "trim8_crc8_smbus_d16": {
+   "design": "crc8_smbus_d16",
+   "check": "trim8",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.5,
+   "expected": "PASS"
+  },
+  "units_crc8_smbus_d32": {
+   "design": "crc8_smbus_d32",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.5,
+   "expected": "PASS"
+  },
+  "trim8_crc8_smbus_d32": {
+   "design": "crc8_smbus_d32",
+   "check": "trim8",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.5,
+   "expected": "PASS"
+  },
+  "trim16_crc8_smbus_d32": {
+   "design": "crc8_smbus_d32",
+   "check": "trim16",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.5,
+   "expected": "PASS"
+  },
+  "units_crc16_t10dif_d32": {
+   "design": "crc16_t10dif_d32",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "trim8_crc16_t10dif_d32": {
+   "design": "crc16_t10dif_d32",
+   "check": "trim8",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "trim16_crc16_t10dif_d32": {
+   "design": "crc16_t10dif_d32",
+   "check": "trim16",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "units_crc32_d8": {
+   "design": "crc32_d8",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "units_crc32_d64": {
+   "design": "crc32_d64",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.9,
+   "expected": "PASS"
+  },
+  "trim8_crc32_d64": {
+   "design": "crc32_d64",
+   "check": "trim8",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "trim16_crc32_d64": {
+   "design": "crc32_d64",
+   "check": "trim16",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "trim32_crc32_d64": {
+   "design": "crc32_d64",
+   "check": "trim32",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "units_crc32_d64_rows": {
+   "design": "crc32_d64_rows",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.9,
+   "expected": "PASS"
+  },
+  "units_crc32_d64_ahead": {
+   "design": "crc32_d64_ahead",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.9,
+   "expected": "PASS"
+  },
+  "units_crc32c_d64": {
+   "design": "crc32c_d64",
+   "check": "units",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 1.0,
+   "expected": "PASS"
+  },
+  "trim8_crc32c_d64": {
+   "design": "crc32c_d64",
+   "check": "trim8",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "trim16_crc32c_d64": {
+   "design": "crc32c_d64",
+   "check": "trim16",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "trim32_crc32c_d64": {
+   "design": "crc32c_d64",
+   "check": "trim32",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.8,
+   "expected": "PASS"
+  },
+  "module_crc5_token_d4": {
+   "design": "crc5_token_d4",
+   "check": "module",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "cover_crc5_token_d4": {
+   "design": "crc5_token_d4",
+   "check": "cover",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "module_crc5_usb_d11": {
+   "design": "crc5_usb_d11",
+   "check": "module",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "cover_crc5_usb_d11": {
+   "design": "crc5_usb_d11",
+   "check": "cover",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.6,
+   "expected": "PASS"
+  },
+  "module_crc8_smbus_d16": {
+   "design": "crc8_smbus_d16",
+   "check": "module",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 1.3,
+   "expected": "PASS"
+  },
+  "cover_crc8_smbus_d16": {
+   "design": "crc8_smbus_d16",
+   "check": "cover",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.7,
+   "expected": "PASS"
+  },
+  "module_crc32_d8": {
+   "design": "crc32_d8",
+   "check": "module",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 1.0,
+   "expected": "PASS"
+  },
+  "cover_crc32_d8": {
+   "design": "crc32_d8",
+   "check": "cover",
+   "fault": "none",
+   "verdict": "PASS",
+   "seconds": 0.8,
+   "expected": "PASS"
+  },
+  "fault_term": {
+   "design": "crc32_d64",
+   "check": "units",
+   "fault": "term",
+   "verdict": "FAIL",
+   "seconds": 1.3,
+   "expected": "FAIL"
+  },
+  "fault_lane": {
+   "design": "crc32_d64",
+   "check": "units",
+   "fault": "lane",
+   "verdict": "FAIL",
+   "seconds": 1.2,
+   "expected": "FAIL"
+  },
+  "fault_trim": {
+   "design": "crc32_d64",
+   "check": "trim16",
+   "fault": "trim",
+   "verdict": "FAIL",
+   "seconds": 0.9,
+   "expected": "FAIL"
+  },
+  "fault_mask": {
+   "design": "crc8_smbus_d16",
+   "check": "module",
+   "fault": "mask",
+   "verdict": "FAIL",
+   "seconds": 1.0,
+   "expected": "FAIL"
+  },
+  "fault_poly": {
+   "design": "crc32_d64",
+   "check": "units",
+   "fault": "poly",
+   "verdict": "FAIL",
+   "seconds": 1.3,
+   "expected": "FAIL"
+  },
+  "fault_poly_both": {
+   "design": "crc32_d64",
+   "check": "units_both",
+   "fault": "poly",
+   "verdict": "PASS",
+   "seconds": 1.1,
+   "expected": "PASS"
+  }
+ }
+}
