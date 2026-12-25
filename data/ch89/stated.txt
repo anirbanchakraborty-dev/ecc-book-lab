@@ -1,0 +1,167 @@
+# The numbers that the chapter "Project: A Viterbi Decoder" states, or that its scripts check behind it, one "label: value" to a line.
+# python/ch89_project_viterbi_decoder.py and its Octave twin recompute each value and stop at the first difference.
+
+# One block of the code 5/7 by hand
+levels of the twelve values: -2 -2 0 -3 2 0 -3 -1 -2 2 -2 -2
+tick 0, metrics and decisions of states 00 01 10 11: 4 - 0 - | 0 0 0 0
+tick 1, metrics and decisions of states 00 01 10 11: 7 0 4 3 | 0 0 0 0
+tick 2, metrics and decisions of states 00 01 10 11: 2 4 0 3 | 1 0 1 1
+tick 3, metrics and decisions of states 00 01 10 11: 4 3 2 1 | 1 0 0 0
+tick 4, metrics and decisions of states 00 01 10 11: 5 1 5 2 | 1 1 1 0
+tick 5, metrics and decisions of states 00 01 10 11: 1 4 5 4 | 1 1 0 1
+widest difference compared: 9
+states from the end back to the start: 00 01 11 10 01 10 00
+message with its two zeros: 101100
+states of the trace from tick 9: 00 00 00 00 00 01 11 10 01 10 00
+
+# The specification
+5/7 with 3 bits, weight of one impulse, bound and least width: 5 15 5
+171/133 with 4 bits, weight of one impulse, bound and least width: 10 70 8
+largest differences that 7 and 8 bits hold: 63 127
+survivor memory bits: 12288
+marks memory bits: 512
+all memory bits: 12800
+shortest and longest walk back in ticks: 64 127
+latency in clocks: 259
+padding ticks after the last pair: 257
+longest block that is always decoded exactly: 65
+clocks from the first pair of 1,006 to the last bit: 1264
+share of message bits in a block of 1,006 pairs: 99.40%
+
+# The bound on the difference, tried on every sequence of extreme values
+5/7, widest difference after 1 to 6 ticks: 0 0 15 15 15 15
+
+# Blocks of the code 5/7 against a search of every message, groups of 5 ticks
+blocks of 3 to 6 pairs, tried and not decoded to a best path: 600 0
+blocks of 7 to 10 pairs, tried and not decoded to a best path: 600 69
+
+# The control of the small decoder, clock by clock
+valid: 1 1 0 1 1 1 1 1 0 0 0 0 0
+last: 0 0 0 0 1 0 0 1 0 0 0 0 0
+age: 0 1 2 2 2 0 1 2 0 0 0 0 0
+owed: 0 0 0 0 0 21 21 21 21 20 19 18 17
+pad: 0 0 0 0 0 0 0 0 1 1 1 1 1
+real_tick: 0 0 1 1 0 1 1 1 1 1 0 0 0
+pad_2: 0 0 0 0 0 0 0 0 0 0 1 1 1
+tick: 0 0 1 1 0 1 1 1 1 1 1 1 1
+
+# The latency from the control
+edges from a pair to its bit, over a block of 1,006 pairs: 259
+ticks of padding that the block receives: 257
+
+# The bench
+small, clocks: 63,525
+small, resets: 18
+small, blocks: 1,907
+small, pairs: 34,847
+small, bits: 34,726
+small, widest: 15
+small, block_ends: 30
+large, clocks: 63,867
+large, resets: 16
+large, blocks: 555
+large, pairs: 32,304
+large, bits: 30,263
+large, widest: 70
+large, block_ends: 384
+link, clocks: 100,860
+link, messages: 100
+link, bits: 100,600
+link, wrong_bits: 542
+link, wrong_messages: 54
+clocks in all: 228,252
+disagreements of the circuit: 0
+start fault, the first six ticks are compared like the others: bits 2,049
+start fault, only five ticks are forced: bits 741
+start fault, seven ticks are forced: bits 862
+start fault, a forced unit replaces the metric and keeps the cost: bits 1,924
+end fault, the last pair does not close the block: time 21,163
+end fault, last closes a block on a clock without valid: time 3,765
+end fault, padding stores the last decisions of the array: bits 417
+end fault, one tick of padding is missing: time 85
+end fault, a second block does not renew the count of padding: time 3,587
+end fault, the traces start in state 1: bits 402
+gap fault, padding fills the gaps inside a block: time 6,191
+gap fault, an idle clock counts as a pair: time 11,128
+gap fault, padding comes one clock early and covers the last pair: time 262
+reset fault, a reset does not close the block: bits 15
+reset fault, a reset leaves the padding running: bits 98
+marks fault, the marks come out one tick early: time 176
+marks fault, padding is marked as a pair: time 15,930
+width fault, the path metrics have 7 bits: bits 728
+faults and faults caught: 18 18
+faults by kind: start 4, end 6, gap 3, reset 2, marks 2, width 1
+
+# The netlists
+viterbi_decoder, gates, inverters, flip-flops, memory bits, levels: 12,070 1,665 724 12,800 22
+branch_metrics Q=4, gates, inverters, flip-flops, memory bits, levels: 104 15 0 0 10
+path_metrics_block, gates, inverters, flip-flops, memory bits, levels: 9,652 1,587 595 0 22
+path_metrics2 Q=4 W=8, gates, inverters, flip-flops, memory bits, levels: 9,440 886 594 0 20
+survivor_traceback M=6 DEPTH=64, gates, inverters, flip-flops, memory bits, levels: 2,225 52 109 12,288 20
+remainder with control and marks, gates, inverters, flip-flops, memory bits: 193 26 20 512
+the 64 units with their control, gates and share: 9,548 79.1%
+shares of branch metrics, block array, survivor memory, rest: 0.9% 80.0% 18.4% 1.6%
+gates and levels that the known start adds: 212 2
+added gates for each state: 3.3
+flip-flops that hold metrics: 512
+levels of the loop of the metrics: 22
+
+# The simulation
+messages and message bits: 4,200,000 4,200,000,000
+2 dB, unrounded, rate, wrong bits, events, wrong messages: (5.26 +- 0.05)e-3 525,780 67,178 49,682
+2 dB, rounded, rate, wrong bits, events, wrong messages: (5.94 +- 0.05)e-3 594,311 74,831 53,546
+2 dB, circuit, rate, wrong bits, events, wrong messages: (6.04 +- 0.05)e-3 604,431 76,843 54,384
+2.5 dB, unrounded, rate, wrong bits, events, wrong messages: (1.51 +- 0.02)e-3 150,767 23,618 21,136
+2.5 dB, rounded, rate, wrong bits, events, wrong messages: (1.75 +- 0.03)e-3 175,081 26,932 23,802
+2.5 dB, circuit, rate, wrong bits, events, wrong messages: (1.77 +- 0.03)e-3 176,817 27,346 24,074
+3 dB, unrounded, rate, wrong bits, events, wrong messages: (3.86 +- 0.05)e-4 192,934 35,572 34,407
+3 dB, rounded, rate, wrong bits, events, wrong messages: (4.55 +- 0.05)e-4 227,595 41,361 39,758
+3 dB, circuit, rate, wrong bits, events, wrong messages: (4.58 +- 0.05)e-4 228,970 41,699 40,062
+3.5 dB, unrounded, rate, wrong bits, events, wrong messages: (8.60 +- 0.21)e-5 43,005 9,230 9,151
+3.5 dB, rounded, rate, wrong bits, events, wrong messages: (1.04 +- 0.02)e-4 51,924 11,002 10,872
+3.5 dB, circuit, rate, wrong bits, events, wrong messages: (1.04 +- 0.02)e-4 52,052 11,039 10,908
+4 dB, unrounded, rate, wrong bits, events, wrong messages: (1.74 +- 0.06)e-5 17,402 4,119 4,106
+4 dB, rounded, rate, wrong bits, events, wrong messages: (2.15 +- 0.07)e-5 21,543 5,069 5,054
+4 dB, circuit, rate, wrong bits, events, wrong messages: (2.16 +- 0.07)e-5 21,562 5,078 5,063
+4.5 dB, unrounded, rate, wrong bits, events, wrong messages: (3.01 +- 0.17)e-6 6,017 1,605 1,605
+4.5 dB, rounded, rate, wrong bits, events, wrong messages: (3.95 +- 0.19)e-6 7,909 2,070 2,070
+4.5 dB, circuit, rate, wrong bits, events, wrong messages: (3.96 +- 0.19)e-6 7,915 2,071 2,071
+2 dB, more wrong bits of the circuit than of the rounded decoder: 10,120 (1.70 +- 0.14)%
+2.5 dB, more wrong bits of the circuit than of the rounded decoder: 1,736 (0.99 +- 0.17)%
+3 dB, more wrong bits of the circuit than of the rounded decoder: 1,375 (0.60 +- 0.10)%
+3.5 dB, more wrong bits of the circuit than of the rounded decoder: 128 (0.25 +- 0.10)%
+4 dB, more wrong bits of the circuit than of the rounded decoder: 19 (0.09 +- 0.08)%
+4.5 dB, more wrong bits of the circuit than of the rounded decoder: 6 (0.08 +- 0.15)%
+3 dB, wrong bits of the rounded decoder over the unrounded one: 1.180
+3 dB, wrong bits in one error event of the circuit: 5.49
+dB at 0.001, unrounded, rounded, circuit: 2.651 2.708 2.711
+dB lost at 0.001 by rounding: 0.0572 +- 0.0027
+dB lost at 0.001 by the short trace: 0.0031 +- 0.0004
+dB lost at 0.001 by both: 0.0603 +- 0.0028
+dB at 0.0001, unrounded, rounded, circuit: 3.450 3.512 3.513
+dB lost at 0.0001 by rounding: 0.0622 +- 0.0050
+dB lost at 0.0001 by the short trace: 0.0008 +- 0.0003
+dB lost at 0.0001 by both: 0.0630 +- 0.0050
+
+# Wrong bits by the length of the walk, at 3 dB
+wrong bits counted and extra bits of the circuit: 209,025 1,375
+longest walk with a difference between the counts: 101
+walks of 64 to 71 ticks, extra bits and their share: 1,010 3.80%
+walks of 72 to 79 ticks, extra bits and their share: 252 0.94%
+walks of 80 to 95 ticks, extra bits and their share: 104 0.20%
+walks of 96 to 127 ticks, extra bits and their share: 9 0.01%
+walk of 64 ticks, wrong bits of the rounded decoder and the circuit: 3,341 3,547
+wrong bits at the first and the last bit of the message: 54 46
+mean of the bits 100 to 899: 230
+
+# Worked examples and exercises
+5/7 with 4 bits, bound and least width: 35 7
+171/133 with 5 bits, bound and least width: 150 9
+100 pairs from tick 30, exact ticks: 64 to 129, 66 of 100
+100 pairs from tick 30, shortest and longest walk of the others: 64 97
+blocks of 65 and 66 pairs that are exact at every start: 64 63
+70 pairs with 20 idle clocks inside, edge of the first and the last bit: 279 348
+3 dB, mean and mean square of the wrong bits in a message: 0.458 3.919
+3 dB, half interval by messages, by single bits, and their ratio: 5.34e-6 1.88e-6 2.8
+three pairs of highest values, difference in the last tick: 15
+groups of 32 ticks, memory bits and latency: 6400 131

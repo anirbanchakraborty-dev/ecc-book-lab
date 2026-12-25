@@ -1,0 +1,61 @@
+{
+  "tool": "Yosys 0.72+post",
+  "designs": {
+    "viterbi_decoder": {
+      "two_input": 12070,
+      "and": 6213,
+      "or": 3787,
+      "xor": 2070,
+      "not": 1665,
+      "flip_flops": 724,
+      "memory_bits": 12800,
+      "depth": 22,
+      "metric_registers": 512,
+      "loop": 22
+    },
+    "branch_metrics Q=4": {
+      "two_input": 104,
+      "and": 29,
+      "or": 41,
+      "xor": 34,
+      "not": 15,
+      "flip_flops": 0,
+      "memory_bits": 0,
+      "depth": 10
+    },
+    "path_metrics_block": {
+      "two_input": 9652,
+      "and": 4649,
+      "or": 2985,
+      "xor": 2018,
+      "not": 1587,
+      "flip_flops": 595,
+      "memory_bits": 0,
+      "depth": 22,
+      "metric_registers": 512,
+      "loop": 22
+    },
+    "path_metrics2 Q=4 W=8": {
+      "two_input": 9440,
+      "and": 4905,
+      "or": 2455,
+      "xor": 2080,
+      "not": 886,
+      "flip_flops": 594,
+      "memory_bits": 0,
+      "depth": 20,
+      "metric_registers": 512,
+      "loop": 20
+    },
+    "survivor_traceback M=6 DEPTH=64": {
+      "two_input": 2225,
+      "and": 1409,
+      "or": 781,
+      "xor": 35,
+      "not": 52,
+      "flip_flops": 109,
+      "memory_bits": 12288,
+      "depth": 20
+    }
+  }
+}

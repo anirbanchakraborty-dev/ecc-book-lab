@@ -1,0 +1,256 @@
+{
+  "seed": 8900,
+  "streams": {
+    "small": {
+      "clocks": 63525,
+      "resets": 18,
+      "blocks": 1907,
+      "pairs": 34847,
+      "bits": 34726,
+      "widest": 15,
+      "block_ends": 30
+    },
+    "large": {
+      "clocks": 63867,
+      "resets": 16,
+      "blocks": 555,
+      "pairs": 32304,
+      "bits": 30263,
+      "widest": 70,
+      "block_ends": 384
+    },
+    "link": {
+      "clocks": 100860,
+      "messages": 100,
+      "bits": 100600,
+      "wrong_bits": 542,
+      "wrong_messages": 54
+    }
+  },
+  "totals": {
+    "small_time": 0,
+    "small_bits": 0,
+    "large_time": 0,
+    "large_bits": 0,
+    "link_time": 0,
+    "link_bits": 0
+  },
+  "faults": [
+    {
+      "fault": "the first six ticks are compared like the others",
+      "kind": "start",
+      "file": "path_metrics_block.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 1684,
+      "large_time": 0,
+      "large_bits": 2049,
+      "link_time": 0,
+      "link_bits": 11
+    },
+    {
+      "fault": "only five ticks are forced",
+      "kind": "start",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 1071,
+      "large_time": 0,
+      "large_bits": 741,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "seven ticks are forced",
+      "kind": "start",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 2130,
+      "large_time": 0,
+      "large_bits": 862,
+      "link_time": 0,
+      "link_bits": 278
+    },
+    {
+      "fault": "a forced unit replaces the metric and keeps the cost",
+      "kind": "start",
+      "file": "path_metrics_block.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 2385,
+      "large_time": 0,
+      "large_bits": 1924,
+      "link_time": 0,
+      "link_bits": 163
+    },
+    {
+      "fault": "the last pair does not close the block",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 24188,
+      "small_bits": 8896,
+      "large_time": 21163,
+      "large_bits": 7477,
+      "link_time": 257,
+      "link_bits": 132
+    },
+    {
+      "fault": "last closes a block on a clock without valid",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 4597,
+      "small_bits": 5866,
+      "large_time": 3765,
+      "large_bits": 5317,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "padding stores the last decisions of the array",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 981,
+      "large_time": 0,
+      "large_bits": 417,
+      "link_time": 0,
+      "link_bits": 6
+    },
+    {
+      "fault": "one tick of padding is missing",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 975,
+      "small_bits": 2228,
+      "large_time": 85,
+      "large_bits": 157,
+      "link_time": 1,
+      "link_bits": 0
+    },
+    {
+      "fault": "a second block does not renew the count of padding",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 4549,
+      "small_bits": 3090,
+      "large_time": 3587,
+      "large_bits": 1114,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "the traces start in state 1",
+      "kind": "end",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 3761,
+      "large_time": 0,
+      "large_bits": 402,
+      "link_time": 0,
+      "link_bits": 15
+    },
+    {
+      "fault": "padding fills the gaps inside a block",
+      "kind": "gap",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 7547,
+      "small_bits": 5818,
+      "large_time": 6191,
+      "large_bits": 4792,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "an idle clock counts as a pair",
+      "kind": "gap",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 12718,
+      "small_bits": 8096,
+      "large_time": 11128,
+      "large_bits": 7018,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "padding comes one clock early and covers the last pair",
+      "kind": "gap",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 2535,
+      "small_bits": 3839,
+      "large_time": 262,
+      "large_bits": 1421,
+      "link_time": 1,
+      "link_bits": 2
+    },
+    {
+      "fault": "a reset does not close the block",
+      "kind": "reset",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 8,
+      "large_time": 0,
+      "large_bits": 15,
+      "link_time": 0,
+      "link_bits": 1
+    },
+    {
+      "fault": "a reset leaves the padding running",
+      "kind": "reset",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 618,
+      "large_time": 0,
+      "large_bits": 98,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "the marks come out one tick early",
+      "kind": "marks",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 1841,
+      "small_bits": 0,
+      "large_time": 176,
+      "large_bits": 0,
+      "link_time": 1,
+      "link_bits": 0
+    },
+    {
+      "fault": "padding is marked as a pair",
+      "kind": "marks",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_time",
+      "small_time": 14532,
+      "small_bits": 0,
+      "large_time": 15930,
+      "large_bits": 0,
+      "link_time": 0,
+      "link_bits": 0
+    },
+    {
+      "fault": "the path metrics have 7 bits",
+      "kind": "width",
+      "file": "viterbi_decoder.sv",
+      "seen_in": "large_bits",
+      "small_time": 0,
+      "small_bits": 0,
+      "large_time": 0,
+      "large_bits": 728,
+      "link_time": 0,
+      "link_bits": 0
+    }
+  ]
+}
