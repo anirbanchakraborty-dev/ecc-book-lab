@@ -1,0 +1,2 @@
+# decibels messages viterbi_wrong viterbi_bits viterbi_squares bcjr_wrong bcjr_bits bcjr_squares only_viterbi_wrong only_bcjr_wrong difference_squares
+3.92 4000000 223476 372638 734436 259516 355487 594055 19536 55576 245505
