@@ -1,0 +1,273 @@
+# The numbers that the chapter "Case Study: Viterbi in Standards and Read Channels" states, or that its scripts check behind it, one "label: value" to a line.
+# python/ch88_case_study_viterbi_in_standards_and_read_channels.py and its Octave twin recompute each value and stop at the first difference.
+
+# One code, two orders
+X from 171: 110100
+Y from 133: 100011
+DVB sends: 11001010
+Wi-Fi sends: 11000110
+places that differ: 5 6
+bits before the padding: 8022
+OFDM symbols: 38
+padding: 186
+coded bits: 10944
+scrambler period: 127
+
+# The satellite table
+outer code in decibels: 0.35
+rate 3/4 with the outer code: 0.6912
+Mbit/s at 27.5 million symbols: 38.01
+free distance at rate 1/2: 10
+ratio left at rate 1/2: 3.34
+wrong bits at rate 1/2: 10444
+error rate at rate 1/2: 1.31e-04 +- 6.50e-06
+free distance at rate 2/3: 6
+ratio left at rate 2/3: 3.84
+wrong bits at rate 2/3: 10184
+error rate at rate 2/3: 1.27e-04 +- 7.62e-06
+free distance at rate 3/4: 5
+ratio left at rate 3/4: 4.34
+wrong bits at rate 3/4: 10115
+error rate at rate 3/4: 1.26e-04 +- 8.28e-06
+free distance at rate 5/6: 4
+ratio left at rate 5/6: 4.84
+wrong bits at rate 5/6: 10801
+error rate at rate 5/6: 1.35e-04 +- 9.20e-06
+free distance at rate 7/8: 3
+ratio left at rate 7/8: 5.24
+wrong bits at rate 7/8: 11101
+error rate at rate 7/8: 1.39e-04 +- 1.15e-05
+
+# The speech frame
+class 1: 182
+encoder steps: 189
+sent bits: 456
+parity of the zero word: 111
+parity of a one in first place: 100
+parity of a one in last place: 100
+single errors that keep the parity: 0
+pairs of errors that keep the parity: 154 of 1225
+steps of ranks 0 to 5: 0 184 1 183 2 182
+ranks 0 to 49 fill steps: 0 to 24 and 160 to 184
+steps of ranks 180 and 181: 90 94
+places filled by the interleaver: 456
+coded bits in one of the eight blocks: 57
+place of coded bits 0 to 3: (0,0) (1,98) (2,82) (3,66)
+free distance of 23 and 33: 7
+best free distance with three bits in 22 left out: 5
+free distance with the pattern used: 5
+bits left out: 72 of 528
+
+# The speech frame on the noisy channel
+classes at -1 dB, ranks 0 to 49: 7.93e-03 +- 5.63e-05
+classes at -1 dB, ranks 50 to 181: 9.51e-03 +- 4.24e-05
+classes at -1 dB, ranks 182 to 259: 1.04e-01 +- 6.77e-05
+classes at -1 dB, all ranks: 3.75e-02 +- 3.22e-05
+classes at -1 dB, frames wrong in ranks 0 to 49: 100961
+classes at -1 dB, frames that fail the check: 110842
+classes at -1 dB, wrong frames that pass: 6979
+uncoded error rate at -1 dB: 1.04e-01
+classes at 0 dB, ranks 0 to 49: 1.25e-03 +- 2.04e-05
+classes at 0 dB, ranks 50 to 181: 1.47e-03 +- 1.47e-05
+classes at 0 dB, ranks 182 to 259: 7.87e-02 +- 5.97e-05
+classes at 0 dB, all ranks: 2.46e-02 +- 1.99e-05
+classes at 0 dB, frames wrong in ranks 0 to 49: 19690
+classes at 0 dB, frames that fail the check: 21401
+classes at 0 dB, wrong frames that pass: 1068
+uncoded error rate at 0 dB: 7.86e-02
+classes at 1 dB, ranks 0 to 49: 1.32e-04 +- 6.06e-06
+classes at 1 dB, ranks 50 to 181: 1.47e-04 +- 4.10e-06
+classes at 1 dB, ranks 182 to 259: 5.63e-02 +- 5.11e-05
+classes at 1 dB, all ranks: 1.70e-02 +- 1.55e-05
+classes at 1 dB, frames wrong in ranks 0 to 49: 2412
+classes at 1 dB, frames that fail the check: 2607
+classes at 1 dB, wrong frames that pass: 90
+uncoded error rate at 1 dB: 5.63e-02
+classes at 2 dB, ranks 0 to 49: 8.92e-06 +- 1.44e-06
+classes at 2 dB, ranks 50 to 181: 9.70e-06 +- 9.64e-07
+classes at 2 dB, ranks 182 to 259: 3.75e-02 +- 4.22e-05
+classes at 2 dB, all ranks: 1.13e-02 +- 1.27e-05
+classes at 2 dB, frames wrong in ranks 0 to 49: 192
+classes at 2 dB, frames that fail the check: 199
+classes at 2 dB, wrong frames that pass: 7
+uncoded error rate at 2 dB: 3.75e-02
+classes at 3 dB, ranks 0 to 49: 6.40e-07 +- 4.37e-07
+classes at 3 dB, ranks 50 to 181: 5.83e-07 +- 2.44e-07
+classes at 3 dB, ranks 182 to 259: 2.29e-02 +- 3.32e-05
+classes at 3 dB, all ranks: 6.87e-03 +- 9.96e-06
+classes at 3 dB, frames wrong in ranks 0 to 49: 11
+classes at 3 dB, frames that fail the check: 11
+classes at 3 dB, wrong frames that pass: 1
+uncoded error rate at 3 dB: 2.29e-02
+classes at 4 dB, ranks 0 to 49: 0.00e+00 +- 0.00e+00
+classes at 4 dB, ranks 50 to 181: 0.00e+00 +- 0.00e+00
+classes at 4 dB, ranks 182 to 259: 1.25e-02 +- 2.47e-05
+classes at 4 dB, all ranks: 3.75e-03 +- 7.40e-06
+classes at 4 dB, frames wrong in ranks 0 to 49: 0
+classes at 4 dB, frames that fail the check: 0
+classes at 4 dB, wrong frames that pass: 0
+uncoded error rate at 4 dB: 1.25e-02
+one protection at -1 dB, ranks 0 to 49: 3.45e-02 +- 1.41e-04
+one protection at -1 dB, ranks 50 to 181: 3.88e-02 +- 9.76e-05
+one protection at -1 dB, ranks 182 to 259: 3.58e-02 +- 1.20e-04
+one protection at -1 dB, all ranks: 3.71e-02 +- 6.94e-05
+one protection at -1 dB, frames wrong in ranks 0 to 49: 283154
+one protection at 0 dB, ranks 0 to 49: 7.91e-03 +- 6.36e-05
+one protection at 0 dB, ranks 50 to 181: 8.67e-03 +- 4.27e-05
+one protection at 0 dB, ranks 182 to 259: 8.06e-03 +- 5.27e-05
+one protection at 0 dB, all ranks: 8.34e-03 +- 3.03e-05
+one protection at 0 dB, frames wrong in ranks 0 to 49: 84936
+one protection at 1 dB, ranks 0 to 49: 1.15e-03 +- 2.18e-05
+one protection at 1 dB, ranks 50 to 181: 1.24e-03 +- 1.44e-05
+one protection at 1 dB, ranks 182 to 259: 1.17e-03 +- 1.79e-05
+one protection at 1 dB, all ranks: 1.21e-03 +- 1.02e-05
+one protection at 1 dB, frames wrong in ranks 0 to 49: 15804
+one protection at 2 dB, ranks 0 to 49: 1.10e-04 +- 6.04e-06
+one protection at 2 dB, ranks 50 to 181: 1.15e-04 +- 3.89e-06
+one protection at 2 dB, ranks 182 to 259: 1.13e-04 +- 4.96e-06
+one protection at 2 dB, all ranks: 1.13e-04 +- 2.78e-06
+one protection at 2 dB, frames wrong in ranks 0 to 49: 1884
+one protection at 3 dB, ranks 0 to 49: 7.82e-06 +- 1.55e-06
+one protection at 3 dB, ranks 50 to 181: 6.55e-06 +- 8.21e-07
+one protection at 3 dB, ranks 182 to 259: 8.12e-06 +- 1.23e-06
+one protection at 3 dB, all ranks: 7.27e-06 +- 6.38e-07
+one protection at 3 dB, frames wrong in ranks 0 to 49: 157
+one protection at 4 dB, ranks 0 to 49: 2.20e-07 +- 2.11e-07
+one protection at 4 dB, ranks 50 to 181: 1.89e-07 +- 1.10e-07
+one protection at 4 dB, ranks 182 to 259: 2.82e-07 +- 1.81e-07
+one protection at 4 dB, all ranks: 2.23e-07 +- 8.79e-08
+one protection at 4 dB, frames wrong in ranks 0 to 49: 6
+frames wrong in ranks 0 to 49, ratio at 0 dB: 4.3
+frames wrong in ranks 0 to 49, ratio at 1 dB: 6.6
+frames wrong in ranks 0 to 49, ratio at 2 dB: 9.8
+wrong bits of all ranks, classes over one protection at 0 dB: 2.9
+share of the wrong frames that pass at 0 dB: 5.4 percent
+
+# The cellular codes
+free distance of 753 and 561: 12
+free distance of 557, 663 and 711: 18
+rate times free distance of 171 and 133: 5, 6.99 dB
+rate times free distance of 753 and 561: 6, 7.78 dB
+rate times free distance of 557, 663 and 711: 6, 7.78 dB
+frame at 9600 bit/s: 192 bits, 384 symbols, 384 sent
+cost of the tail at 9600 bit/s: 0.18 dB
+frame at 4800 bit/s: 96 bits, 192 symbols, 384 sent
+cost of the tail at 4800 bit/s: 0.38 dB
+frame at 2400 bit/s: 48 bits, 96 symbols, 384 sent
+cost of the tail at 2400 bit/s: 0.79 dB
+frame at 1200 bit/s: 24 bits, 48 symbols, 384 sent
+cost of the tail at 1200 bit/s: 1.76 dB
+reverse symbols each second: 28800
+171,133 at 1.5 dB: 306805 of 20000000, 1.53e-02 +- 2.07e-04
+171,133 at 2.0 dB: 199640 of 40000000, 4.99e-03 +- 7.57e-05
+171,133 at 2.5 dB: 114205 of 80000000, 1.43e-03 +- 2.59e-05
+171,133 at 3.0 dB: 43790 of 120000000, 3.65e-04 +- 9.56e-06
+753,561 at 1.5 dB: 178656 of 20000000, 8.93e-03 +- 1.81e-04
+753,561 at 2.0 dB: 85777 of 40000000, 2.14e-03 +- 5.64e-05
+753,561 at 2.5 dB: 33414 of 80000000, 4.18e-04 +- 1.55e-05
+753,561 at 3.0 dB: 8034 of 120000000, 6.70e-05 +- 4.40e-06
+557,663,711 at 1.5 dB: 56796 of 20000000, 2.84e-03 +- 8.24e-05
+557,663,711 at 2.0 dB: 26906 of 40000000, 6.73e-04 +- 2.55e-05
+557,663,711 at 2.5 dB: 11840 of 80000000, 1.48e-04 +- 7.62e-06
+557,663,711 at 3.0 dB: 3085 of 120000000, 2.57e-05 +- 2.45e-06
+171,133 over 753,561 at 2.5 dB: 3.4
+171,133 over 557,663,711 at 2.5 dB: 9.6
+
+# The targets
+pulse at 0 to 4 bit times: 1.00 0.50 0.20 0.10 0.06
+read signal at the four transitions: 0.84 -0.50 0.10 -0.64
+levels of 1 - D^2: -2 0 2
+states of 1 - D^2: 4
+squared distance of 1 - D^2: 8, one bit gives 8
+levels of 1 + D - D^2 - D^3: -4 -2 0 2 4
+states of 1 + D - D^2 - D^3: 8
+squared distance of 1 + D - D^2 - D^3: 16, one bit gives 16
+levels of 1 + 2D - 2D^3 - D^4: -6 -4 -2 0 2 4 6
+states of 1 + 2D - 2D^3 - D^4: 16
+squared distance of 1 + 2D - 2D^3 - D^4: 24, one bit gives 40
+loss of the third target: 2.22 dB
+response of the third target to +, -, +: 1 1 -1 0 1 -1 -1
+its sum of squares: 6
+closed differences tested for 1 - D: 4374
+
+# The split into two trellises
+sample strings tested: 320
+with more than one best string: 90
+
+# Ten samples
+written bits: 1011010010
+noiseless samples: 2 0 0 2 -2 0 0 -2 2 0
+data from each sample alone: 1001010110
+samples decided wrongly: 4 5
+even metrics after sample 0: 1.69 0.49
+even metrics after sample 2: 1.78 0.58
+even metrics after sample 4: 2.02 1.22
+even metrics after sample 6: 2.18 1.38
+even metrics after sample 8: 5.07 2.27
+odd metrics after sample 1: 0.09 2.89
+odd metrics after sample 3: 2.34 0.34
+odd metrics after sample 5: 1.15 1.55
+odd metrics after sample 7: 1.59 4.79
+odd metrics after sample 9: 1.75 4.15
+bits from the two trellises: 1011010010
+least cost over all 1024 strings: 4.02
+data from the two trellises: 1001100110
+
+# Detection on the ideal target
+1 - D^2 at 6 dB, each sample alone: 1380907 of 40000000, 3.45e-02 +- 5.78e-05
+1 - D^2 at 6 dB, whole sequence: 313972 of 40000000, 7.85e-03 +- 3.87e-05
+1 - D^2 at 6 dB, formula for each sample: 3.45e-02
+1 - D^2 at 6 dB, estimate for the sequence: 9.55e-03
+1 - D^2 at 6 dB, bits on which two and four states differ: 0
+1 - D^2 at 7 dB, each sample alone: 754507 of 40000000, 1.89e-02 +- 4.23e-05
+1 - D^2 at 7 dB, whole sequence: 107855 of 40000000, 2.70e-03 +- 2.30e-05
+1 - D^2 at 7 dB, formula for each sample: 1.89e-02
+1 - D^2 at 7 dB, estimate for the sequence: 3.09e-03
+1 - D^2 at 7 dB, bits on which two and four states differ: 0
+1 - D^2 at 8 dB, each sample alone: 359879 of 40000000, 9.00e-03 +- 2.90e-05
+1 - D^2 at 8 dB, whole sequence: 28222 of 40000000, 7.06e-04 +- 1.17e-05
+1 - D^2 at 8 dB, formula for each sample: 9.01e-03
+1 - D^2 at 8 dB, estimate for the sequence: 7.64e-04
+1 - D^2 at 8 dB, bits on which two and four states differ: 0
+1 - D^2 at 9 dB, each sample alone: 724080 of 200000000, 3.62e-03 +- 8.33e-06
+1 - D^2 at 9 dB, whole sequence: 25345 of 200000000, 1.27e-04 +- 2.21e-06
+1 - D^2 at 9 dB, formula for each sample: 3.62e-03
+1 - D^2 at 9 dB, estimate for the sequence: 1.35e-04
+1 - D^2 at 9 dB, bits on which two and four states differ: 0
+1 - D^2 at 10 dB, each sample alone: 234746 of 200000000, 1.17e-03 +- 4.76e-06
+1 - D^2 at 10 dB, whole sequence: 3089 of 200000000, 1.54e-05 +- 7.72e-07
+1 - D^2 at 10 dB, formula for each sample: 1.17e-03
+1 - D^2 at 10 dB, estimate for the sequence: 1.55e-05
+1 - D^2 at 10 dB, bits on which two and four states differ: 0
+1 - D^2 at 11 dB, each sample alone: 58467 of 200000000, 2.92e-04 +- 2.37e-06
+1 - D^2 at 11 dB, whole sequence: 194 of 200000000, 9.70e-07 +- 1.93e-07
+1 - D^2 at 11 dB, formula for each sample: 2.91e-04
+1 - D^2 at 11 dB, estimate for the sequence: 1.05e-06
+1 - D^2 at 11 dB, bits on which two and four states differ: 0
+1 - D^2 at 12 dB, each sample alone: 10510 of 200000000, 5.25e-05 +- 1.00e-06
+1 - D^2 at 12 dB, whole sequence: 8 of 200000000, 4.00e-08 +- 3.92e-08
+1 - D^2 at 12 dB, formula for each sample: 5.15e-05
+1 - D^2 at 12 dB, estimate for the sequence: 3.60e-08
+1 - D^2 at 12 dB, bits on which two and four states differ: 0
+1 + D - D^2 - D^3 at 6 dB, each sample alone: 5933653 of 40000000, 1.48e-01 +- 1.10e-04
+1 + D - D^2 - D^3 at 6 dB, whole sequence: 793076 of 40000000, 1.98e-02 +- 8.71e-05
+1 + D - D^2 - D^3 at 7 dB, each sample alone: 4252720 of 40000000, 1.06e-01 +- 9.52e-05
+1 + D - D^2 - D^3 at 7 dB, whole sequence: 275255 of 40000000, 6.88e-03 +- 5.18e-05
+1 + D - D^2 - D^3 at 8 dB, each sample alone: 2839820 of 40000000, 7.10e-02 +- 7.96e-05
+1 + D - D^2 - D^3 at 8 dB, whole sequence: 72275 of 40000000, 1.81e-03 +- 2.64e-05
+1 + D - D^2 - D^3 at 9 dB, each sample alone: 8673373 of 200000000, 4.34e-02 +- 2.83e-05
+1 + D - D^2 - D^3 at 9 dB, whole sequence: 65995 of 200000000, 3.30e-04 +- 5.05e-06
+1 + D - D^2 - D^3 at 10 dB, each sample alone: 4753272 of 200000000, 2.38e-02 +- 2.11e-05
+1 + D - D^2 - D^3 at 10 dB, whole sequence: 7227 of 200000000, 3.61e-05 +- 1.68e-06
+1 + D - D^2 - D^3 at 11 dB, each sample alone: 2271223 of 200000000, 1.14e-02 +- 1.48e-05
+1 + D - D^2 - D^3 at 11 dB, whole sequence: 530 of 200000000, 2.65e-06 +- 4.52e-07
+1 + D - D^2 - D^3 at 12 dB, each sample alone: 914988 of 200000000, 4.57e-03 +- 9.33e-06
+1 + D - D^2 - D^3 at 12 dB, whole sequence: 20 of 200000000, 1.00e-07 +- 8.76e-08
+four alone reaches 0.001 at: 10.12 dB
+four joint reaches 0.001 at: 7.74 dB
+extended alone reaches 0.01 at: 11.14 dB
+extended joint reaches 0.01 at: 6.65 dB
+gain on 1 - D^2: 2.38 dB
+gain on 1 + D - D^2 - D^3: 4.49 dB
+gain in distance on 1 - D^2: 3.01 dB
+gain in distance on 1 + D - D^2 - D^3: 6.02 dB
