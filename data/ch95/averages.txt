@@ -1,0 +1,3 @@
+# max_log hundredths_of_dB prior_information blocks average_of_the_formula (k = 65536)
+0 30 0.50 200 0.543106
+1 30 0.50 200 0.518744
