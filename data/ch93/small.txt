@@ -1,0 +1,3 @@
+# k dB messages settled bits_unlike blocks_unlike settled_unlike loop_blocks map_blocks word_blocks
+8 1.0 100000 93760 30657 13421 9016 19102 13654 12265
+8 3.0 100000 98029 6257 2372 1047 3528 2099 1998
