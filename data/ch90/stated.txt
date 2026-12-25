@@ -1,0 +1,178 @@
+# The numbers that the chapter "Lab: Viterbi Design Space" states, or that its scripts check behind it,
+# one "label: value" to a line.
+
+2 bits, largest value, bound, metric width, its limit: 1 10 5 15
+3 bits, largest value, bound, metric width, its limit: 3 30 6 31
+4 bits, largest value, bound, metric width, its limit: 7 70 8 127
+5 bits, largest value, bound, metric width, its limit: 15 150 9 255
+groups of 32 ticks, memory bits for one and two ticks per clock, clocks to the message bit: 6400 6272 131 67
+groups of 48 ticks, memory bits for one and two ticks per clock, clocks to the message bit: 9600 9408 195 99
+groups of 64 ticks, memory bits for one and two ticks per clock, clocks to the message bit: 12800 12544 259 131
+groups of 96 ticks, memory bits for one and two ticks per clock, clocks to the message bit: 19200 18816 387 195
+171/133, least weights into state 0 for the dropped bits 01, 10, 11: 10 10 10
+5/7, least weights into state 0 for the dropped bits 01, 10, 11: 5 5 6
+
+# The steps
+2 bits, best step, wrong bits, largest value times step: 0.85 1707020 0.85
+2 bits, more wrong bits in percent at the other steps: 0.70 5.8+-0.5 0.75 2.2+-0.4 0.80 0.0+-0.3 0.90 1.4+-0.3 0.95 4.8+-0.4 1.00 10.6+-0.5 1.05 18.1+-0.5
+3 bits, best step, wrong bits, largest value times step: 0.45 279581 1.35
+3 bits, more wrong bits in percent at the other steps: 0.30 36.1+-1.2 0.35 12.9+-1.1 0.40 2.7+-0.9 0.50 3.6+-0.9 0.55 11.2+-1.1 0.60 23.2+-1.2 0.65 37.9+-1.3
+4 bits, best step, wrong bits, largest value times step: 0.24 180943 1.68
+4 bits, more wrong bits in percent at the other steps: 0.15 35.0+-1.2 0.18 10.6+-1.0 0.21 1.3+-0.9 0.27 1.4+-1.0 0.30 4.7+-1.0 0.33 9.6+-1.1 0.36 14.4+-1.1
+5 bits, best step, wrong bits, largest value times step: 0.14 161155 2.10
+5 bits, more wrong bits in percent at the other steps: 0.07 44.0+-1.3 0.08 21.9+-1.1 0.10 4.3+-0.8 0.12 0.4+-0.8 0.16 0.5+-0.8 0.18 2.4+-0.8 0.20 4.4+-0.9
+
+# The bench
+cases, circuits, of them on the grid: 17 51 48
+clocks with one tick, with two ticks: 941865 620530
+clocks with a difference: 0
+bits of the simulated link in each circuit, and in all points: 40240 643840
+wrong bits among them, at all points together: 8515
+largest difference of two metrics at one unit on the grid, by width: 10 30 70 150
+faults planted, caught in both forms: 20 20
+faults of the kind start: 4
+faults of the kind order: 4
+faults of the kind end: 6
+faults of the kind gap: 2
+faults of the kind reset: 2
+faults of the kind marks: 2
+small w=5, clocks with a wrong bit, one, tree, six: 0 0 1160
+q=2 depth=32 w=4, clocks with a wrong bit, one, tree, six: 3399 3725 5979
+q=3 depth=32 w=5, clocks with a wrong bit, one, tree, six: 10320 11288 14496
+q=4 depth=32 w=7, clocks with a wrong bit, one, tree, six: 310 758 1413
+q=5 depth=32 w=8, clocks with a wrong bit, one, tree, six: 320 618 1370
+
+# Error rates
+messages at each point: 500000 1000000 1000000 2000000 2000000 2000000
+wrong bits with unrounded values: 756044 386659 85849 35488 6017 1019
+error events with unrounded values: 117461 71148 18456 8381 1605 269
+3 dB, unrounded, rate in 1e-5: 38.67 +- 0.34
+3 dB, 2 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 730.85+-1.70 453.14+-1.37 430.20+-1.35 427.86+-1.35
+3 dB, 3 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 194.86+-0.77 76.29+-0.50 70.19+-0.48 69.82+-0.48
+3 dB, 4 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 153.74+-0.66 50.63+-0.39 45.85+-0.38 45.57+-0.38
+3 dB, 5 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 150.63+-0.65 45.42+-0.37 40.82+-0.35 40.55+-0.35
+3 dB, fewest wrong bits and error events of a design: 405538 74353
+4 dB, unrounded, rate in 1e-5: 1.77 +- 0.04
+4 dB, 2 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 83.72+-0.33 39.14+-0.23 37.72+-0.23 37.67+-0.23
+4 dB, 3 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 18.97+-0.14 4.04+-0.07 3.83+-0.07 3.83+-0.07
+4 dB, 4 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 15.26+-0.12 2.37+-0.05 2.21+-0.05 2.21+-0.05
+4 dB, 5 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 15.34+-0.12 2.08+-0.05 1.93+-0.05 1.93+-0.05
+4 dB, fewest wrong bits and error events of a design: 38556 9046
+groups of 96 against the whole walk, largest change of a rate in percent, by width: 0.02 0.01 0.01 0.01
+
+# Losses
+1e-3, unrounded, Eb/N0: 2.65
+1e-3, 2 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.962+-0.003 1.269+-0.003 0.980+-0.003 0.963+-0.003 0.962+-0.003
+1e-3, 2 bits, loss of groups of 32, 48, 64 above the whole walk: 0.3076+-0.0018 0.0185+-0.0004 0.0010+-0.0001
+1e-3, 3 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.210+-0.002 0.638+-0.003 0.245+-0.002 0.213+-0.002 0.210+-0.002
+1e-3, 3 bits, loss of groups of 32, 48, 64 above the whole walk: 0.4283+-0.0023 0.0350+-0.0006 0.0025+-0.0002
+1e-3, 4 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.056+-0.001 0.536+-0.002 0.098+-0.002 0.059+-0.001 0.056+-0.001
+1e-3, 4 bits, loss of groups of 32, 48, 64 above the whole walk: 0.4797+-0.0022 0.0416+-0.0007 0.0033+-0.0002
+1e-3, 5 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.016+-0.001 0.529+-0.002 0.061+-0.001 0.020+-0.001 0.016+-0.001
+1e-3, 5 bits, loss of groups of 32, 48, 64 above the whole walk: 0.5127+-0.0023 0.0448+-0.0008 0.0036+-0.0002
+1e-3, loss of 5/48 above 4/64: 0.0014 +- 0.0013
+1e-3, loss of 4/32 above 3/48: 0.2907 +- 0.0022
+1e-3, loss of 5/64 above 4/64: -0.0397 +- 0.0013
+1e-3, loss of 4/48 above 3/64: -0.1150 +- 0.0019
+1e-3, loss of 5/48 above 4/64 by a parabola: 0.0012
+1e-3, largest change of a loss by a parabola: 0.0049
+1e-4, unrounded, Eb/N0: 3.45
+1e-4, 2 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 1.040+-0.006 1.428+-0.006 1.050+-0.006 1.040+-0.006 1.040+-0.006
+1e-4, 2 bits, loss of groups of 32, 48, 64 above the whole walk: 0.3877+-0.0050 0.0102+-0.0007 0.0002+-0.0001
+1e-4, 3 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.230+-0.005 0.817+-0.006 0.252+-0.005 0.231+-0.005 0.230+-0.005
+1e-4, 3 bits, loss of groups of 32, 48, 64 above the whole walk: 0.5870+-0.0042 0.0218+-0.0009 0.0007+-0.0002
+1e-4, 4 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.062+-0.004 0.731+-0.006 0.091+-0.004 0.062+-0.004 0.062+-0.004
+1e-4, 4 bits, loss of groups of 32, 48, 64 above the whole walk: 0.6692+-0.0057 0.0296+-0.0016 0.0007+-0.0002
+1e-4, 5 bits, loss with the whole walk and for groups of 32, 48, 64, 96: 0.019+-0.003 0.733+-0.006 0.053+-0.003 0.020+-0.003 0.019+-0.003
+1e-4, 5 bits, loss of groups of 32, 48, 64 above the whole walk: 0.7143+-0.0060 0.0336+-0.0016 0.0009+-0.0003
+1e-4, loss of 5/48 above 4/64: -0.0098 +- 0.0038
+1e-4, loss of 4/32 above 3/48: 0.4792 +- 0.0041
+1e-4, loss of 5/64 above 4/64: -0.0425 +- 0.0037
+1e-4, loss of 4/48 above 3/64: -0.1393 +- 0.0042
+1e-4, loss of 5/48 above 4/64 by a parabola: -0.0103
+1e-4, largest change of a loss by a parabola: 0.0046
+
+# Netlists, each as gates/inverters/flip-flops/memory bits/levels
+one, 2 bits, groups of 32, 48, 64, 96: 7268/1070/488/6400/20 7489/1078/507/9600/20 7699/1079/524/12800/20 8126/1086/559/19200/20
+one, 3 bits, groups of 32, 48, 64, 96: 9081/1129/556/6400/20 9302/1137/575/9600/20 9512/1138/592/12800/20 9939/1145/627/19200/20
+one, 4 bits, groups of 32, 48, 64, 96: 11639/1656/688/6400/22 11860/1664/707/9600/22 12070/1665/724/12800/22 12497/1672/759/19200/22
+one, 5 bits, groups of 32, 48, 64, 96: 14471/2008/756/6400/22 14692/2016/775/9600/22 14902/2017/792/12800/22 15329/2024/827/19200/22
+tree, 2 bits, groups of 32, 48, 64, 96: 16496/2025/588/6272/26 16711/2034/607/9408/26 16894/2029/624/12544/26 17277/2039/659/18816/26
+tree, 3 bits, groups of 32, 48, 64, 96: 19653/3119/668/6272/30 19868/3128/687/9408/30 20051/3123/704/12544/30 20434/3133/739/18816/30
+tree, 4 bits, groups of 32, 48, 64, 96: 25989/4165/812/6272/34 26204/4174/831/9408/34 26387/4169/848/12544/34 26770/4179/883/18816/34
+tree, 5 bits, groups of 32, 48, 64, 96: 31856/5669/892/6272/32 32071/5678/911/9408/32 32254/5673/928/12544/32 32637/5683/963/18816/32
+six, 2 bits, groups of 32, 48, 64, 96: 19568/2254/588/6272/21 19783/2263/607/9408/21 19966/2258/624/12544/21 20349/2268/659/18816/21
+six, 3 bits, groups of 32, 48, 64, 96: 23174/3665/668/6272/23 23389/3674/687/9408/23 23572/3669/704/12544/23 23955/3679/739/18816/23
+six, 4 bits, groups of 32, 48, 64, 96: 31172/4268/812/6272/25 31387/4277/831/9408/25 31570/4272/848/12544/25 31953/4282/883/18816/25
+six, 5 bits, groups of 32, 48, 64, 96: 38004/6010/892/6272/25 38219/6019/911/9408/25 38402/6014/928/12544/25 38785/6024/963/18816/25
+part branch_metrics: 104/15/0/0/10
+part path_metrics_block: 9652/1572/595/0/22
+part survivor_traceback: 2225/52/109/12288/20
+part path_metrics4_block tree: 22869/4108/723/0/34
+part path_metrics4_block six: 27863/4260/723/0/25
+part survivor_traceback4: 3285/49/108/12288/20
+register bits at the memory outputs, one and two ticks per clock: 194 386
+net change from 4/64 to 3/64, gates, flip-flops, memory bits: -2558 -132 0
+net change from 4/64 to 5/64, gates, flip-flops, memory bits: 2832 68 0
+net change from 4/64 to 4/48, gates, flip-flops, memory bits: -210 -17 -3200
+net change from 4/64 to 4/96, gates, flip-flops, memory bits: 427 35 6400
+net change from 4/64 to 4/32, gates, flip-flops, memory bits: -431 -36 -6400
+
+# Loss against area
+price 0.25, 2 bits, areas for groups of 32, 48, 64, 96: 10820 11917 12995 15162
+price 0.25, 3 bits, areas for groups of 32, 48, 64, 96: 12905 14002 15080 17247
+price 0.25, 4 bits, areas for groups of 32, 48, 64, 96: 15991 17088 18166 20333
+price 0.25, 5 bits, areas for groups of 32, 48, 64, 96: 19095 20192 21270 23437
+price 0.25, 1e-3, unbeaten: 2/32 2/48 3/32 3/48 3/64 4/48 4/64 4/96 5/64 5/96
+price 0.25, 1e-4, unbeaten: 2/32 2/48 3/32 3/48 3/64 4/48 4/64 5/48 5/64 5/96
+price 1, 2 bits, areas for groups of 32, 48, 64, 96: 15620 19117 22595 29562
+price 1, 3 bits, areas for groups of 32, 48, 64, 96: 17705 21202 24680 31647
+price 1, 4 bits, areas for groups of 32, 48, 64, 96: 20791 24288 27766 34733
+price 1, 5 bits, areas for groups of 32, 48, 64, 96: 23895 27392 30870 37837
+price 1, 1e-3, unbeaten: 2/32 3/32 4/32 3/48 4/48 5/48 4/64 5/64 5/96
+price 1, 1e-4, unbeaten: 2/32 3/32 4/32 3/48 4/48 5/48 5/64 5/96
+lists for all prices tried: 24
+designs that are in every list: 2/32 3/32 3/48 4/48 5/64 5/96
+designs that are in no list: 2/96 5/32
+price of a memory bit at which 5/48 and 4/64 have equal areas: 0.883
+price of a memory bit at which 4/32 and 3/48 have equal areas: 0.872
+price 0.25, 1e-4, loss saved and area paid at each step: 0.377/1097 0.234/988 0.565/1097 0.021/1078 0.139/2008 0.029/1078 0.010/2026 0.033/1078 0.001/2167
+price 1, 1e-4, loss saved and area paid at each step: 0.611/2085 0.086/3086 0.479/411 0.160/3086 0.039/3104 0.033/3478 0.001/6967
+
+# The rule
+price 0.25, 1e-3, targets, right with both, right with the narrowest width alone: 1484 1484 1463
+price 0.25, 1e-3, cheapest design from each target in dB: 5/96@0.017 5/64@0.020 4/96@0.057 4/64@0.060 4/48@0.098 3/64@0.213 3/48@0.246 3/32@0.639 2/48@0.981 2/32@1.270
+price 1, 1e-3, targets, right with both, right with the narrowest width alone: 1484 1484 998
+price 1, 1e-3, cheapest design from each target in dB: 5/96@0.017 5/64@0.020 4/64@0.060 5/48@0.061 4/48@0.098 3/48@0.246 4/32@0.536 3/32@0.639 2/32@1.270
+price 0.25, 1e-4, targets, right with both, right with the narrowest width alone: 1481 1481 1469
+price 0.25, 1e-4, cheapest design from each target in dB: 5/64@0.020 5/48@0.053 4/64@0.063 4/48@0.092 3/64@0.231 3/48@0.252 3/32@0.817 2/48@1.051 2/32@1.428
+price 1, 1e-4, targets, right with both, right with the narrowest width alone: 1481 1481 956
+price 1, 1e-4, cheapest design from each target in dB: 5/64@0.020 5/48@0.053 4/48@0.092 3/48@0.252 4/32@0.731 3/32@0.817 2/32@1.428
+
+# Two ticks per clock
+2/64, gates of tree and six against one: 2.19 2.59
+2/64, price 0.25, area of two copies, tree, six: 25990 22526 25598
+2/64, price 1, area of two copies, tree, six: 45190 31934 35006
+2/64, ticks per level in thousandths, one, two copies, tree, six: 50.0 100.0 76.9 95.2
+3/64, gates of tree and six against one: 2.11 2.48
+3/64, price 0.25, area of two copies, tree, six: 30160 26003 29524
+3/64, price 1, area of two copies, tree, six: 49360 35411 38932
+3/64, ticks per level in thousandths, one, two copies, tree, six: 50.0 100.0 66.7 87.0
+4/64, gates of tree and six against one: 2.19 2.62
+4/64, price 0.25, area of two copies, tree, six: 36332 32915 38098
+4/64, price 1, area of two copies, tree, six: 55532 42323 47506
+4/64, ticks per level in thousandths, one, two copies, tree, six: 45.5 90.9 58.8 80.0
+5/64, gates of tree and six against one: 2.16 2.58
+5/64, price 0.25, area of two copies, tree, six: 42540 39102 45250
+5/64, price 1, area of two copies, tree, six: 61740 48510 54658
+5/64, ticks per level in thousandths, one, two copies, tree, six: 45.5 90.9 62.5 80.0
+4/64, price of a memory bit at which two copies equal tree: -0.012
+4/64, price of a memory bit at which two copies equal six: 0.385
+smaller steps, messages at each point: 400000 400000 400000 400000
+smaller steps, 4 dB, 2 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 78.11+-0.72 37.98+-0.51 36.74+-0.51 36.70+-0.51
+smaller steps, 4 dB, 3 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 15.89+-0.28 3.99+-0.15 3.81+-0.15 3.81+-0.15
+smaller steps, 4 dB, 4 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 12.07+-0.24 2.56+-0.12 2.44+-0.12 2.44+-0.12
+smaller steps, 4 dB, 5 bits, rates in 1e-5 for groups of 32, 48, 64, 96: 11.40+-0.23 2.17+-0.11 2.07+-0.11 2.07+-0.11
+smaller steps, 1e-4, 3 bits, loss for groups of 32, 48, 64, 96: 0.727+-0.010 0.263+-0.009 0.246+-0.008 0.246+-0.008
+smaller steps, 1e-4, 4 bits, loss for groups of 32, 48, 64, 96: 0.621+-0.011 0.140+-0.007 0.123+-0.006 0.122+-0.006
+smaller steps, 1e-4, 5 bits, loss for groups of 32, 48, 64, 96: 0.601+-0.011 0.095+-0.006 0.076+-0.005 0.076+-0.005

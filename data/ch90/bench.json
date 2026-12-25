@@ -1,0 +1,748 @@
+{
+ "seed": 9000,
+ "points": {
+  "small": {
+   "one": {
+    "clocks": 16832,
+    "resets": 8,
+    "blocks": 221,
+    "ticks": 11163,
+    "link_bits": 0,
+    "widest": 15
+   },
+   "two": {
+    "clocks": 16245,
+    "resets": 9,
+    "blocks": 178,
+    "ticks": 21882,
+    "link_bits": 0,
+    "widest": 15
+   },
+   "link_wrong": null,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=2 depth=32": {
+   "one": {
+    "clocks": 56803,
+    "resets": 8,
+    "blocks": 280,
+    "ticks": 8346,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "two": {
+    "clocks": 39260,
+    "resets": 10,
+    "blocks": 240,
+    "ticks": 23728,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "link_wrong": 1510,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=2 depth=48": {
+   "one": {
+    "clocks": 58582,
+    "resets": 9,
+    "blocks": 373,
+    "ticks": 8825,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "two": {
+    "clocks": 36576,
+    "resets": 8,
+    "blocks": 247,
+    "ticks": 18780,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "link_wrong": 1155,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=2 depth=64": {
+   "one": {
+    "clocks": 57467,
+    "resets": 8,
+    "blocks": 452,
+    "ticks": 6394,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "two": {
+    "clocks": 37014,
+    "resets": 8,
+    "blocks": 292,
+    "ticks": 16936,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "link_wrong": 1109,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=2 depth=96": {
+   "one": {
+    "clocks": 57124,
+    "resets": 6,
+    "blocks": 628,
+    "ticks": 8664,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "two": {
+    "clocks": 37770,
+    "resets": 8,
+    "blocks": 372,
+    "ticks": 13376,
+    "link_bits": 40240,
+    "widest": 10
+   },
+   "link_wrong": 1108,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=3 depth=32": {
+   "one": {
+    "clocks": 57189,
+    "resets": 9,
+    "blocks": 278,
+    "ticks": 9089,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "two": {
+    "clocks": 37940,
+    "resets": 10,
+    "blocks": 224,
+    "ticks": 21488,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "link_wrong": 623,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=3 depth=48": {
+   "one": {
+    "clocks": 57739,
+    "resets": 8,
+    "blocks": 360,
+    "ticks": 7968,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "two": {
+    "clocks": 37445,
+    "resets": 9,
+    "blocks": 252,
+    "ticks": 19740,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "link_wrong": 372,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=3 depth=64": {
+   "one": {
+    "clocks": 57661,
+    "resets": 8,
+    "blocks": 438,
+    "ticks": 8337,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "two": {
+    "clocks": 37182,
+    "resets": 8,
+    "blocks": 290,
+    "ticks": 15398,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "link_wrong": 328,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=3 depth=96": {
+   "one": {
+    "clocks": 59399,
+    "resets": 7,
+    "blocks": 636,
+    "ticks": 8077,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "two": {
+    "clocks": 37295,
+    "resets": 10,
+    "blocks": 375,
+    "ticks": 12778,
+    "link_bits": 40240,
+    "widest": 30
+   },
+   "link_wrong": 330,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=4 depth=32": {
+   "one": {
+    "clocks": 56689,
+    "resets": 8,
+    "blocks": 280,
+    "ticks": 8882,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "two": {
+    "clocks": 39405,
+    "resets": 9,
+    "blocks": 241,
+    "ticks": 22318,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "link_wrong": 451,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=4 depth=48": {
+   "one": {
+    "clocks": 57376,
+    "resets": 7,
+    "blocks": 364,
+    "ticks": 8434,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "two": {
+    "clocks": 38931,
+    "resets": 8,
+    "blocks": 258,
+    "ticks": 21866,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "link_wrong": 233,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=4 depth=64": {
+   "one": {
+    "clocks": 58136,
+    "resets": 8,
+    "blocks": 441,
+    "ticks": 7078,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "two": {
+    "clocks": 37388,
+    "resets": 9,
+    "blocks": 293,
+    "ticks": 15906,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "link_wrong": 213,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=4 depth=96": {
+   "one": {
+    "clocks": 59780,
+    "resets": 6,
+    "blocks": 630,
+    "ticks": 7237,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "two": {
+    "clocks": 38428,
+    "resets": 8,
+    "blocks": 381,
+    "ticks": 14956,
+    "link_bits": 40240,
+    "widest": 70
+   },
+   "link_wrong": 213,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=5 depth=32": {
+   "one": {
+    "clocks": 57599,
+    "resets": 8,
+    "blocks": 291,
+    "ticks": 8546,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "two": {
+    "clocks": 37225,
+    "resets": 9,
+    "blocks": 234,
+    "ticks": 20324,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "link_wrong": 389,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=5 depth=48": {
+   "one": {
+    "clocks": 57154,
+    "resets": 8,
+    "blocks": 347,
+    "ticks": 7668,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "two": {
+    "clocks": 37505,
+    "resets": 9,
+    "blocks": 247,
+    "ticks": 16926,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "link_wrong": 169,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=5 depth=64": {
+   "one": {
+    "clocks": 58799,
+    "resets": 7,
+    "blocks": 442,
+    "ticks": 7726,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "two": {
+    "clocks": 36559,
+    "resets": 8,
+    "blocks": 289,
+    "ticks": 14088,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "link_wrong": 156,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  },
+  "q=5 depth=96": {
+   "one": {
+    "clocks": 57536,
+    "resets": 7,
+    "blocks": 623,
+    "ticks": 8292,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "two": {
+    "clocks": 38362,
+    "resets": 7,
+    "blocks": 370,
+    "ticks": 13474,
+    "link_bits": 40240,
+    "widest": 150
+   },
+   "link_wrong": 156,
+   "totals": {
+    "one_time": 0,
+    "one_bits": 0,
+    "tree_time": 0,
+    "tree_bits": 0,
+    "six_time": 0,
+    "six_bits": 0
+   }
+  }
+ },
+ "faults": [
+  {
+   "fault": "no clock of a block is forced",
+   "kind": "start",
+   "file": "path_metrics4_block.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 615,
+   "six_time": 0,
+   "six_bits": 612
+  },
+  {
+   "fault": "the first clock of a block is not forced",
+   "kind": "start",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 2040,
+   "tree_bits": 3110,
+   "six_time": 2040,
+   "six_bits": 3112
+  },
+  {
+   "fault": "a forced unit replaces the metrics and keeps the costs",
+   "kind": "start",
+   "file": "path_metrics4_block.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 973,
+   "six_time": 0,
+   "six_bits": 973
+  },
+  {
+   "fault": "the forced path drops a 1 at the first tick",
+   "kind": "start",
+   "file": "path_metrics4_block.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 758,
+   "six_time": 0,
+   "six_bits": 758
+  },
+  {
+   "fault": "the values of the two ticks are exchanged",
+   "kind": "order",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 21016,
+   "six_time": 0,
+   "six_bits": 21016
+  },
+  {
+   "fault": "the trace takes the two dropped bits in the wrong order",
+   "kind": "order",
+   "file": "survivor_traceback4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 8485,
+   "six_time": 0,
+   "six_bits": 8485
+  },
+  {
+   "fault": "the two message bits of a clock are exchanged",
+   "kind": "order",
+   "file": "survivor_traceback4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 13963,
+   "six_time": 0,
+   "six_bits": 13963
+  },
+  {
+   "fault": "a bank is read in the direction in which it was written",
+   "kind": "order",
+   "file": "survivor_traceback4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 9549,
+   "six_time": 0,
+   "six_bits": 9549
+  },
+  {
+   "fault": "the last pairs do not close the block",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 5099,
+   "tree_bits": 3040,
+   "six_time": 5099,
+   "six_bits": 3040
+  },
+  {
+   "fault": "last closes a block on a clock without valid",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 1546,
+   "tree_bits": 3466,
+   "six_time": 1546,
+   "six_bits": 3466
+  },
+  {
+   "fault": "padding stores the last decisions of the array",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 233,
+   "six_time": 0,
+   "six_bits": 233
+  },
+  {
+   "fault": "one word of padding is missing",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 63,
+   "tree_bits": 538,
+   "six_time": 63,
+   "six_bits": 538
+  },
+  {
+   "fault": "a second block does not renew the count of padding",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 1020,
+   "tree_bits": 795,
+   "six_time": 1020,
+   "six_bits": 795
+  },
+  {
+   "fault": "the traces start in state 1",
+   "kind": "end",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 1132,
+   "six_time": 0,
+   "six_bits": 1132
+  },
+  {
+   "fault": "padding fills the gaps inside a block",
+   "kind": "gap",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 2040,
+   "tree_bits": 2699,
+   "six_time": 2040,
+   "six_bits": 2699
+  },
+  {
+   "fault": "padding comes one clock early and covers the last pairs",
+   "kind": "gap",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 185,
+   "tree_bits": 1263,
+   "six_time": 185,
+   "six_bits": 1263
+  },
+  {
+   "fault": "a reset does not close the block",
+   "kind": "reset",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 1,
+   "six_time": 0,
+   "six_bits": 1
+  },
+  {
+   "fault": "a reset leaves the padding running",
+   "kind": "reset",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "bits",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 216,
+   "six_time": 0,
+   "six_bits": 216
+  },
+  {
+   "fault": "the marks come out one word early",
+   "kind": "marks",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 129,
+   "tree_bits": 0,
+   "six_time": 129,
+   "six_bits": 0
+  },
+  {
+   "fault": "padding is marked as pairs",
+   "kind": "marks",
+   "file": "viterbi_decoder4.sv",
+   "seen_in": "time",
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 2961,
+   "tree_bits": 0,
+   "six_time": 2961,
+   "six_bits": 0
+  }
+ ],
+ "one_bit_less": {
+  "small w=5": {
+   "one_time": 0,
+   "one_bits": 0,
+   "tree_time": 0,
+   "tree_bits": 0,
+   "six_time": 0,
+   "six_bits": 1160
+  },
+  "q=2 depth=32 w=4": {
+   "one_time": 0,
+   "one_bits": 3399,
+   "tree_time": 0,
+   "tree_bits": 3725,
+   "six_time": 0,
+   "six_bits": 5979
+  },
+  "q=3 depth=32 w=5": {
+   "one_time": 0,
+   "one_bits": 10320,
+   "tree_time": 0,
+   "tree_bits": 11288,
+   "six_time": 0,
+   "six_bits": 14496
+  },
+  "q=4 depth=32 w=7": {
+   "one_time": 0,
+   "one_bits": 310,
+   "tree_time": 0,
+   "tree_bits": 758,
+   "six_time": 0,
+   "six_bits": 1413
+  },
+  "q=5 depth=32 w=8": {
+   "one_time": 0,
+   "one_bits": 320,
+   "tree_time": 0,
+   "tree_bits": 618,
+   "six_time": 0,
+   "six_bits": 1370
+  }
+ }
+}

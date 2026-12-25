@@ -1,0 +1,998 @@
+{
+ "tool": "Yosys 0.72+post",
+ "designs": {
+  "one q=2 depth=32": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 32
+   },
+   "two_input": 7268,
+   "and": 4162,
+   "or": 1960,
+   "xor": 1146,
+   "not": 1070,
+   "flip_flops": 488,
+   "memory_bits": 6400,
+   "depth": 20,
+   "metric_registers": 320,
+   "loop": 17,
+   "memory_outputs": 194
+  },
+  "one q=2 depth=48": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 48
+   },
+   "two_input": 7489,
+   "and": 4291,
+   "or": 2051,
+   "xor": 1147,
+   "not": 1078,
+   "flip_flops": 507,
+   "memory_bits": 9600,
+   "depth": 20,
+   "metric_registers": 320,
+   "loop": 17,
+   "memory_outputs": 194
+  },
+  "one q=2 depth=64": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 64
+   },
+   "two_input": 7699,
+   "and": 4415,
+   "or": 2131,
+   "xor": 1153,
+   "not": 1079,
+   "flip_flops": 524,
+   "memory_bits": 12800,
+   "depth": 20,
+   "metric_registers": 320,
+   "loop": 17,
+   "memory_outputs": 194
+  },
+  "one q=2 depth=96": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 96
+   },
+   "two_input": 8126,
+   "and": 4669,
+   "or": 2303,
+   "xor": 1154,
+   "not": 1086,
+   "flip_flops": 559,
+   "memory_bits": 19200,
+   "depth": 20,
+   "metric_registers": 320,
+   "loop": 17,
+   "memory_outputs": 194
+  },
+  "one q=3 depth=32": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 32
+   },
+   "two_input": 9081,
+   "and": 4510,
+   "or": 3031,
+   "xor": 1540,
+   "not": 1129,
+   "flip_flops": 556,
+   "memory_bits": 6400,
+   "depth": 20,
+   "metric_registers": 384,
+   "loop": 20,
+   "memory_outputs": 194
+  },
+  "one q=3 depth=48": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 48
+   },
+   "two_input": 9302,
+   "and": 4639,
+   "or": 3122,
+   "xor": 1541,
+   "not": 1137,
+   "flip_flops": 575,
+   "memory_bits": 9600,
+   "depth": 20,
+   "metric_registers": 384,
+   "loop": 20,
+   "memory_outputs": 194
+  },
+  "one q=3 depth=64": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 64
+   },
+   "two_input": 9512,
+   "and": 4763,
+   "or": 3202,
+   "xor": 1547,
+   "not": 1138,
+   "flip_flops": 592,
+   "memory_bits": 12800,
+   "depth": 20,
+   "metric_registers": 384,
+   "loop": 20,
+   "memory_outputs": 194
+  },
+  "one q=3 depth=96": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 96
+   },
+   "two_input": 9939,
+   "and": 5017,
+   "or": 3374,
+   "xor": 1548,
+   "not": 1145,
+   "flip_flops": 627,
+   "memory_bits": 19200,
+   "depth": 20,
+   "metric_registers": 384,
+   "loop": 20,
+   "memory_outputs": 194
+  },
+  "one q=4 depth=32": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 32
+   },
+   "two_input": 11639,
+   "and": 5960,
+   "or": 3616,
+   "xor": 2063,
+   "not": 1656,
+   "flip_flops": 688,
+   "memory_bits": 6400,
+   "depth": 22,
+   "metric_registers": 512,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=4 depth=48": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 48
+   },
+   "two_input": 11860,
+   "and": 6089,
+   "or": 3707,
+   "xor": 2064,
+   "not": 1664,
+   "flip_flops": 707,
+   "memory_bits": 9600,
+   "depth": 22,
+   "metric_registers": 512,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=4 depth=64": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 64
+   },
+   "two_input": 12070,
+   "and": 6213,
+   "or": 3787,
+   "xor": 2070,
+   "not": 1665,
+   "flip_flops": 724,
+   "memory_bits": 12800,
+   "depth": 22,
+   "metric_registers": 512,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=4 depth=96": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 96
+   },
+   "two_input": 12497,
+   "and": 6467,
+   "or": 3959,
+   "xor": 2071,
+   "not": 1672,
+   "flip_flops": 759,
+   "memory_bits": 19200,
+   "depth": 22,
+   "metric_registers": 512,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=5 depth=32": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 32
+   },
+   "two_input": 14471,
+   "and": 7302,
+   "or": 4710,
+   "xor": 2459,
+   "not": 2008,
+   "flip_flops": 756,
+   "memory_bits": 6400,
+   "depth": 22,
+   "metric_registers": 576,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=5 depth=48": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 48
+   },
+   "two_input": 14692,
+   "and": 7431,
+   "or": 4801,
+   "xor": 2460,
+   "not": 2016,
+   "flip_flops": 775,
+   "memory_bits": 9600,
+   "depth": 22,
+   "metric_registers": 576,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=5 depth=64": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 64
+   },
+   "two_input": 14902,
+   "and": 7555,
+   "or": 4881,
+   "xor": 2466,
+   "not": 2017,
+   "flip_flops": 792,
+   "memory_bits": 12800,
+   "depth": 22,
+   "metric_registers": 576,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "one q=5 depth=96": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 96
+   },
+   "two_input": 15329,
+   "and": 7809,
+   "or": 5053,
+   "xor": 2467,
+   "not": 2024,
+   "flip_flops": 827,
+   "memory_bits": 19200,
+   "depth": 22,
+   "metric_registers": 576,
+   "loop": 22,
+   "memory_outputs": 194
+  },
+  "tree q=2 depth=32": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 32,
+    "PARALLEL": 0
+   },
+   "two_input": 16496,
+   "and": 7345,
+   "or": 6096,
+   "xor": 3055,
+   "not": 2025,
+   "flip_flops": 588,
+   "memory_bits": 6272,
+   "depth": 26,
+   "metric_registers": 320,
+   "loop": 26,
+   "memory_outputs": 386
+  },
+  "tree q=2 depth=48": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 48,
+    "PARALLEL": 0
+   },
+   "two_input": 16711,
+   "and": 7482,
+   "or": 6173,
+   "xor": 3056,
+   "not": 2034,
+   "flip_flops": 607,
+   "memory_bits": 9408,
+   "depth": 26,
+   "metric_registers": 320,
+   "loop": 26,
+   "memory_outputs": 386
+  },
+  "tree q=2 depth=64": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 64,
+    "PARALLEL": 0
+   },
+   "two_input": 16894,
+   "and": 7596,
+   "or": 6236,
+   "xor": 3062,
+   "not": 2029,
+   "flip_flops": 624,
+   "memory_bits": 12544,
+   "depth": 26,
+   "metric_registers": 320,
+   "loop": 26,
+   "memory_outputs": 386
+  },
+  "tree q=2 depth=96": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 96,
+    "PARALLEL": 0
+   },
+   "two_input": 17277,
+   "and": 7841,
+   "or": 6373,
+   "xor": 3063,
+   "not": 2039,
+   "flip_flops": 659,
+   "memory_bits": 18816,
+   "depth": 26,
+   "metric_registers": 320,
+   "loop": 26,
+   "memory_outputs": 386
+  },
+  "tree q=3 depth=32": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 32,
+    "PARALLEL": 0
+   },
+   "two_input": 19653,
+   "and": 8914,
+   "or": 6928,
+   "xor": 3811,
+   "not": 3119,
+   "flip_flops": 668,
+   "memory_bits": 6272,
+   "depth": 30,
+   "metric_registers": 384,
+   "loop": 30,
+   "memory_outputs": 386
+  },
+  "tree q=3 depth=48": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 48,
+    "PARALLEL": 0
+   },
+   "two_input": 19868,
+   "and": 9051,
+   "or": 7005,
+   "xor": 3812,
+   "not": 3128,
+   "flip_flops": 687,
+   "memory_bits": 9408,
+   "depth": 30,
+   "metric_registers": 384,
+   "loop": 30,
+   "memory_outputs": 386
+  },
+  "tree q=3 depth=64": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 64,
+    "PARALLEL": 0
+   },
+   "two_input": 20051,
+   "and": 9165,
+   "or": 7068,
+   "xor": 3818,
+   "not": 3123,
+   "flip_flops": 704,
+   "memory_bits": 12544,
+   "depth": 30,
+   "metric_registers": 384,
+   "loop": 30,
+   "memory_outputs": 386
+  },
+  "tree q=3 depth=96": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 96,
+    "PARALLEL": 0
+   },
+   "two_input": 20434,
+   "and": 9410,
+   "or": 7205,
+   "xor": 3819,
+   "not": 3133,
+   "flip_flops": 739,
+   "memory_bits": 18816,
+   "depth": 30,
+   "metric_registers": 384,
+   "loop": 30,
+   "memory_outputs": 386
+  },
+  "tree q=4 depth=32": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 32,
+    "PARALLEL": 0
+   },
+   "two_input": 25989,
+   "and": 11627,
+   "or": 9345,
+   "xor": 5017,
+   "not": 4165,
+   "flip_flops": 812,
+   "memory_bits": 6272,
+   "depth": 34,
+   "metric_registers": 512,
+   "loop": 34,
+   "memory_outputs": 386
+  },
+  "tree q=4 depth=48": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 48,
+    "PARALLEL": 0
+   },
+   "two_input": 26204,
+   "and": 11764,
+   "or": 9422,
+   "xor": 5018,
+   "not": 4174,
+   "flip_flops": 831,
+   "memory_bits": 9408,
+   "depth": 34,
+   "metric_registers": 512,
+   "loop": 34,
+   "memory_outputs": 386
+  },
+  "tree q=4 depth=64": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 64,
+    "PARALLEL": 0
+   },
+   "two_input": 26387,
+   "and": 11878,
+   "or": 9485,
+   "xor": 5024,
+   "not": 4169,
+   "flip_flops": 848,
+   "memory_bits": 12544,
+   "depth": 34,
+   "metric_registers": 512,
+   "loop": 34,
+   "memory_outputs": 386
+  },
+  "tree q=4 depth=96": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 96,
+    "PARALLEL": 0
+   },
+   "two_input": 26770,
+   "and": 12123,
+   "or": 9622,
+   "xor": 5025,
+   "not": 4179,
+   "flip_flops": 883,
+   "memory_bits": 18816,
+   "depth": 34,
+   "metric_registers": 512,
+   "loop": 34,
+   "memory_outputs": 386
+  },
+  "tree q=5 depth=32": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 32,
+    "PARALLEL": 0
+   },
+   "two_input": 31856,
+   "and": 14685,
+   "or": 11199,
+   "xor": 5972,
+   "not": 5669,
+   "flip_flops": 892,
+   "memory_bits": 6272,
+   "depth": 32,
+   "metric_registers": 576,
+   "loop": 32,
+   "memory_outputs": 386
+  },
+  "tree q=5 depth=48": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 48,
+    "PARALLEL": 0
+   },
+   "two_input": 32071,
+   "and": 14822,
+   "or": 11276,
+   "xor": 5973,
+   "not": 5678,
+   "flip_flops": 911,
+   "memory_bits": 9408,
+   "depth": 32,
+   "metric_registers": 576,
+   "loop": 32,
+   "memory_outputs": 386
+  },
+  "tree q=5 depth=64": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 64,
+    "PARALLEL": 0
+   },
+   "two_input": 32254,
+   "and": 14936,
+   "or": 11339,
+   "xor": 5979,
+   "not": 5673,
+   "flip_flops": 928,
+   "memory_bits": 12544,
+   "depth": 32,
+   "metric_registers": 576,
+   "loop": 32,
+   "memory_outputs": 386
+  },
+  "tree q=5 depth=96": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 96,
+    "PARALLEL": 0
+   },
+   "two_input": 32637,
+   "and": 15181,
+   "or": 11476,
+   "xor": 5980,
+   "not": 5683,
+   "flip_flops": 963,
+   "memory_bits": 18816,
+   "depth": 32,
+   "metric_registers": 576,
+   "loop": 32,
+   "memory_outputs": 386
+  },
+  "six q=2 depth=32": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 32,
+    "PARALLEL": 1
+   },
+   "two_input": 19568,
+   "and": 8114,
+   "or": 7246,
+   "xor": 4208,
+   "not": 2254,
+   "flip_flops": 588,
+   "memory_bits": 6272,
+   "depth": 21,
+   "metric_registers": 320,
+   "loop": 21,
+   "memory_outputs": 386
+  },
+  "six q=2 depth=48": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 48,
+    "PARALLEL": 1
+   },
+   "two_input": 19783,
+   "and": 8251,
+   "or": 7323,
+   "xor": 4209,
+   "not": 2263,
+   "flip_flops": 607,
+   "memory_bits": 9408,
+   "depth": 21,
+   "metric_registers": 320,
+   "loop": 21,
+   "memory_outputs": 386
+  },
+  "six q=2 depth=64": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 64,
+    "PARALLEL": 1
+   },
+   "two_input": 19966,
+   "and": 8365,
+   "or": 7386,
+   "xor": 4215,
+   "not": 2258,
+   "flip_flops": 624,
+   "memory_bits": 12544,
+   "depth": 21,
+   "metric_registers": 320,
+   "loop": 21,
+   "memory_outputs": 386
+  },
+  "six q=2 depth=96": {
+   "parameters": {
+    "Q": 2,
+    "W": 5,
+    "DEPTH": 96,
+    "PARALLEL": 1
+   },
+   "two_input": 20349,
+   "and": 8610,
+   "or": 7523,
+   "xor": 4216,
+   "not": 2268,
+   "flip_flops": 659,
+   "memory_bits": 18816,
+   "depth": 21,
+   "metric_registers": 320,
+   "loop": 21,
+   "memory_outputs": 386
+  },
+  "six q=3 depth=32": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 32,
+    "PARALLEL": 1
+   },
+   "two_input": 23174,
+   "and": 10059,
+   "or": 8148,
+   "xor": 4967,
+   "not": 3665,
+   "flip_flops": 668,
+   "memory_bits": 6272,
+   "depth": 23,
+   "metric_registers": 384,
+   "loop": 23,
+   "memory_outputs": 386
+  },
+  "six q=3 depth=48": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 48,
+    "PARALLEL": 1
+   },
+   "two_input": 23389,
+   "and": 10196,
+   "or": 8225,
+   "xor": 4968,
+   "not": 3674,
+   "flip_flops": 687,
+   "memory_bits": 9408,
+   "depth": 23,
+   "metric_registers": 384,
+   "loop": 23,
+   "memory_outputs": 386
+  },
+  "six q=3 depth=64": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 64,
+    "PARALLEL": 1
+   },
+   "two_input": 23572,
+   "and": 10310,
+   "or": 8288,
+   "xor": 4974,
+   "not": 3669,
+   "flip_flops": 704,
+   "memory_bits": 12544,
+   "depth": 23,
+   "metric_registers": 384,
+   "loop": 23,
+   "memory_outputs": 386
+  },
+  "six q=3 depth=96": {
+   "parameters": {
+    "Q": 3,
+    "W": 6,
+    "DEPTH": 96,
+    "PARALLEL": 1
+   },
+   "two_input": 23955,
+   "and": 10555,
+   "or": 8425,
+   "xor": 4975,
+   "not": 3679,
+   "flip_flops": 739,
+   "memory_bits": 18816,
+   "depth": 23,
+   "metric_registers": 384,
+   "loop": 23,
+   "memory_outputs": 386
+  },
+  "six q=4 depth=32": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 32,
+    "PARALLEL": 1
+   },
+   "two_input": 31172,
+   "and": 12838,
+   "or": 11587,
+   "xor": 6747,
+   "not": 4268,
+   "flip_flops": 812,
+   "memory_bits": 6272,
+   "depth": 25,
+   "metric_registers": 512,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=4 depth=48": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 48,
+    "PARALLEL": 1
+   },
+   "two_input": 31387,
+   "and": 12975,
+   "or": 11664,
+   "xor": 6748,
+   "not": 4277,
+   "flip_flops": 831,
+   "memory_bits": 9408,
+   "depth": 25,
+   "metric_registers": 512,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=4 depth=64": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 64,
+    "PARALLEL": 1
+   },
+   "two_input": 31570,
+   "and": 13089,
+   "or": 11727,
+   "xor": 6754,
+   "not": 4272,
+   "flip_flops": 848,
+   "memory_bits": 12544,
+   "depth": 25,
+   "metric_registers": 512,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=4 depth=96": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "DEPTH": 96,
+    "PARALLEL": 1
+   },
+   "two_input": 31953,
+   "and": 13334,
+   "or": 11864,
+   "xor": 6755,
+   "not": 4282,
+   "flip_flops": 883,
+   "memory_bits": 18816,
+   "depth": 25,
+   "metric_registers": 512,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=5 depth=32": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 32,
+    "PARALLEL": 1
+   },
+   "two_input": 38004,
+   "and": 16103,
+   "or": 14068,
+   "xor": 7833,
+   "not": 6010,
+   "flip_flops": 892,
+   "memory_bits": 6272,
+   "depth": 25,
+   "metric_registers": 576,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=5 depth=48": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 48,
+    "PARALLEL": 1
+   },
+   "two_input": 38219,
+   "and": 16240,
+   "or": 14145,
+   "xor": 7834,
+   "not": 6019,
+   "flip_flops": 911,
+   "memory_bits": 9408,
+   "depth": 25,
+   "metric_registers": 576,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=5 depth=64": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 64,
+    "PARALLEL": 1
+   },
+   "two_input": 38402,
+   "and": 16354,
+   "or": 14208,
+   "xor": 7840,
+   "not": 6014,
+   "flip_flops": 928,
+   "memory_bits": 12544,
+   "depth": 25,
+   "metric_registers": 576,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "six q=5 depth=96": {
+   "parameters": {
+    "Q": 5,
+    "W": 9,
+    "DEPTH": 96,
+    "PARALLEL": 1
+   },
+   "two_input": 38785,
+   "and": 16599,
+   "or": 14345,
+   "xor": 7841,
+   "not": 6024,
+   "flip_flops": 963,
+   "memory_bits": 18816,
+   "depth": 25,
+   "metric_registers": 576,
+   "loop": 25,
+   "memory_outputs": 386
+  },
+  "part branch_metrics": {
+   "parameters": {
+    "Q": 4
+   },
+   "two_input": 104,
+   "and": 29,
+   "or": 41,
+   "xor": 34,
+   "not": 15,
+   "flip_flops": 0,
+   "memory_bits": 0,
+   "depth": 10,
+   "memory_outputs": 0
+  },
+  "part path_metrics_block": {
+   "parameters": {
+    "Q": 4,
+    "W": 8
+   },
+   "two_input": 9652,
+   "and": 4648,
+   "or": 2986,
+   "xor": 2018,
+   "not": 1572,
+   "flip_flops": 595,
+   "memory_bits": 0,
+   "depth": 22,
+   "metric_registers": 512,
+   "loop": 22,
+   "memory_outputs": 0
+  },
+  "part survivor_traceback": {
+   "parameters": {
+    "M": 6,
+    "DEPTH": 64
+   },
+   "two_input": 2225,
+   "and": 1409,
+   "or": 781,
+   "xor": 35,
+   "not": 52,
+   "flip_flops": 109,
+   "memory_bits": 12288,
+   "depth": 20,
+   "memory_outputs": 192
+  },
+  "part path_metrics4_block tree": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "PARALLEL": 0
+   },
+   "two_input": 22869,
+   "and": 9530,
+   "or": 8359,
+   "xor": 4980,
+   "not": 4108,
+   "flip_flops": 723,
+   "memory_bits": 0,
+   "depth": 34,
+   "metric_registers": 512,
+   "loop": 34,
+   "memory_outputs": 0
+  },
+  "part path_metrics4_block six": {
+   "parameters": {
+    "Q": 4,
+    "W": 8,
+    "PARALLEL": 1
+   },
+   "two_input": 27863,
+   "and": 10685,
+   "or": 10657,
+   "xor": 6521,
+   "not": 4260,
+   "flip_flops": 723,
+   "memory_bits": 0,
+   "depth": 25,
+   "metric_registers": 512,
+   "loop": 25,
+   "memory_outputs": 0
+  },
+  "part survivor_traceback4": {
+   "parameters": {
+    "M": 6,
+    "DEPTH": 64
+   },
+   "two_input": 3285,
+   "and": 2161,
+   "or": 1094,
+   "xor": 30,
+   "not": 49,
+   "flip_flops": 108,
+   "memory_bits": 12288,
+   "depth": 20,
+   "memory_outputs": 384
+  }
+ }
+}
