@@ -1,0 +1,59 @@
+{
+  "tool": "Yosys 0.72+post",
+  "designs": {
+    "siso_unit": {
+      "two_input": 7169,
+      "and": 3131,
+      "or": 2540,
+      "xor": 1498,
+      "not": 1242,
+      "flip_flops": 574,
+      "memory_bits": [
+        3680,
+        33792
+      ],
+      "depth": 27,
+      "alpha_q_bits": 88,
+      "alpha_q_loop": 24,
+      "beta_q_bits": 88,
+      "beta_q_loop": 27
+    },
+    "siso_unit W=12": {
+      "two_input": 7769,
+      "and": 3328,
+      "or": 2801,
+      "xor": 1640,
+      "not": 1305,
+      "flip_flops": 611,
+      "memory_bits": [
+        3936,
+        36864
+      ],
+      "depth": 29,
+      "alpha_q_bits": 96,
+      "alpha_q_loop": 26,
+      "beta_q_bits": 96,
+      "beta_q_loop": 29
+    },
+    "metric_step": {
+      "two_input": 1433,
+      "and": 625,
+      "or": 445,
+      "xor": 363,
+      "not": 298,
+      "flip_flops": 0,
+      "memory_bits": [],
+      "depth": 25
+    },
+    "extrinsic_value": {
+      "two_input": 2759,
+      "and": 1166,
+      "or": 867,
+      "xor": 726,
+      "not": 284,
+      "flip_flops": 264,
+      "memory_bits": [],
+      "depth": 24
+    }
+  }
+}

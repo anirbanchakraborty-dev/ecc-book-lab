@@ -1,0 +1,382 @@
+{
+  "seed": 9900,
+  "streams": {
+    "small": {
+      "clocks": 60058,
+      "resets": 35,
+      "blocks": 5693,
+      "not_fresh": 4497,
+      "longest": 24,
+      "values": 41853,
+      "refused": 2963
+    },
+    "large": {
+      "clocks": 101461,
+      "resets": 15,
+      "blocks": 663,
+      "not_fresh": 488,
+      "longest": 6147,
+      "values": 74106,
+      "refused": 4736
+    },
+    "link": {
+      "clocks": 152322,
+      "blocks": 16,
+      "half_iterations": 256,
+      "values": 136960,
+      "wrong_bits": 0
+    }
+  },
+  "latency": {
+    "40": [
+      38,
+      80
+    ],
+    "1024": [
+      38,
+      1064
+    ],
+    "5056": [
+      38,
+      5096
+    ],
+    "6144": [
+      38,
+      6184
+    ]
+  },
+  "totals": {
+    "small_times": 0,
+    "small_values": 0,
+    "large_times": 0,
+    "large_values": 0,
+    "link_times": 0,
+    "link_values": 0
+  },
+  "faults": [
+    {
+      "fault": "the forward metrics start at 0 in every state",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 25891,
+      "large_times": 0,
+      "large_values": 9670,
+      "link_times": 0,
+      "link_values": 4553
+    },
+    {
+      "fault": "the last window starts like the others",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 17837,
+      "large_times": 0,
+      "large_values": 7316,
+      "link_times": 0,
+      "link_values": 7233
+    },
+    {
+      "fault": "a fresh block takes the kept metrics",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 8524,
+      "large_times": 0,
+      "large_values": 14693,
+      "link_times": 0,
+      "link_values": 11517
+    },
+    {
+      "fault": "fresh is read on every place",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 12966,
+      "large_times": 0,
+      "large_values": 18639,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "the kept metrics are read while they are written",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 279,
+      "large_times": 0,
+      "large_values": 57,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "both halves store their metrics in one place",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 13364,
+      "large_times": 0,
+      "large_values": 13397,
+      "link_times": 0,
+      "link_values": 84357
+    },
+    {
+      "fault": "the metrics are stored one window too late",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 17079,
+      "large_times": 0,
+      "large_values": 18842,
+      "link_times": 0,
+      "link_values": 76203
+    },
+    {
+      "fault": "the first window stores its metrics too",
+      "kind": "start",
+      "file": "siso_unit.sv",
+      "caught": false,
+      "small_times": 0,
+      "small_values": 0,
+      "large_times": 0,
+      "large_values": 0,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "the bank is written in one direction only",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 22985,
+      "large_times": 0,
+      "large_values": 42284,
+      "link_times": 0,
+      "link_values": 118083
+    },
+    {
+      "fault": "the bank is read in one direction only",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 25161,
+      "large_times": 0,
+      "large_values": 39303,
+      "link_times": 0,
+      "link_values": 105558
+    },
+    {
+      "fault": "ready stays high",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 10783,
+      "small_values": 21760,
+      "large_times": 16707,
+      "large_values": 50010,
+      "link_times": 12750,
+      "link_values": 135914
+    },
+    {
+      "fault": "places are taken without ready",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 9429,
+      "small_values": 21760,
+      "large_times": 14520,
+      "large_values": 50010,
+      "link_times": 12700,
+      "link_values": 135914
+    },
+    {
+      "fault": "a waiting window is read with the next window's count",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 2576,
+      "small_values": 5620,
+      "large_times": 3832,
+      "large_values": 5698,
+      "link_times": 1792,
+      "link_values": 6665
+    },
+    {
+      "fault": "a waiting window is lost",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 13390,
+      "small_values": 23842,
+      "large_times": 20008,
+      "large_values": 51771,
+      "link_times": 12764,
+      "link_values": 135928
+    },
+    {
+      "fault": "last does not end a window",
+      "kind": "window",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 18638,
+      "small_values": 35310,
+      "large_times": 22037,
+      "large_values": 58425,
+      "link_times": 13018,
+      "link_values": 9098
+    },
+    {
+      "fault": "out_last marks the first value of the last window",
+      "kind": "marks",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 5374,
+      "small_values": 0,
+      "large_times": 824,
+      "large_values": 0,
+      "link_times": 512,
+      "link_values": 0
+    },
+    {
+      "fault": "the tags leave one clock early",
+      "kind": "marks",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 40623,
+      "large_times": 0,
+      "large_values": 74097,
+      "link_times": 0,
+      "link_values": 136960
+    },
+    {
+      "fault": "the decision uses the value of the next place",
+      "kind": "marks",
+      "file": "extrinsic_value.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 11334,
+      "large_times": 0,
+      "large_values": 22475,
+      "link_times": 0,
+      "link_values": 22376
+    },
+    {
+      "fault": "halves are rounded upward",
+      "kind": "arithmetic",
+      "file": "extrinsic_value.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 3016,
+      "large_times": 0,
+      "large_values": 5746,
+      "link_times": 0,
+      "link_values": 16927
+    },
+    {
+      "fault": "the lower limit is the lowest number of V bits",
+      "kind": "arithmetic",
+      "file": "extrinsic_value.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 806,
+      "large_times": 0,
+      "large_values": 3928,
+      "link_times": 0,
+      "link_values": 271
+    },
+    {
+      "fault": "a sum of 0 is decided as 1",
+      "kind": "arithmetic",
+      "file": "extrinsic_value.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 5871,
+      "large_times": 0,
+      "large_values": 5542,
+      "link_times": 0,
+      "link_values": 272
+    },
+    {
+      "fault": "of two equal paths the other one is taken",
+      "kind": "arithmetic",
+      "file": "metric_step.sv",
+      "caught": false,
+      "small_times": 0,
+      "small_values": 0,
+      "large_times": 0,
+      "large_values": 0,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "the metrics have 10 bits",
+      "kind": "arithmetic",
+      "file": "siso_bench.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 0,
+      "large_times": 0,
+      "large_values": 13821,
+      "link_times": 0,
+      "link_values": 29
+    },
+    {
+      "fault": "the start value is 1 too small",
+      "kind": "start",
+      "file": "siso_bench.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 0,
+      "large_times": 0,
+      "large_values": 2,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "a reset does not close the block",
+      "kind": "reset",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 0,
+      "small_values": 346,
+      "large_times": 0,
+      "large_values": 4255,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "a reset leaves a waiting window",
+      "kind": "reset",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 64,
+      "small_values": 110,
+      "large_times": 762,
+      "large_values": 30657,
+      "link_times": 0,
+      "link_values": 0
+    },
+    {
+      "fault": "a reset does not empty the pipeline",
+      "kind": "reset",
+      "file": "siso_unit.sv",
+      "caught": true,
+      "small_times": 12,
+      "small_values": 0,
+      "large_times": 9,
+      "large_values": 0,
+      "link_times": 1,
+      "link_values": 0
+    }
+  ]
+}

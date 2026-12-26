@@ -1,0 +1,141 @@
+# Numbers of chapter 99 as the text states them. Read by python/ch99_project_max_log_map_siso.py.
+message with its tail inputs: 1 0 1 0 0 1 1
+parity bits: 1 1 0 0 1 0 1
+forward metrics before place 0: 0 - - - - - - -
+forward metrics before place 1: -5 - - - 0 - - -
+forward metrics before place 2: -3 - 3 - -5 - -1 -
+forward metrics before place 3: -5 4 -8 -1 -3 0 -4 -3
+backward metrics behind place 3, from zeros: 0 0 0 0 0 0 0 0
+backward metrics behind place 2, from zeros: 0 0 2 2 2 2 0 0
+backward metrics behind place 1, from zeros: 2 0 1 3 1 3 2 0
+backward metrics behind place 0, from zeros: 4 3 6 3 4 5 3 5
+backward metrics in front of the second window: 0 -1 -3 0 5 2 -2 -1
+place 3 from zeros, best sums for 0 and 1: 6 4
+extrinsic values from zeros: -2 0 1 2
+sums with v from zeros: -5 3 -2 -1
+three quarters from zeros: -2 0 1 2
+place 3 from the kept metrics, best sums for 0 and 1: 11 4
+extrinsic values from the kept metrics: -5 2 -5 7
+sums with v from the kept metrics: -8 5 -8 4
+three quarters from the kept metrics: -4 2 -4 5
+needed start value for 127 and 31: 344
+places after which it no longer changes: 12
+start 344, forward, backward, forward sums, backward sums, output sums, extrinsic: 406 406 533 564 784 406
+start 344, settled forward and backward: 282 282
+start 0, forward, backward, forward sums, backward sums, output sums, extrinsic: 282 282 440 440 564 313
+start 0, settled forward and backward: 282 282
+largest forward difference before places 0 to 8: 344 375 406 375 316 316 316 282 282
+largest differences that 10 and 11 bits hold: 511 1023
+values of 4 and 3 bits, start value and largest difference: 24 57
+blocks of six places with values of size 1: 4,096
+start value for them: 5
+largest differences equal to the bound, of: 112 112
+blocks changed by the start value and by one less: 0 464
+small unit, clocks with ready low: 7 17
+small unit, clocks with a value: 9 10 11 12 13 14 15 19 20 21 22 23 24 25
+small unit, places of the values: 3 2 1 0 6 5 4 3 2 1 0 6 5 4
+small unit, values: 2 1 0 -2 -2 -2 2 2 1 0 -2 -2 -2 2
+k = 40, clocks to the first and the last value: 38 80
+k = 1,024, clocks to the first and the last value: 38 1,064
+k = 5,056, clocks to the first and the last value: 38 5,096
+k = 6,144, clocks to the first and the last value: 38 6,184
+k = 1,024, clocks between back-to-back blocks: 1,056
+k = 1,024, clocks of 16 half iterations one after the other, message bits for each clock: 17,024 0.0602
+k = 6,144, clocks of 16 half iterations one after the other, message bits for each clock: 98,944 0.0621
+k = 40, message bits for each clock: 0.03125
+small, clocks: 60,058
+small, resets: 35
+small, blocks: 5,693
+small, not_fresh: 4,497
+small, longest: 24
+small, values: 41,853
+small, refused: 2,963
+large, clocks: 101,461
+large, resets: 15
+large, blocks: 663
+large, not_fresh: 488
+large, longest: 6,147
+large, values: 74,106
+large, refused: 4,736
+link, clocks: 152,322
+link, blocks: 16
+link, half_iterations: 256
+link, values: 136,960
+link, wrong_bits: 0
+clocks and values in all: 313,841 252,919
+disagreements of the circuit: 0
+the forward metrics start at 0 in every state: 25,891 9,670 4,553
+the last window starts like the others: 17,837 7,316 7,233
+a fresh block takes the kept metrics: 8,524 14,693 11,517
+fresh is read on every place: 12,966 18,639 0
+the kept metrics are read while they are written: 279 57 0
+both halves store their metrics in one place: 13,364 13,397 84,357
+the metrics are stored one window too late: 17,079 18,842 76,203
+the first window stores its metrics too: 0 0 0
+the bank is written in one direction only: 22,985 42,284 118,083
+the bank is read in one direction only: 25,161 39,303 105,558
+ready stays high: 32,543 66,717 148,664
+places are taken without ready: 31,189 64,530 148,614
+a waiting window is read with the next window's count: 8,196 9,530 8,457
+a waiting window is lost: 37,232 71,779 148,692
+last does not end a window: 53,948 80,462 22,116
+out_last marks the first value of the last window: 5,374 824 512
+the tags leave one clock early: 40,623 74,097 136,960
+the decision uses the value of the next place: 11,334 22,475 22,376
+halves are rounded upward: 3,016 5,746 16,927
+the lower limit is the lowest number of V bits: 806 3,928 271
+a sum of 0 is decided as 1: 5,871 5,542 272
+of two equal paths the other one is taken: 0 0 0
+the metrics have 10 bits: 0 13,821 29
+the start value is 1 too small: 0 2 0
+a reset does not close the block: 346 4,255 0
+a reset leaves a waiting window: 174 31,419 0
+a reset does not empty the pipeline: 12 9 1
+faults and faults caught: 27 25
+faults caught in each stream: 23 25 20
+siso_unit, gates, inverters, flip-flops, memory bits, levels: 7,169 1,242 574 37,472 27
+siso_unit W=12, gates, inverters, flip-flops, memory bits, levels: 7,769 1,305 611 40,800 29
+metric_step, gates, inverters, flip-flops, memory bits, levels: 1,433 298 0 0 25
+extrinsic_value, gates, inverters, flip-flops, memory bits, levels: 2,759 284 264 0 24
+remainder, gates, inverters, flip-flops, memory bits: 1,544 362 310 37,472
+shares of the two steps, the output and the rest: 40.0% 38.5% 21.5%
+levels of the forward and the backward loop: 24 27
+bits of the window bank and of the kept metrics: 3,680 33,792
+one bit more, added gates, their share and added memory bits: 600 8.4% 3,328
+forward metrics of a whole block of 6,147 places, bits: 540,936
+blocks sent: 1,859,200
+k = 1,024, 0.4 dB, blocks and wrong blocks of the three decoders: 56,000 16,278 17,182 22,444
+k = 1,024, 0.4 dB, rates of the three decoders in percent: 29.068+-0.376 30.682+-0.382 40.079+-0.406
+k = 1,024, 0.6 dB, blocks and wrong blocks of the three decoders: 112,000 9,140 9,985 15,507
+k = 1,024, 0.6 dB, rates of the three decoders in percent: 8.161+-0.160 8.915+-0.167 13.846+-0.202
+k = 1,024, 0.8 dB, blocks and wrong blocks of the three decoders: 224,000 2,812 3,164 5,860
+k = 1,024, 0.8 dB, rates of the three decoders in percent: 1.255+-0.046 1.413+-0.049 2.616+-0.066
+k = 1,024, 1.0 dB, blocks and wrong blocks of the three decoders: 672,000 662 777 1,734
+k = 1,024, 1.0 dB, rates of the three decoders in percent: 0.099+-0.008 0.116+-0.008 0.258+-0.012
+k = 6,144, 0.2 dB, blocks and wrong blocks of the three decoders: 22,400 18,603 19,160 21,773
+k = 6,144, 0.2 dB, rates of the three decoders in percent: 83.049+-0.491 85.536+-0.461 97.201+-0.216
+k = 6,144, 0.3 dB, blocks and wrong blocks of the three decoders: 33,600 16,185 17,684 27,643
+k = 6,144, 0.3 dB, rates of the three decoders in percent: 48.170+-0.534 52.631+-0.534 82.271+-0.408
+k = 6,144, 0.4 dB, blocks and wrong blocks of the three decoders: 67,200 9,975 11,707 32,074
+k = 6,144, 0.4 dB, rates of the three decoders in percent: 14.844+-0.269 17.421+-0.287 47.729+-0.378
+k = 6,144, 0.5 dB, blocks and wrong blocks of the three decoders: 224,000 4,724 5,909 33,926
+k = 6,144, 0.5 dB, rates of the three decoders in percent: 2.109+-0.060 2.638+-0.066 15.146+-0.148
+k = 6,144, 0.6 dB, blocks and wrong blocks of the three decoders: 448,000 578 746 10,684
+k = 6,144, 0.6 dB, rates of the three decoders in percent: 0.129+-0.011 0.167+-0.012 2.385+-0.045
+k = 1,024, 1.0 dB, blocks wrong in floating point and in the unit: 585
+k = 1,024, dB at a rate of 0.01: 0.818 0.828 0.883
+k = 1,024, dB lost by rounding: 0.010 +- 0.004
+k = 1,024, dB lost by the windows: 0.055 +- 0.003
+k = 1,024, dB lost by both: 0.065 +- 0.003
+k = 6,144, dB at a rate of 0.1: 0.420 0.429 0.522
+k = 6,144, dB lost by rounding: 0.009 +- 0.001
+k = 6,144, dB lost by the windows: 0.093 +- 0.001
+k = 6,144, dB lost by both: 0.102 +- 0.001
+values of 7 and 5 bits, start value, output sums: 168 384
+three quarters of 2, 6, -6, 170: 2 5 -5 127
+300 minus -500 in 10 bits: -224
+k = 64, clocks for a block alone and between blocks: 104 96
+k = 64, clocks with ready low: 29
+windows of 16, bank, kept entries, kept bits: 1,840 768 67,584
+windows of 64, bank, kept entries, kept bits: 7,360 192 16,896
+windows of 64, clocks for k = 1,024: 1,096
