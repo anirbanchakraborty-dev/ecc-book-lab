@@ -1,0 +1,180 @@
+# the values that chapter 100 states
+two decoders on 1000 blocks, ratio and interval on the same blocks: 1.30 0.99 1.71
+the interval for two sets of blocks: 0.73 2.33
+value 2, right 24 times and wrong 8 times, real LLR: 1.099
+its information, its score, its score as ln 3: 0.1887 0.0955 0.1887
+the divergence of the two distributions: 0.0932
+value 1 right 6 of 10, value 3 right 9 of 10, information and score: 0.2800 0.2340
+received values 0.62, -1.30, 4.10 and 0.05 in steps of 1/8 within 31: 5 -10 31 0
+LLR of a received value of 1 at 0.4 dB, k = 6144: 1.461
+blocks for the error rates: 1,483,200
+rows of the project's record found again: 2
+rounding and windows at a block error rate of 0.01, read as in the project: 0.011 0.057
+1024 0.6 F rates after iterations 2, 4, 6, 8: 0.99 0.46 0.16 0.081
+1024 0.6 k32:8:6:8:11 rates after iterations 2, 4, 6, 8: 1 0.72 0.29 0.14
+1024 0.8 F rates after iterations 2, 4, 6, 8: 0.95 0.18 0.033 0.012
+1024 0.8 k32:8:6:8:11 rates after iterations 2, 4, 6, 8: 1 0.42 0.084 0.026
+1024 1.0 F rates after iterations 2, 4, 6, 8: 0.84 0.043 0.0037 0.00098
+1024 1.0 k32:8:6:8:11 rates after iterations 2, 4, 6, 8: 0.98 0.17 0.014 0.0027
+1024 0.6 F blocks wrong after 6 and 8, ratio: 9227 4683 1.97 1.93 2.01
+1024 0.6 k32:8:6:8:11 blocks wrong after 6 and 8, ratio: 16774 7882 2.13 2.09 2.16
+1024 0.8 F blocks wrong after 6 and 8, ratio: 5624 2065 2.72 2.63 2.82
+1024 0.8 k32:8:6:8:11 blocks wrong after 6 and 8, ratio: 14073 4385 3.21 3.13 3.29
+1024 1.0 F blocks wrong after 6 and 8, ratio: 1253 330 3.80 3.46 4.17
+1024 1.0 k32:8:6:8:11 blocks wrong after 6 and 8, ratio: 4595 901 5.10 4.81 5.41
+6144 0.4 F blocks wrong after 6 and 8, ratio: 11314 2853 3.97 3.84 4.09
+6144 0.4 k32:8:6:8:11 blocks wrong after 6 and 8, ratio: 17961 9184 1.96 1.93 1.98
+6144 0.5 F blocks wrong after 6 and 8, ratio: 6630 589 11.26 10.42 12.16
+6144 0.5 k32:8:6:8:11 blocks wrong after 6 and 8, ratio: 20875 4340 4.81 4.68 4.94
+1024 0.8 F loss of 6 against 8 iterations: 0.098
+6144 0.5 F loss of 6 against 8 iterations: 0.130
+1024 0.8 k32:8:6:8:11 loss of 6 against 8 iterations: 0.132
+6144 0.5 k32:8:6:8:11 loss of 6 against 8 iterations: 0.164
+1024 0.8 wrong blocks of the unit after 8 to 12 iterations: 5095 3408 2469 1919 1575
+1024 0.8 wrong blocks of F after 8 iterations: 2405
+6144 0.5 wrong blocks of the unit after 8 to 12 iterations: 11394 4306 1642 714 335
+6144 0.5 wrong blocks of F after 8 iterations: 1502
+1024 0.8 F wrong blocks after 8, 12 and 16: 2405 970 677
+1024 1.0 F wrong blocks after 8, 12 and 16: 349 114 66
+6144 0.5 F wrong blocks after 8, 12 and 16: 1502 40 16
+clocks of 8 and 6 iterations, Mbit/s at 500 MHz: 17024 12768 30.1 40.1
+1024 0.4 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 7.92 7.48 7437 7437
+1024 0.4 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 8.09 7.66 7998 7991
+1024 0.4 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 9.12 8.68 9103 8957
+1024 0.6 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 5.41 4.91 3047 3048
+1024 0.6 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 5.51 5.01 3331 3324
+1024 0.6 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 6.47 5.95 4320 4024
+1024 0.8 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 4.07 3.56 676 677
+1024 0.8 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 4.12 3.62 789 782
+1024 0.8 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 4.91 4.38 1475 952
+1024 1.0 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 3.38 2.87 66 66
+1024 1.0 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 3.41 2.90 105 85
+1024 1.0 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 4.06 3.53 1021 107
+6144 0.3 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 9.38 8.90 1065 1065
+6144 0.3 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 9.65 9.18 1328 1327
+6144 0.3 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 11.32 10.86 2360 2168
+6144 0.4 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 7.36 6.85 153 154
+6144 0.4 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 7.51 7.01 237 229
+6144 0.4 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 9.05 8.52 878 461
+6144 0.5 F iterations with agreement and with a perfect check, wrong with agreement and after 16: 6.16 5.65 15 16
+6144 0.5 w:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 6.26 5.75 22 19
+6144 0.5 k32:8:6:8:11 iterations with agreement and with a perfect check, wrong with agreement and after 16: 7.56 7.04 868 34
+1024 1.0 unit, wrong with agreement per block: 0.0027
+1024 1.0 unit, wrong after 8 iterations: 1016
+1024 0.8 k8 wrong blocks, loss: 26852, outside
+1024 0.8 k16 wrong blocks, loss: 8344, 0.141 +- 0.004
+6144 0.5 k16 wrong blocks, loss: 12966, outside
+1024 0.8 k32 wrong blocks, loss: 4385, 0.072 +- 0.003
+6144 0.5 k32 wrong blocks, loss: 4340, 0.101 +- 0.005
+1024 0.8 k64 wrong blocks, loss: 3217, 0.041 +- 0.003
+6144 0.5 k64 wrong blocks, loss: 1980, 0.056 +- 0.004
+1024 0.8 k128 wrong blocks, loss: 2708, 0.025 +- 0.003
+6144 0.5 k128 wrong blocks, loss: 1194, 0.031 +- 0.003
+1024 0.8 e16 wrong blocks, loss: 165154, outside
+1024 0.8 e32 wrong blocks, loss: 92319, outside
+6144 0.5 e32 wrong blocks, loss: 28800, outside
+1024 0.8 e64 wrong blocks, loss: 23121, outside
+6144 0.5 e64 wrong blocks, loss: 27143, outside
+1024 0.8 e128 wrong blocks, loss: 7958, 0.135 +- 0.004
+1024 0.8 t8 wrong blocks, loss: 61896, outside
+1024 0.8 t16 wrong blocks, loss: 3675, 0.054 +- 0.003
+1024 0.8 t32 wrong blocks, loss: 2394, 0.014 +- 0.003
+6144 0.5 t32 wrong blocks, loss: 757, 0.011 +- 0.002
+1024 0.8 F and whole: 2065 2398
+6144 0.5 F and whole: 589 715
+losses of whole at 1024 0.8 and 6144 0.5: 0.014 +- 0.003, 0.008 +- 0.002
+1024 0.8 t16 and k32, blocks wrong in both: 2752
+1024 0.8 ratio of t16 to k32: 0.84 0.82 0.86
+1024 0.8 ratio of t32 to whole: 1.00 0.97 1.02
+1024 1.0 ratio of t32 to whole: 1.10 1.02 1.18
+6144 0.5 ratio of t32 to whole: 1.06 1.01 1.11
+floating-point log-MAP at 6144 0.3, wrong blocks of L and F: 770 4662
+its lead over F: 0.136
+blocks of the runs for the steps: 28800
+steps tried for F: -:366
+steps tried for 6: 4:532 6:429 8:406 10:400 12:426 16:631
+steps tried for 5: 2:1320 3:676 4:525 5:493 6:484 8:769
+steps tried for 4: 1:14039 1.5:3058 2:1312 2.5:887 3:811 4:1259
+steps tried for 3: 0.5:28799 0.75:26137 1:14084 1.25:6781 1.5:4526 2:5126
+1024 0.8 w:8:6:8:11 wrong blocks, loss: 2398, 0.014 +- 0.003
+1024 0.8 w:8:6:9:12 wrong blocks, loss: 2398, 0.014 +- 0.003
+1024 0.8 w:8:6:11:16 wrong blocks, loss: 2398, 0.014 +- 0.003
+1024 0.8 w:6:5:11:16 wrong blocks, loss: 2792, 0.028 +- 0.003
+1024 0.8 w:3:4:11:16 wrong blocks, loss: 4714, 0.079 +- 0.004
+1024 0.8 w:1.5:3:11:16 wrong blocks, loss: 26789, outside
+1024 0.8 w:8:6:7:11 wrong blocks, loss: 2407, 0.014 +- 0.003
+1024 0.8 w:8:6:6:10 wrong blocks, loss: 3863, 0.059 +- 0.003
+1024 0.8 w:8:6:8:10 wrong blocks, loss: 51524, outside
+1024 0.8 w:8:6:8:9 wrong blocks, loss: 165162, outside
+1024 0.8 w:6:5:7:10 wrong blocks, loss: 2792, 0.028 +- 0.003
+1024 0.8 w:3:4:6:9 wrong blocks, loss: 4714, 0.079 +- 0.004
+1024 0.8 k32:8:6:8:11 wrong blocks, loss: 4385, 0.072 +- 0.003
+1024 0.8 k32:6:5:7:10 wrong blocks, loss: 5165, 0.089 +- 0.004
+1024 0.8 k32:4:5:6:10 wrong blocks, loss: 5550, 0.096 +- 0.004
+1024 0.8 k32:3:4:6:9 wrong blocks, loss: 8218, 0.139 +- 0.004
+1024 0.8 k16:6:5:7:10 wrong blocks, loss: 9596, 0.157 +- 0.004
+1024 1.0 F, whole, 8:6:7:11, 8:6:8:10: 330 367 374 93552
+6144 0.5 k32:6:5:7:10: 0.119 +- 0.005
+sums up to 127 and parity values up to 31, start, largest difference, bits: 344 784 11
+sums up to 63 and parity values up to 15, start, largest difference, bits: 168 384 10
+sums up to 31 and parity values up to 31, start, largest difference, bits: 155 403 10
+sums up to 31 and parity values up to 15, start, largest difference, bits: 108 261 10
+sums up to 31 and parity values up to 7, start, largest difference, bits: 80 184 9
+sums up to 255 and parity values up to 31, start, largest difference, bits: 534 1192 12
+sums up to 63 and parity values up to 31, start, largest difference, bits: 220 533 11
+sums up to 58 and parity values up to 31, start, largest difference, bits: 209 511 10
+sum of the three parts for k32:6:5:7:10: 0.086
+sum of the three parts for k16:6:5:7:10: 0.155
+threshold of L: -0.052
+threshold of F: 0.053
+threshold of w:8:6:8:11: 0.058
+threshold of t32:8:6:8:11: 0.059
+threshold of w:6:5:7:10: 0.081
+threshold of w:3:4:6:9: 0.128
+threshold of e64:8:6:8:11: none up to 0.7
+threshold of e32:8:6:8:11: none up to 0.7
+threshold of e16:8:6:8:11: none up to 0.7
+shifts from F of L, whole, t32, w:6:5:7:10, w:3:4:6:9: -0.106 0.005 0.006 0.027 0.074
+losses at 1024 0.8 of w:6:5:7:10 and w:3:4:6:9: 0.028 +- 0.003, 0.079 +- 0.004
+0.4 dB L information and score at 0, 0.5 and 0.9: 0.1847 0.1851 0.5835 0.5837 0.9612 0.9612
+0.4 dB F information and score at 0, 0.5 and 0.9: 0.1583 0.1408 0.5692 0.5688 0.9608 0.9586
+0.4 dB w:8:6:8:11 information and score at 0, 0.5 and 0.9: 0.1577 0.1375 0.5683 0.5677 0.9607 0.9587
+0.4 dB e32:8:6:8:11 information and score at 0, 0.5 and 0.9: 0.1387 0.1186 0.4951 0.4945 0.8721 0.8687
+0.4 dB, where the curves of e32 and e64 cross the diagonal: 0.441 0.939
+the loop with e32 after half iterations 8, 14 and 16, k = 6144: 0.332 0.387 0.399
+0.4 dB stairs of L, half iterations 1 to 4, 8, 12, 16: 0.185 0.301 0.394 0.478 0.833 0.998 0.998
+0.4 dB loop of L, k = 6144, the same half iterations: 0.183 0.300 0.395 0.482 0.832 0.985 0.998
+0.4 dB loop of L, k = 1024, the same half iterations: 0.184 0.301 0.395 0.484 0.778 0.892 0.927
+largest distance between stairs and loop of L, k = 6144: 0.024
+0.4 dB stairs of F, half iterations 1 to 4, 8, 12, 16: 0.158 0.256 0.333 0.400 0.685 0.977 0.998
+0.4 dB loop of F, k = 6144, the same half iterations: 0.157 0.242 0.310 0.373 0.652 0.892 0.971
+0.4 dB loop of F, k = 1024, the same half iterations: 0.158 0.243 0.312 0.380 0.630 0.769 0.829
+largest distance between stairs and loop of F, k = 6144: 0.085
+0.4 dB stairs of w:8:6:8:11, half iterations 1 to 4, 8, 12, 16: 0.158 0.254 0.330 0.397 0.677 0.974 0.998
+0.4 dB loop of w:8:6:8:11, k = 6144, the same half iterations: 0.157 0.239 0.304 0.365 0.635 0.878 0.965
+0.4 dB loop of w:8:6:8:11, k = 1024, the same half iterations: 0.157 0.240 0.306 0.372 0.617 0.756 0.817
+largest distance between stairs and loop of w:8:6:8:11, k = 6144: 0.096
+0.4 dB loop of the unit, k = 6144: 0.138 0.197 0.259 0.313 0.526 0.765 0.916
+L half iteration 4, claimed LLR of 8, 16 and 24 eighths and the LLR of the counts: 1.46/1.46 2.92/2.92 4.38/4.39
+L half iteration 4, 16 eighths right and wrong: 737713 39735
+F half iteration 1, claimed LLR of 8, 16 and 24 eighths and the LLR of the counts: 1.46/0.95 2.92/2.30 4.38/3.91
+F half iteration 1, 16 eighths right and wrong: 411268 41384
+F half iteration 4, claimed LLR of 8, 16 and 24 eighths and the LLR of the counts: 1.46/1.20 2.92/2.66 4.38/4.30
+F half iteration 4, 16 eighths right and wrong: 766692 53476
+k32:8:6:8:11 half iteration 4, claimed LLR of 8, 16 and 24 eighths and the LLR of the counts: 1.46/1.09 2.92/2.47 4.38/4.13
+k32:8:6:8:11 half iteration 4, 16 eighths right and wrong: 537013 45626
+L factors after half iterations 1, 4, 8, 12 and 16: 1.00 1.00 0.99 0.96 0.92
+L information, score and score with the factor after half iteration 1: 0.1832 0.1835 0.1832
+F factors after half iterations 1, 4, 8, 12 and 16: 0.71 0.88 1.07 1.19 1.18
+F information, score and score with the factor after half iteration 1: 0.1573 0.1397 0.1560
+k32:8:6:8:11 factors after half iterations 1, 4, 8, 12 and 16: 0.68 0.81 0.97 1.11 1.16
+k32:8:6:8:11 information, score and score with the factor after half iteration 1: 0.1377 0.1173 0.1362
+largest excess of a score over the information, all paths: 0.00038
+wrong blocks of the four decoders: 148 269 233 177
+blocks wrong in both, first with each: 148 140 136 128
+blocks wrong in both, k32 with k48 and with t24: 196 159
+ratio of k48 to k32: 0.87 0.80 0.94
+ratio of t24 to k32: 0.66 0.59 0.73
+information at 0 and 0.5 for F, e32 and t32: 0.15633 0.13647 0.15577 0.56584 0.49194 0.56465
+the unit at 0.8 dB, clocks with agreement, Mbit/s at 500 MHz: 10447 49.0
+the unit at 0.8 dB, clocks with a perfect check, Mbit/s at 500 MHz: 9314 55.0
