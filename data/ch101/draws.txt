@@ -1,0 +1,5 @@
+# n column_weight row_weight draws cycles_of_four squares_of_that_number draws_with_none draws_of_rank_m-2 smallest_rank
+96 3 6 10000 378584 14677898 0 10000 46
+204 3 6 10000 376307 14525833 0 10000 100
+504 3 6 10000 375646 14476626 0 10000 250
+1008 3 6 10000 373984 14367786 0 10000 502

@@ -1,0 +1,2 @@
+# swaps_tried, then the permutations of blocks 2 and 3, n = 20, column weight 3, row weight 4
+148 13 0 8 16 3 5 12 19 6 14 18 10 4 1 17 9 2 7 15 11 4 16 14 1 8 17 3 7 0 13 19 9 11 5 12 2 15 6 10 18
